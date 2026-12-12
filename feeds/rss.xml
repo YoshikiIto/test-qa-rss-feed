@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>テスト・QA関連ブログRSS</title>
+        <link>https://yoshikiito.github.io/test-qa-rss-feed/</link>
+        <description>企テスト・QA関連ブログの更新をまとめたRSSフィード</description>
+        <lastBuildDate>Sat, 12 Dec 2026 00:16:19 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>yoshikiito/test-qa-rss-feed</generator>
+        <language>ja</language>
+        <image>
+            <title>テスト・QA関連ブログRSS</title>
+            <url>https://yoshikiito.github.io/test-qa-rss-feed/images/icon.png</url>
+            <link>https://yoshikiito.github.io/test-qa-rss-feed/</link>
+        </image>
+        <copyright>yoshikiito/test-qa-rss-feed</copyright>
+        <atom:link href="https://yoshikiito.github.io/test-qa-rss-feed/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[e2eを使って、AIエージェントにテストさせることの楽しさ | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+            <link>https://qiita.com/KazuhiroYoshino/items/33307518c104d26df1be</link>
+            <guid>https://qiita.com/KazuhiroYoshino/items/33307518c104d26df1be</guid>
+            <pubDate>Fri, 11 Dec 2026 22:09:29 GMT</pubDate>
+            <description><![CDATA[概要自然言語でチャットにテストを投げるとテスト実行してくれるという、なんか面白そうなツールを使ってみました。紹介する手動テストならば、公開ドキュメントのクイックスタートだけ読めば十分です。ツールに読み込ませるコードを書いて、自動テストをすることも可能なのですが、今回...]]></description>
+            <content:encoded><![CDATA[概要自然言語でチャットにテストを投げるとテスト実行してくれるという、なんか面白そうなツールを使ってみました。紹介する手動テストならば、公開ドキュメントのクイックスタートだけ読めば十分です。ツールに読み込ませるコードを書いて、自動テストをすることも可能なのですが、今回...]]></content:encoded>
+            <enclosure length="0" type="image/1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGOTM5NjE3JTJGcHJvZmlsZS1pbWFnZXMlMkYxNjI4NTUzMjYxP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wNmVjYWM4YTMyMGFhNjNmMDQyZjQ4ZGUzNWFjYjRjZg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Deae88cea48a06875b31984ae9cbcad1e" url="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGOTM5NjE3JTJGcHJvZmlsZS1pbWFnZXMlMkYxNjI4NTUzMjYxP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0wNmVjYWM4YTMyMGFhNjNmMDQyZjQ4ZGUzNWFjYjRjZg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Deae88cea48a06875b31984ae9cbcad1e?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9ZTJlJUUzJTgyJTkyJUU0JUJEJUJGJUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgwJTgxQUklRTMlODIlQTglRTMlODMlQkMlRTMlODIlQjglRTMlODIlQTclRTMlODMlQjMlRTMlODMlODglRTMlODElQUIlRTMlODMlODYlRTMlODIlQjklRTMlODMlODglRTMlODElOTUlRTMlODElOUIlRTMlODIlOEIlRTMlODElOTMlRTMlODElQTglRTMlODElQUUlRTYlQTUlQkQlRTMlODElOTclRTMlODElOTUmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz04MzY4YWQ4NTg1YTIzZWZmOTBjNjU0YjRiMDMyMTliNQ&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBLYXp1aGlyb1lvc2hpbm8mdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1mZTU3MjAyZTI0NjE3MjM5MTZkY2UyODEzNThkN2VlZA&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=1c932bd2d28100fb07a4739a7768ab27"/>
+        </item>
+        <item>
+            <title><![CDATA[DevOps の中で品質は誰が持つのか | yuden]]></title>
+            <link>https://note.com/ydn_/n/n050d8a3c5ae4</link>
+            <guid>https://note.com/ydn_/n/n050d8a3c5ae4</guid>
+            <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[adventar.org 品質を持つのは QA などのロールに関係なく、開発に携わる人が中心です。続きをみる]]></description>
+            <content:encoded><![CDATA[adventar.org 品質を持つのは QA などのロールに関係なく、開発に携わる人が中心です。続きをみる]]></content:encoded>
+            <enclosure length="0" type="png" url="https://d2l930y2yx77uc.cloudfront.net/production/social_images/aa398eb9a64d579482b21a51f5842b5a55677419.png"/>
+        </item>
+        <item>
+            <title><![CDATA[開発者のPRにPlaywrightのテスト結果と失敗スクリーンショットが自動で付く仕組みを、QAがGitHub Actionsで用意した | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/kantenworks/articles/070f371b2a45e3</link>
+            <guid>https://zenn.dev/kantenworks/articles/070f371b2a45e3</guid>
+            <pubDate>Fri, 11 Dec 2026 13:43:37 GMT</pubDate>
+            <description><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 今回は、GitHub ActionsとPlaywrightを使って、「開発者がPRを作るたびに、テスト結果と失敗時の証跡がPRに自動で付く」仕組みを、架空の題材で実際に組み立てた記録です。費用は0円です。 QAの日常は、だいたいこういう形をしています。 不具合のissueがある 開発者が修正のPRを出す 開発者同士のレビ]]></description>
+            <content:encoded><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 今回は、GitHub ActionsとPlaywrightを使って、「開発者がPRを作るたびに、テスト結果と失敗時の証跡がPRに自動で付く」仕組みを、架空の題材で実際に組み立てた記録です。費用は0円です。 QAの日常は、だいたいこういう形をしています。 不具合のissueがある 開発者が修正のPRを出す 開発者同士のレビューが通ったPRが、確認待ちで山積みになる QA／QCが1件ずつ受け取り、修正が効いているか、他の場所を壊していないかを確認する このとき手作業でやっているのは、テストの実行、結果の記録、失敗し...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--_A3NRo3Z--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2596%258B%25E7%2599%25BA%25E8%2580%2585%25E3%2581%25AEPR%25E3%2581%25ABPlaywright%25E3%2581%25AE%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E7%25B5%2590%25E6%259E%259C%25E3%2581%25A8%25E5%25A4%25B1%25E6%2595%2597%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%2583%25E3%2583%2588%25E3%2581%258C%25E8%2587%25AA%25E5%258B%2595%25E3%2581%25A7%25E4%25BB%2598%25E3%2581%258F%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592%25E3%2580%2581QA%25E3%2581%258CGitHub%2520A...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kanten%2520Works%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSl8tdkZxc190VzVaT1BVQzg2N0M5MGtOaEpndjgxMGtheGFxYVlJUFNDa3Nfd3JRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[開発者のPRにPlaywrightのテスト結果と失敗スクリーンショットが自動で付く仕組みを、QAがGitHub Actionsで用意した | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/kantenworks/articles/070f371b2a45e3</link>
+            <guid>https://zenn.dev/kantenworks/articles/070f371b2a45e3</guid>
+            <pubDate>Fri, 11 Dec 2026 13:43:37 GMT</pubDate>
+            <description><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 今回は、GitHub ActionsとPlaywrightを使って、「開発者がPRを作るたびに、テスト結果と失敗時の証跡がPRに自動で付く」仕組みを、架空の題材で実際に組み立てた記録です。費用は0円です。 QAの日常は、だいたいこういう形をしています。 不具合のissueがある 開発者が修正のPRを出す 開発者同士のレビ]]></description>
+            <content:encoded><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 今回は、GitHub ActionsとPlaywrightを使って、「開発者がPRを作るたびに、テスト結果と失敗時の証跡がPRに自動で付く」仕組みを、架空の題材で実際に組み立てた記録です。費用は0円です。 QAの日常は、だいたいこういう形をしています。 不具合のissueがある 開発者が修正のPRを出す 開発者同士のレビューが通ったPRが、確認待ちで山積みになる QA／QCが1件ずつ受け取り、修正が効いているか、他の場所を壊していないかを確認する このとき手作業でやっているのは、テストの実行、結果の記録、失敗し...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--_A3NRo3Z--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2596%258B%25E7%2599%25BA%25E8%2580%2585%25E3%2581%25AEPR%25E3%2581%25ABPlaywright%25E3%2581%25AE%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E7%25B5%2590%25E6%259E%259C%25E3%2581%25A8%25E5%25A4%25B1%25E6%2595%2597%25E3%2582%25B9%25E3%2582%25AF%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%25B3%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%2583%25E3%2583%2588%25E3%2581%258C%25E8%2587%25AA%25E5%258B%2595%25E3%2581%25A7%25E4%25BB%2598%25E3%2581%258F%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2582%2592%25E3%2580%2581QA%25E3%2581%258CGitHub%2520A...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kanten%2520Works%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSl8tdkZxc190VzVaT1BVQzg2N0M5MGtOaEpndjgxMGtheGFxYVlJUFNDa3Nfd3JRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[AIにテストを任せる前に、結合とE2Eの線を引いておく | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/headwaters/articles/ae60b6eb8dc1f3</link>
+            <guid>https://zenn.dev/headwaters/articles/ae60b6eb8dc1f3</guid>
+            <pubDate>Fri, 11 Dec 2026 11:27:51 GMT</pubDate>
+            <description><![CDATA[最近、コードを自分では書いていません。 実装も修正もAIに頼んでいます。テストも一緒に書いてきてくれるので、「テストを書いて」と言うことすらないです。便利です。 ただ、ふと気づいたんですが、そのテストを単体・結合・E2Eのどこに書くかを、自分は一度も伝えてないんですよね。任せっぱなしです。自分も言ってないし、聞かれもしません。 なんで伝えてないかというと、自分でも決めてないからです。単体でいいのか]]></description>
+            <content:encoded><![CDATA[最近、コードを自分では書いていません。 実装も修正もAIに頼んでいます。テストも一緒に書いてきてくれるので、「テストを書いて」と言うことすらないです。便利です。 ただ、ふと気づいたんですが、そのテストを単体・結合・E2Eのどこに書くかを、自分は一度も伝えてないんですよね。任せっぱなしです。自分も言ってないし、聞かれもしません。 なんで伝えてないかというと、自分でも決めてないからです。単体でいいのか、E2Eまで要るのか。AIが書いてくれるから、関心を寄せられていなかった部分です。 で、決めてないとどうなるか。どの層に書かれるかが成り行きで決まります。そこにある既存のテストや、すぐ使える道具...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--9AXi0Pat--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E3%2580%2581%25E7%25B5%2590%25E5%2590%2588%25E3%2581%25A8E2E%25E3%2581%25AE%25E7%25B7%259A%25E3%2582%2592%25E5%25BC%2595%25E3%2581%2584%25E3%2581%25A6%25E3%2581%258A%25E3%2581%258F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:shunsuke%2520suzuki%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZjNGExY2UxMDYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2583%2598%25E3%2583%2583%25E3%2583%2589%25E3%2582%25A6%25E3%2582%25A9%25E3%2583%25BC%25E3%2582%25BF%25E3%2583%25BC%25E3%2582%25B9%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzI4OWI0Yjc1ODEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[Codexに渡したスクショに、「戻る」の仕様は写っていない | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/taskobo/articles/55cefe0950c455</link>
+            <guid>https://zenn.dev/taskobo/articles/55cefe0950c455</guid>
+            <pubDate>Fri, 11 Dec 2026 07:26:31 GMT</pubDate>
+            <description><![CDATA[研修の申込フォームに「佐藤、2名」と入力した。確認画面には「2,000円」。一人増えたので「戻る」を押す。名前はまだ残っているだろうか。 Codexに確認画面のスクショを渡すとき、ここが抜けやすい。入力を残す実装も、画面を開くたびに初期値へ戻す実装も、戻る直前まで同じ写真が撮れるからだ。違いが見えるよう、二つの小さなフォームを用意した。 申込フォームの見本A・Bを開く。見本Aで「佐藤」「2名」を入]]></description>
+            <content:encoded><![CDATA[研修の申込フォームに「佐藤、2名」と入力した。確認画面には「2,000円」。一人増えたので「戻る」を押す。名前はまだ残っているだろうか。 Codexに確認画面のスクショを渡すとき、ここが抜けやすい。入力を残す実装も、画面を開くたびに初期値へ戻す実装も、戻る直前まで同じ写真が撮れるからだ。違いが見えるよう、二つの小さなフォームを用意した。 申込フォームの見本A・Bを開く。見本Aで「佐藤」「2名」を入れ、「内容を確認する」→画面内の「戻る」と進む。次に見本Bへ切り替えて、同じことをする。入力は外部に送信されない。 TASKOBOで作ったローカルの見本を、Edgeで同じ順に操作した結果だ。次の...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--Ic6uSTBc--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Codex%25E3%2581%25AB%25E6%25B8%25A1%25E3%2581%2597%25E3%2581%259F%25E3%2582%25B9%25E3%2582%25AF%25E3%2582%25B7%25E3%2583%25A7%25E3%2581%25AB%25E3%2580%2581%25E3%2580%258C%25E6%2588%25BB%25E3%2582%258B%25E3%2580%258D%25E3%2581%25AE%25E4%25BB%2595%25E6%25A7%2598%25E3%2581%25AF%25E5%2586%2599%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:TASKOBO%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzBkMGVlZWU4NDAuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[AIで探索的テストができる e2e の bug bash を使ってみた | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/sonicmoov/articles/c8eb1e1f737df3</link>
+            <guid>https://zenn.dev/sonicmoov/articles/c8eb1e1f737df3</guid>
+            <pubDate>Fri, 11 Dec 2026 06:00:06 GMT</pubDate>
+            <description><![CDATA[この記事は クラウドワークス グループ Advent Calendar 2026 シリーズ1の11日目の記事です。 こんにちは。株式会社ソニックムーブでフロントエンドを担当しているy.morimotoです。 本記事では、AIで探索的テストができるe2eのbug bash を紹介します。 e2eは、AIエージェントへの指示と、従来どおりの厳密な操作・検証を1つのテストの中に混ぜて書けるE2Eテストフ]]></description>
+            <content:encoded><![CDATA[この記事は クラウドワークス グループ Advent Calendar 2026 シリーズ1の11日目の記事です。 こんにちは。株式会社ソニックムーブでフロントエンドを担当しているy.morimotoです。 本記事では、AIで探索的テストができるe2eのbug bash を紹介します。 e2eは、AIエージェントへの指示と、従来どおりの厳密な操作・検証を1つのテストの中に混ぜて書けるE2Eテストフレームワークです。 agent.act や agent.assert には自然言語でゴールを渡し、画面の操作や判定はエージェントに任せます。一方、screen や expect を使えば、ロケー...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--swLMg2G---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25A7%25E6%258E%25A2%25E7%25B4%25A2%25E7%259A%2584%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%258C%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%2520e2e%2520%25E3%2581%25AE%2520bug%2520bash%2520%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:y.morimoto%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY0YjYwNGE3MzguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%25E3%2582%25BD%25E3%2583%258B%25E3%2583%2583%25E3%2582%25AF%25E3%2583%25A0%25E3%2583%25BC%25E3%2583%2596%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY1ZWUwMmUwYzkuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[「またこのバグか……」を仕組みで減らしたい | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/bitkey_dev/articles/c10f771552d761</link>
+            <guid>https://zenn.dev/bitkey_dev/articles/c10f771552d761</guid>
+            <pubDate>Fri, 11 Dec 2026 02:59:52 GMT</pubDate>
+            <description><![CDATA[この記事は Bitkey Developers Advent Calendar 2026 の11日目の記事です。 こんにちは。ビットキーにて、workhub 領域の DevelopmentQA（後述）のユニットリーダー兼ソフトウェア品質戦略担当をしているさわのいです。 ソフトウェアには日々様々な不具合が見つかります。昔から眠っていたものもあれば、最近の機能改修でデグレしたものもあるでしょう。特に後]]></description>
+            <content:encoded><![CDATA[この記事は Bitkey Developers Advent Calendar 2026 の11日目の記事です。 こんにちは。ビットキーにて、workhub 領域の DevelopmentQA（後述）のユニットリーダー兼ソフトウェア品質戦略担当をしているさわのいです。 ソフトウェアには日々様々な不具合が見つかります。昔から眠っていたものもあれば、最近の機能改修でデグレしたものもあるでしょう。特に後者に関して、「またこの手のバグか……テストもちゃんと設計して通したのにな……」と思うこともありました。 そう思いはしたものの再発防止の良い案がなく、なんとかテスト設計レビューのチェックリストを1...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--nmGWyNUi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E3%2581%25BE%25E3%2581%259F%25E3%2581%2593%25E3%2581%25AE%25E3%2583%2590%25E3%2582%25B0%25E3%2581%258B%25E2%2580%25A6%25E2%2580%25A6%25E3%2580%258D%25E3%2582%2592%25E4%25BB%2595%25E7%25B5%2584%25E3%2581%25BF%25E3%2581%25A7%25E6%25B8%259B%25E3%2582%2589%25E3%2581%2597%25E3%2581%259F%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%25AE%25E3%2581%2584%25E3%2581%2595%25E3%2582%258F%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NjNWE2NmE4ZGMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Bitkey%2520Developers%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2JmMzhkYjQyMzMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/karamage/articles/b43b54961559ea</link>
+            <guid>https://zenn.dev/karamage/articles/b43b54961559ea</guid>
+            <pubDate>Fri, 11 Dec 2026 02:41:16 GMT</pubDate>
+            <description><![CDATA[SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもり]]></description>
+            <content:encoded><![CDATA[SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもりが、実はAIの解釈の揺らぎやモデル差を掛け算で膨らませて過剰にトークンを消費し、全体のフローを不安定にしているのです。 AI駆動開発の本当の地獄は、 「AIをちゃんとやろう」と、非決定論の上に非...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--eoP6Uikl--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%259C%25B0%25E7%258D%2584%25E3%2581%25B8%25E3%2581%25AE%25E9%2581%2593%25E3%2581%25AF%25E3%2580%2581AI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AE%25E3%2580%258C%25E9%259D%259E%25E6%25B1%25BA%25E5%25AE%259A%25E8%25AB%2596%25C3%2597%25E9%259D%259E%25E6%25B1%25BA%25E5%25AE%259A%25E8%25AB%2596%25E3%2580%258D%25E3%2581%25A7%25E8%2588%2597%25E8%25A3%2585%25E3%2581%2595%25E3%2582%258C%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:karamage%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzc0NTAwMmJiMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[13 言語・約 4 万件の実音声で、音声入力アプリの回帰テストを組んだ話 | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/senortoru/articles/d467a86bfeb7b0</link>
+            <guid>https://zenn.dev/senortoru/articles/d467a86bfeb7b0</guid>
+            <pubDate>Fri, 11 Dec 2026 02:24:47 GMT</pubDate>
+            <description><![CDATA[音声入力アプリ「八耳 Hachimi」は、1 つのアプリで中国語・日本語・英語・韓国語・広東語などを話し分けられます。ところが、プロンプトを 1 行変えるだけで、ある言語では良くなり、別の言語では悪くなることがあります。人が全部聞いて確かめることはできません。 そこで、約 4 万件の実音声で、変更のたびに全体を測り直す回帰テストの仕組みを作りました。この記事は、そのデータの作り方と測り方の話です。]]></description>
+            <content:encoded><![CDATA[音声入力アプリ「八耳 Hachimi」は、1 つのアプリで中国語・日本語・英語・韓国語・広東語などを話し分けられます。ところが、プロンプトを 1 行変えるだけで、ある言語では良くなり、別の言語では悪くなることがあります。人が全部聞いて確かめることはできません。 そこで、約 4 万件の実音声で、変更のたびに全体を測り直す回帰テストの仕組みを作りました。この記事は、そのデータの作り方と測り方の話です。数字はすべて実測か、推定と明記したものです。 八耳には 3 つのモードがあります。 F9：認識した文字をそのまま貼り付ける。 F7：口癖だけを消す。プログラムが一字一句照合して、消してはいけない...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--N1rr8OI1--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:13%2520%25E8%25A8%2580%25E8%25AA%259E%25E3%2583%25BB%25E7%25B4%2584%25204%2520%25E4%25B8%2587%25E4%25BB%25B6%25E3%2581%25AE%25E5%25AE%259F%25E9%259F%25B3%25E5%25A3%25B0%25E3%2581%25A7%25E3%2580%2581%25E9%259F%25B3%25E5%25A3%25B0%25E5%2585%25A5%25E5%258A%259B%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E3%2581%25AE%25E5%259B%259E%25E5%25B8%25B0%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E7%25B5%2584%25E3%2582%2593%25E3%2581%25A0%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Senor%2520Toru%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2MyMWE2NzhmZWYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[モバイルアプリ回帰試験をコード管理する話 | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/team_soda/articles/ab378f276d4049</link>
+            <guid>https://zenn.dev/team_soda/articles/ab378f276d4049</guid>
+            <pubDate>Fri, 11 Dec 2026 01:52:57 GMT</pubDate>
+            <description><![CDATA[リリース頻度の高まりと機能が肥大するにつれて、回帰試験の管理と実行工数は膨れ上がり、開発スピードを阻害するボトルネックとなります。従来主流であった表計算ソフトによるテスト仕様書管理では、ファイルの散逸、過去ログの横断検索が困難、仕様変更に伴うテストケースの陳腐化が不可避的に発生します。 今年は、CocoaPodsからSPMへの移行やR8難読化対応といった回帰試験をしっかり行いたいタイミングが重なり]]></description>
+            <content:encoded><![CDATA[リリース頻度の高まりと機能が肥大するにつれて、回帰試験の管理と実行工数は膨れ上がり、開発スピードを阻害するボトルネックとなります。従来主流であった表計算ソフトによるテスト仕様書管理では、ファイルの散逸、過去ログの横断検索が困難、仕様変更に伴うテストケースの陳腐化が不可避的に発生します。 今年は、CocoaPodsからSPMへの移行やR8難読化対応といった回帰試験をしっかり行いたいタイミングが重なり、こうした管理上の限界を打破するため、リグレッションテスト資産のCode化を実施しました。 テスト仕様書の管理をどのように行うかというのは、品質保証プロセスの透明性と変更容易性を左右する決定的な...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--me19ZF17--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2582%25A2%25E3%2583%2597%25E3%2583%25AA%25E5%259B%259E%25E5%25B8%25B0%25E8%25A9%25A6%25E9%25A8%2593%25E3%2582%2592%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E7%25AE%25A1%25E7%2590%2586%25E3%2581%2599%25E3%2582%258B%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2582%25A8%25E3%2583%2593%25E3%2582%25AA%25E3%2583%25B3%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NmYTM5ODQ3MWIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:SODA%2520Engineering%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2QxNjM3N2M4MjYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[AIに"正しく動くか"を任せたら、QAは何をするのか | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/zaico/articles/ad1ddfdcac938b</link>
+            <guid>https://zenn.dev/zaico/articles/ad1ddfdcac938b</guid>
+            <pubDate>Fri, 11 Dec 2026 01:26:08 GMT</pubDate>
+            <description><![CDATA[この記事は、2026 ZAICO アドベントカレンダーの9日目の記事です。 ZAICOでQA（Quality Assurance）をしている津久井です。 QAの仕事というと、「仕様どおりに動くかを確かめる人」とか「バグを見つける人」を思い浮かべる方が多いかもしれません。 実際のところ、これまでのQAの時間の多くは、正しく動くかという 検証 に使われてきました。 いま、その検証の多くをAIに任せられ]]></description>
+            <content:encoded><![CDATA[この記事は、2026 ZAICO アドベントカレンダーの9日目の記事です。 ZAICOでQA（Quality Assurance）をしている津久井です。 QAの仕事というと、「仕様どおりに動くかを確かめる人」とか「バグを見つける人」を思い浮かべる方が多いかもしれません。 実際のところ、これまでのQAの時間の多くは、正しく動くかという 検証 に使われてきました。 いま、その検証の多くをAIに任せられるようになってきています。 では、AIに「正しく動くか」を任せたら、QAは何をするのか。 この記事では、ZAICOのQAがいま考えていること、試していること、これから目指していることを書きます。...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--dvD-IRJR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%2522%25E6%25AD%25A3%25E3%2581%2597%25E3%2581%258F%25E5%258B%2595%25E3%2581%258F%25E3%2581%258B%2522%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581QA%25E3%2581%25AF%25E4%25BD%2595%25E3%2582%2592%25E3%2581%2599%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2581%25A4%25E3%2581%258F%25E3%2581%25A8%25E3%2581%2597%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzZlMzliMDI0ZTAuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:ZAICO%2520Developers%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzczMzBlOGQxMWEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[QAがClaude Codeで「困った」を1つずつコマンドにしていった話 | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/luup_developers/articles/qa-kasumidori-20261211</link>
+            <guid>https://zenn.dev/luup_developers/articles/qa-kasumidori-20261211</guid>
+            <pubDate>Fri, 11 Dec 2026 01:00:11 GMT</pubDate>
+            <description><![CDATA[本記事は、Luup Advent Calendar 2026の11日目の記事になります。 こんにちは、Luup Quality Team QAのかすみです。 去年は「QAがSREの業務を少し齧ってみた話」を書きましたが、今年はClaude Codeを使って、QA業務を回すための仕組み「QAパイプライン」を作った話を書こうと思います。 自分はシステムテストの設計・実行を中心にQAをやってきた人間で、]]></description>
+            <content:encoded><![CDATA[本記事は、Luup Advent Calendar 2026の11日目の記事になります。 こんにちは、Luup Quality Team QAのかすみです。 去年は「QAがSREの業務を少し齧ってみた話」を書きましたが、今年はClaude Codeを使って、QA業務を回すための仕組み「QAパイプライン」を作った話を書こうと思います。 自分はシステムテストの設計・実行を中心にQAをやってきた人間で、コードをバリバリ書いたりするエンジニアではありません。 そんな自分がGitHubのリポジトリを作り、コマンドを書き、PythonスクリプトをClaudeと一緒に育てていった記録です。 「AIでテ...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--RuqQedYJ--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:QA%25E3%2581%258CClaude%2520Code%25E3%2581%25A7%25E3%2580%258C%25E5%259B%25B0%25E3%2581%25A3%25E3%2581%259F%25E3%2580%258D%25E3%2582%25921%25E3%2581%25A4%25E3%2581%259A%25E3%2581%25A4%25E3%2582%25B3%25E3%2583%259E%25E3%2583%25B3%25E3%2583%2589%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Luup%2520Developers%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzliNWQ4OTQzNDYuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Luup%2520Developers%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2VmZjBlZjliNDYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[Rust の統合テストを1本のバイナリに束ねたらうれしいことだらけだった | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/estie/articles/45f10970472d52</link>
+            <guid>https://zenn.dev/estie/articles/45f10970472d52</guid>
+            <pubDate>Fri, 11 Dec 2026 01:00:10 GMT</pubDate>
+            <description><![CDATA[Rust のプロジェクトで cargo test を回すと、ソースを1行直しただけなのに1分以上待たされる。target/ を見ると数十 GB に膨らんでいて、Docker Desktop のディスクが埋まる。でも画面の Compiling はすぐ終わっていて、何にそんなに時間がかかっているのか分からない。そんな経験はないでしょうか。 こんにちは、株式会社estie（エスティ）でソフトウェアエンジ]]></description>
+            <content:encoded><![CDATA[Rust のプロジェクトで cargo test を回すと、ソースを1行直しただけなのに1分以上待たされる。target/ を見ると数十 GB に膨らんでいて、Docker Desktop のディスクが埋まる。でも画面の Compiling はすぐ終わっていて、何にそんなに時間がかかっているのか分からない。そんな経験はないでしょうか。 こんにちは、株式会社estie（エスティ）でソフトウェアエンジニアをしている mosson です。Rust でウェブアプリケーションを開発しています。 社内の同僚が書いた Rust のテストを実行するとき裏側で何が起きているか という記事があります。car...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--KAcjuAco--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Rust%2520%25E3%2581%25AE%25E7%25B5%25B1%25E5%2590%2588%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%25921%25E6%259C%25AC%25E3%2581%25AE%25E3%2583%2590%25E3%2582%25A4%25E3%2583%258A%25E3%2583%25AA%25E3%2581%25AB%25E6%259D%259F%25E3%2581%25AD%25E3%2581%259F%25E3%2582%2589%25E3%2581%2586%25E3%2582%258C%25E3%2581%2597%25E3%2581%2584%25E3%2581%2593%25E3%2581%25A8%25E3%2581%25A0%25E3%2582%2589%25E3%2581%2591%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:mosson%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzUwYzZlODUxOGQuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_40%2Cl_default:og-publication-connect-mark-v1_hx1oxd%2Cw_40%2Cx_214%2Cy_155/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:estie%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jTHVrMEpmcENrSktjYzNhM19NS1BrUUl2dFV1TGhJRnVVaEhPQzMtRHVaSnBZVEJXanM9czI1MC1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[年調とAIのひみつ　〜異動したQAエンジニアは気ままな年調ライフを謳歌する。〜 | QA - freee Developers Hub]]></title>
+            <link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day11</link>
+            <guid>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day11</guid>
+            <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
+            <description><![CDATA[こんにちは。freee人事労務でQAエンジニアをしているnunです。 freee QA Advent Calendar 2026 11日目です。 今年はちいかわのブームが絶大なものになりましたね。映画ちいかわによって裾野が広がったことで、元々の人気に拍車が掛かったと感じます。私も映画を7回見に行きました。あと1回だけ見に行く予定です。ハチワレ推しです。 ということで、タイトルの前半は「映画ふりかわ]]></description>
+            <content:encoded><![CDATA[こんにちは。freee人事労務でQAエンジニアをしているnunです。 freee QA Advent Calendar 2026 11日目です。 今年はちいかわのブームが絶大なものになりましたね。映画ちいかわによって裾野が広がったことで、元々の人気に拍車が掛かったと感じます。私も映画を7回見に行きました。あと1回だけ見に行く予定です。ハチワレ推しです。 ということで、タイトルの前半は「映画ふりかわ 年調とAIのひみつ」というニュアンスで付けています。なんかfreeeという名前で川の側にある会社。ふりかわ。 タイトルの後半は同じ「ちい」つながりでチー付与から取りました。2026年10月からアニメ…]]></content:encoded>
+            <enclosure length="0" type="image//10328749687206057058/14729835035351613516/1796950801" url="https://ogimage.blog.st-hatena.com/10328749687206057058/14729835035351613516/1796950801" alt="年調とAIのひみつ　〜異動したQAエンジニアは気ままな年調ライフを謳歌する。〜 - freee Developers Hub"/>
+        </item>
+        <item>
+            <title><![CDATA[iOS開発におけるSoftware Factory の実現に向けてIntegration Test を拡充させる | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/kauche/articles/1f9c1f993164ee</link>
+            <guid>https://zenn.dev/kauche/articles/1f9c1f993164ee</guid>
+            <pubDate>Fri, 11 Dec 2026 00:21:26 GMT</pubDate>
+            <description><![CDATA[この記事は カウシェ (Part 2) Advent Calendar 2026 の 11 日目の記事です。 こんにちは、カウシェでモバイルチームのエンジニアをしている nade（@nade_kaz）です。カウシェは「野菜がもらえるお買い物アプリ」で、毎日変わるセールや、アプリの中で作物を育てると商品を受け取れるゲームがあります。 カウシェでは、Coding Agent が開発の多くを自律的に担う]]></description>
+            <content:encoded><![CDATA[この記事は カウシェ (Part 2) Advent Calendar 2026 の 11 日目の記事です。 こんにちは、カウシェでモバイルチームのエンジニアをしている nade（@nade_kaz）です。カウシェは「野菜がもらえるお買い物アプリ」で、毎日変わるセールや、アプリの中で作物を育てると商品を受け取れるゲームがあります。 カウシェでは、Coding Agent が開発の多くを自律的に担う「Software Factory」の実現を目指しています。そのために、エージェントが自発的かつ継続的に改善活動を行える、より安全な開発環境を模索しています。モバイルのチームも、現在全力で取り組...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--yqoW-OrH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:iOS%25E9%2596%258B%25E7%2599%25BA%25E3%2581%25AB%25E3%2581%258A%25E3%2581%2591%25E3%2582%258BSoftware%2520Factory%2520%25E3%2581%25AE%25E5%25AE%259F%25E7%258F%25BE%25E3%2581%25AB%25E5%2590%2591%25E3%2581%2591%25E3%2581%25A6Integration%2520Test%2520%25E3%2582%2592%25E6%258B%25A1%25E5%2585%2585%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:nade%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0YzgwYTVkNzEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AB%25E3%2582%25A6%25E3%2582%25B7%25E3%2582%25A7%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhjMzAzZWI0ODYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[Pythonで作ったGUIアプリを組み合わせテスト（ペアワイズ法という時代遅れかもしれない手法でやってみる・前編） | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+            <link>https://qiita.com/metalaomishi/items/993a0c5ae1d597de4799</link>
+            <guid>https://qiita.com/metalaomishi/items/993a0c5ae1d597de4799</guid>
+            <pubDate>Thu, 10 Dec 2026 15:51:07 GMT</pubDate>
+            <description><![CDATA[先日作った Python アプリ（StreamlitでWebアプリ化）ですが、こいつを題材にして、アプリ開発超初心者が、pytest や GitHub Actions といった今風の方法を取り入れたソフトウェアテストをやってみようという試みです。目標設定題材は...]]></description>
+            <content:encoded><![CDATA[先日作った Python アプリ（StreamlitでWebアプリ化）ですが、こいつを題材にして、アプリ開発超初心者が、pytest や GitHub Actions といった今風の方法を取り入れたソフトウェアテストをやってみようという試みです。目標設定題材は...]]></content:encoded>
+            <enclosure length="0" type="image/1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjE0MTAzNTk1MyUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0yZWRmMzYzMmI0Nzg5MWNmNzkyMmY2ZWUzNWI3ZDFlMw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dc05f2f7ee2815023fd26d3576c113ff1" url="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMuZ2l0aHVidXNlcmNvbnRlbnQuY29tJTJGdSUyRjE0MTAzNTk1MyUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz0yZWRmMzYzMmI0Nzg5MWNmNzkyMmY2ZWUzNWI3ZDFlMw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Dc05f2f7ee2815023fd26d3576c113ff1?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UHl0aG9uJUUzJTgxJUE3JUU0JUJEJTlDJUUzJTgxJUEzJUUzJTgxJTlGR1VJJUUzJTgyJUEyJUUzJTgzJTk3JUUzJTgzJUFBJUUzJTgyJTkyJUU3JUI1JTg0JUUzJTgxJUJGJUU1JTkwJTg4JUUzJTgyJThGJUUzJTgxJTlCJUUzJTgzJTg2JUUzJTgyJUI5JUUzJTgzJTg4JUVGJUJDJTg4JUUzJTgzJTlBJUUzJTgyJUEyJUUzJTgzJUFGJUUzJTgyJUE0JUUzJTgyJUJBJUU2JUIzJTk1JUUzJTgxJUE4JUUzJTgxJTg0JUUzJTgxJTg2JUU2JTk5JTgyJUU0JUJCJUEzJUU5JTgxJTg1JUUzJTgyJThDJUUzJTgxJThCJUUzJTgyJTgyJUUzJTgxJTk3JUUzJTgyJThDJUUzJTgxJUFBJUUzJTgxJTg0JUU2JTg5JThCJUU2JUIzJTk1JUUzJTgxJUE3JUUzJTgyJTg0JUUzJTgxJUEzJUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgyJThCJUUyJTgwJUE2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZWVjYjFjN2RlOWIwOGI3MTZmYWU1NGE0ZTY5MmI4MWM&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtZXRhbGFvbWlzaGkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1mMTY5MTQ2ZWVmYmFhYzUyZTBlMjdkYmU2NzU3YzZmZg&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=9f75f937d55aff35b50764dc54318e6d"/>
+        </item>
+        <item>
+            <title><![CDATA[AI が書いたテストを人は信じられるか | yuden]]></title>
+            <link>https://note.com/ydn_/n/n62b6aa5d0168</link>
+            <guid>https://note.com/ydn_/n/n62b6aa5d0168</guid>
+            <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[adventar.org 私が信じるのは AI が書いたテストそのものではなく、そのテストを確かめる方法です。続きをみる]]></description>
+            <content:encoded><![CDATA[adventar.org 私が信じるのは AI が書いたテストそのものではなく、そのテストを確かめる方法です。続きをみる]]></content:encoded>
+            <enclosure length="0" type="png" url="https://d2l930y2yx77uc.cloudfront.net/production/social_images/30333a771115128b0913db498ffc9742e78ad96d.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI時代の開発プロセスを考えていたら、W字モデルに戻ってきた | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/neko3cs/articles/ai-era-w-model-and-documents</link>
+            <guid>https://zenn.dev/neko3cs/articles/ai-era-w-model-and-documents</guid>
+            <pubDate>Thu, 10 Dec 2026 14:43:00 GMT</pubDate>
+            <description><![CDATA[最近、pstack、TanStack Oracles、BDDといった言葉が流行っているみたいです。私にはよくわからなかったので、AI（Gemini）に聞きながら調べてみました。 ざっくり言うと、こんな感じです。 どれも「AIがものすごい速さでコードを書く時代に、品質と仕様をどう担保するか」という話なんですよね。 そこから壁打ちを続けていったら、最終的にSIerでおなじみのW字モデルに戻ってきました]]></description>
+            <content:encoded><![CDATA[最近、pstack、TanStack Oracles、BDDといった言葉が流行っているみたいです。私にはよくわからなかったので、AI（Gemini）に聞きながら調べてみました。 ざっくり言うと、こんな感じです。 どれも「AIがものすごい速さでコードを書く時代に、品質と仕様をどう担保するか」という話なんですよね。 そこから壁打ちを続けていったら、最終的にSIerでおなじみのW字モデルに戻ってきました。本稿では、そこにたどり着くまでに考えたことと、整理したドキュメント体系を書いてみます。 まず気になったのがpstackです。手順書をタスクごとに分けて、必要なものだけAIに読ませる作りは面白い...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--dDkfs05a--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AE%25E9%2596%258B%25E7%2599%25BA%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2582%25B9%25E3%2582%2592%25E8%2580%2583%25E3%2581%2588%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581W%25E5%25AD%2597%25E3%2583%25A2%25E3%2583%2587%25E3%2583%25AB%25E3%2581%25AB%25E6%2588%25BB%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%258D%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:neko3cs%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQzNzM0NmNjNmMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[仕様だけ読ませたAIと、コードも読ませたAIで、テスト観点はどう変わるか | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/kantenworks/articles/0558f118c3b7a0</link>
+            <guid>https://zenn.dev/kantenworks/articles/0558f118c3b7a0</guid>
+            <pubDate>Thu, 10 Dec 2026 14:06:35 GMT</pubDate>
+            <description><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 AIに仕様書を読ませてテスト観点を出させる、という使い方はだいぶ一般的になってきました。ただ、仕様だけを読ませると、出てくる観点は「仕様に書いてあることの言い換え」に寄りがちです。境界値や権限の観点は出てきますが、期待結果まで書けるかというと、仕様に書かれていない部分は質問止まりになります。 そこで、仕様に加えて実装コー]]></description>
+            <content:encoded><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 AIに仕様書を読ませてテスト観点を出させる、という使い方はだいぶ一般的になってきました。ただ、仕様だけを読ませると、出てくる観点は「仕様に書いてあることの言い換え」に寄りがちです。境界値や権限の観点は出てきますが、期待結果まで書けるかというと、仕様に書かれていない部分は質問止まりになります。 そこで、仕様に加えて実装コードも読ませると何が変わるのかを、架空の題材で実験しました。費用は0円、使ったのは無料のAIチャット（Claude無料版）です。 架空の「施設予約アプリ」を用意しました。一般利用者と施設管理者のロ...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--imjMyDI2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BB%2595%25E6%25A7%2598%25E3%2581%25A0%25E3%2581%2591%25E8%25AA%25AD%25E3%2581%25BE%25E3%2581%259B%25E3%2581%259FAI%25E3%2581%25A8%25E3%2580%2581%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2582%2582%25E8%25AA%25AD%25E3%2581%25BE%25E3%2581%259B%25E3%2581%259FAI%25E3%2581%25A7%25E3%2580%2581%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E8%25A6%25B3%25E7%2582%25B9%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2586%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kanten%2520Works%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSl8tdkZxc190VzVaT1BVQzg2N0M5MGtOaEpndjgxMGtheGFxYVlJUFNDa3Nfd3JRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[仕様だけ読ませたAIと、コードも読ませたAIで、テスト観点はどう変わるか | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/kantenworks/articles/0558f118c3b7a0</link>
+            <guid>https://zenn.dev/kantenworks/articles/0558f118c3b7a0</guid>
+            <pubDate>Thu, 10 Dec 2026 14:06:35 GMT</pubDate>
+            <description><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 AIに仕様書を読ませてテスト観点を出させる、という使い方はだいぶ一般的になってきました。ただ、仕様だけを読ませると、出てくる観点は「仕様に書いてあることの言い換え」に寄りがちです。境界値や権限の観点は出てきますが、期待結果まで書けるかというと、仕様に書かれていない部分は質問止まりになります。 そこで、仕様に加えて実装コー]]></description>
+            <content:encoded><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 AIに仕様書を読ませてテスト観点を出させる、という使い方はだいぶ一般的になってきました。ただ、仕様だけを読ませると、出てくる観点は「仕様に書いてあることの言い換え」に寄りがちです。境界値や権限の観点は出てきますが、期待結果まで書けるかというと、仕様に書かれていない部分は質問止まりになります。 そこで、仕様に加えて実装コードも読ませると何が変わるのかを、架空の題材で実験しました。費用は0円、使ったのは無料のAIチャット（Claude無料版）です。 架空の「施設予約アプリ」を用意しました。一般利用者と施設管理者のロ...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--imjMyDI2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BB%2595%25E6%25A7%2598%25E3%2581%25A0%25E3%2581%2591%25E8%25AA%25AD%25E3%2581%25BE%25E3%2581%259B%25E3%2581%259FAI%25E3%2581%25A8%25E3%2580%2581%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2582%2582%25E8%25AA%25AD%25E3%2581%25BE%25E3%2581%259B%25E3%2581%259FAI%25E3%2581%25A7%25E3%2580%2581%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E8%25A6%25B3%25E7%2582%25B9%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2586%25E5%25A4%2589%25E3%2582%258F%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Kanten%2520Works%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSl8tdkZxc190VzVaT1BVQzg2N0M5MGtOaEpndjgxMGtheGFxYVlJUFNDa3Nfd3JRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[CDCの挿入テスト。生成件数100行なのに開始CSVが99行なのはなぜ？ | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/halnex/articles/cdc-insert-row-count</link>
+            <guid>https://zenn.dev/halnex/articles/cdc-insert-row-count</guid>
+            <pubDate>Thu, 10 Dec 2026 09:48:15 GMT</pubDate>
+            <description><![CDATA[注文データの生成件数を100行にして、CDCの操作を「挿入」1件に設定しました。期待する適用後の行数は101行でしょうか。 ブラウザーで検証用データを生成する「テストデータ工房」では、この設定だと、最後の1行を挿入用に取り置きます。公開版で作ったZIPは 開始99行 → 挿入1件 → 適用後100行。主キー100は開始CSVに存在せず、挿入イベントで初めて登場します。 このZIPで、挿入前にキーが]]></description>
+            <content:encoded><![CDATA[注文データの生成件数を100行にして、CDCの操作を「挿入」1件に設定しました。期待する適用後の行数は101行でしょうか。 ブラウザーで検証用データを生成する「テストデータ工房」では、この設定だと、最後の1行を挿入用に取り置きます。公開版で作ったZIPは 開始99行 → 挿入1件 → 適用後100行。主キー100は開始CSVに存在せず、挿入イベントで初めて登場します。 このZIPで、挿入前にキーが存在しないことと、挿入後にその注文の全列が期待どおりであることを確かめます。最後に、わざと金額だけを変えて、行数チェックでは見つからない失敗も再現します。 テストデータ工房 を開き、初期状態の ...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--KJu_I3ry--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:CDC%25E3%2581%25AE%25E6%258C%25BF%25E5%2585%25A5%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2580%2582%25E7%2594%259F%25E6%2588%2590%25E4%25BB%25B6%25E6%2595%25B0100%25E8%25A1%258C%25E3%2581%25AA%25E3%2581%25AE%25E3%2581%25AB%25E9%2596%258B%25E5%25A7%258BCSV%25E3%2581%258C99%25E8%25A1%258C%25E3%2581%25AA%25E3%2581%25AE%25E3%2581%25AF%25E3%2581%25AA%25E3%2581%259C%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Halnex%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk2MTE1NzNkYzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[新フレームワーク e2e で、AIに毎朝サイトを探索（explore）してもらうことにしました | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/freddiefujiwara/articles/e2e-ai-explore-every-morning</link>
+            <guid>https://zenn.dev/freddiefujiwara/articles/e2e-ai-explore-every-morning</guid>
+            <pubDate>Thu, 10 Dec 2026 03:00:00 GMT</pubDate>
+            <description><![CDATA[この記事は、個人ブログに掲載した記事の転載です。 この記事は、e2e Advent Calendar 2026 12月10日の記事です。 私のホームページとブログには、壊れていないか確かめる自動テストがあります。そこに、新しいフレームワーク e2e を少しだけ足しました。主役は今までどおり Playwright で、e2e は「スパイス」です。 e2e は、自然言語の指示でAIエージェントがブラウ]]></description>
+            <content:encoded><![CDATA[この記事は、個人ブログに掲載した記事の転載です。 この記事は、e2e Advent Calendar 2026 12月10日の記事です。 私のホームページとブログには、壊れていないか確かめる自動テストがあります。そこに、新しいフレームワーク e2e を少しだけ足しました。主役は今までどおり Playwright で、e2e は「スパイス」です。 e2e は、自然言語の指示でAIエージェントがブラウザを操作するテストフレームワークです（2026年12月1日時点でバージョン0.26、まだ1.0前）。決定的な書き方もできますが、私が使っているのは探索（explore）だけです。探索的テストのチ...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--ZuCZ2jV2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%2596%25B0%25E3%2583%2595%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%2520e2e%2520%25E3%2581%25A7%25E3%2580%2581AI%25E3%2581%25AB%25E6%25AF%258E%25E6%259C%259D%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2582%2592%25E6%258E%25A2%25E7%25B4%25A2%25EF%25BC%2588explore%25EF%25BC%2589%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E3%2582%2589%25E3%2581%2586%25E3%2581%2593%25E3%2581%25A8%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25BE%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%2597%25A4%25E5%258E%259F%25E5%258F%25B2%25E5%2592%258C%25EF%25BD%259C%25E5%25B7%259D%25E5%258F%25A3%25E3%2582%2592%25E6%25AD%25A9%25E3%2581%258FQA%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2g1Rll0Tk1KcmFyMGl3NG1IUGJObWpoVDBWMTF2cTd4U2FiYk04OG1jPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[ドメイン知識起因の障害を減らす！QA主導で始めた税務勉強会とカリキュラム設計の工夫 | QA - freee Developers Hub]]></title>
+            <link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day10</link>
+            <guid>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day10</guid>
+            <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+            <description><![CDATA[こんにちは。freee申告のQAを担当しているkanekoです。 freee QA Advent Calendar 2026 10日目です。 この記事ではQAに役立つ年末調整の勉強会の講師をしたことについてお話しします。 年末調整ドメインの難しさと法改正 「freee申告」は法人税や消費税、所得税などの税務申告をクラウド上で書類作成から電子申告までできるプロダクトです。 私はその中で年末調整のQA]]></description>
+            <content:encoded><![CDATA[こんにちは。freee申告のQAを担当しているkanekoです。 freee QA Advent Calendar 2026 10日目です。 この記事ではQAに役立つ年末調整の勉強会の講師をしたことについてお話しします。 年末調整ドメインの難しさと法改正 「freee申告」は法人税や消費税、所得税などの税務申告をクラウド上で書類作成から電子申告までできるプロダクトです。 私はその中で年末調整のQAを担当しています。 会社員であれば誰でも一度は経験したことのある年末調整ですが、年に一度しか行わないので慣れるのは難しい面があります。 これはQAに関しても同じことです。 独特な名称が多く意識的に覚え…]]></content:encoded>
+            <enclosure length="0" type="jpg" url="https://cdn.image.st-hatena.com/image/scale/a5495b6fafd60da27b92f23b65066f06d011b20c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fy%2Fyk-f%2F20261203%2F20261203185022.jpg" alt="ドメイン知識起因の障害を減らす！QA主導で始めた税務勉強会とカリキュラム設計の工夫 - freee Developers Hub"/>
+        </item>
+        <item>
+            <title><![CDATA[AIに実装を任せる前に、決めておきたい3つのこと | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/luizfigueiredo/articles/4e9fd27327df3a</link>
+            <guid>https://zenn.dev/luizfigueiredo/articles/4e9fd27327df3a</guid>
+            <pubDate>Thu, 10 Dec 2026 00:47:16 GMT</pubDate>
+            <description><![CDATA[PRを開いてから、「そもそも、この挙動に変えてよいのか」を議論する。 AIがコードとテストを短時間で生成しても、その問いは残ります。実装前に仕様が曖昧なままだと、レビュー担当者が差分から読み解くことになるからです。 私は、差分の読み方とあわせて、何を決めてからAIに実装を任せるかも見直したいと考えています。 PRを出す人とレビューする人が着手前に共有したいのは、「解決する問題」「失敗した場合の影響]]></description>
+            <content:encoded><![CDATA[PRを開いてから、「そもそも、この挙動に変えてよいのか」を議論する。 AIがコードとテストを短時間で生成しても、その問いは残ります。実装前に仕様が曖昧なままだと、レビュー担当者が差分から読み解くことになるからです。 私は、差分の読み方とあわせて、何を決めてからAIに実装を任せるかも見直したいと考えています。 PRを出す人とレビューする人が着手前に共有したいのは、「解決する問題」「失敗した場合の影響」「受け入れ条件」の3つです。PRを出すときは、何を確かめ、どんな結果だったかを追記します。Mem0とMetaの事例を手がかりに、小さな変更にも使えるIssue・PR用のテンプレートにまとめます...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--lDvFXg0O--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E5%25AE%259F%25E8%25A3%2585%25E3%2582%2592%25E4%25BB%25BB%25E3%2581%259B%25E3%2582%258B%25E5%2589%258D%25E3%2581%25AB%25E3%2580%2581%25E6%25B1%25BA%25E3%2582%2581%25E3%2581%25A6%25E3%2581%258A%25E3%2581%258D%25E3%2581%259F%25E3%2581%25843%25E3%2581%25A4%25E3%2581%25AE%25E3%2581%2593%25E3%2581%25A8%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Luiz%2520Figueiredo%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcwZjc1ZTdiZWQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[Snowflake AppRuntimeでE2Eテストを自動化するための構成を考える | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/finatext/articles/snowflake-app-runtime-e2etest</link>
+            <guid>https://zenn.dev/finatext/articles/snowflake-app-runtime-e2etest</guid>
+            <pubDate>Thu, 10 Dec 2026 00:25:16 GMT</pubDate>
+            <description><![CDATA[Snowflake Partner Championアドベントカレンダー10日目の記事です。 下記よりSnowflake Partner Championが記事を執筆していますので是非ご確認ください。 こんにちは。ナウキャストでエンジニアをしているTakumiです。 AppRuntime（SPCS）がGA，ServerlessもPublic Previewとなり，SnowflakeでWebアプリを]]></description>
+            <content:encoded><![CDATA[Snowflake Partner Championアドベントカレンダー10日目の記事です。 下記よりSnowflake Partner Championが記事を執筆していますので是非ご確認ください。 こんにちは。ナウキャストでエンジニアをしているTakumiです。 AppRuntime（SPCS）がGA，ServerlessもPublic Previewとなり，SnowflakeでWebアプリを構築するのが楽になったなぁと思う今日この頃です。 自分もAppRuntimeを活用していますが，Snowflake App RuntimeにおけるE2Eテスト，どうしていますか？ ユニットテスト...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--VjD_-E-m--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Snowflake%2520AppRuntime%25E3%2581%25A7E2E%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E8%2587%25AA%25E5%258B%2595%25E5%258C%2596%25E3%2581%2599%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E6%25A7%258B%25E6%2588%2590%25E3%2582%2592%25E8%2580%2583%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Takumi%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NjOTE1NmJhMjEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Finatext%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSndYS25Zank3VE1YdFBCcUFERHhsZmNHRzlxZ1g0Mi1CUlFCQlpZeTJrZ1pNVVEwaz1zOTYtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[陣営を半々にしても、対戦テストが偏る理由 | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/kyusuya/articles/side-swap-is-not-enough</link>
+            <guid>https://zenn.dev/kyusuya/articles/side-swap-is-not-enough</guid>
+            <pubDate>Thu, 10 Dec 2026 00:21:56 GMT</pubDate>
+            <description><![CDATA[対戦ゲームの検証で、北と南を同じ回数ずつ試した。陣形も2種類、同じ回数ずつ使った。それでも、組み合わせしだいで「全勝」にも「全敗」にも見える。勝率を集計する前に、開始側と陣形を掛け合わせた4マスを埋めると、何を比べていないかが見えてくる。 同じ相手・同じマップ・同じ規則で、調べたい編成Aの開始側と陣形（初期配置）だけを変えるとする。まずは仕組みが見えるよう、勝敗を次のように仮定する。 「北・狭い」]]></description>
+            <content:encoded><![CDATA[対戦ゲームの検証で、北と南を同じ回数ずつ試した。陣形も2種類、同じ回数ずつ使った。それでも、組み合わせしだいで「全勝」にも「全敗」にも見える。勝率を集計する前に、開始側と陣形を掛け合わせた4マスを埋めると、何を比べていないかが見えてくる。 同じ相手・同じマップ・同じ規則で、調べたい編成Aの開始側と陣形（初期配置）だけを変えるとする。まずは仕組みが見えるよう、勝敗を次のように仮定する。 「北・狭い」「南・広い」だけ回すと 2戦2勝。 「北・広い」「南・狭い」だけ回すと 2戦0勝。 どちらも北と南が1戦ずつ、狭い陣形と広い陣形も1戦ずつ。数だけ見れば同じだ。席替えはした。ついでに陣形まで替え...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--k2zAC5JB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2599%25A3%25E5%2596%25B6%25E3%2582%2592%25E5%258D%258A%25E3%2580%2585%25E3%2581%25AB%25E3%2581%2597%25E3%2581%25A6%25E3%2582%2582%25E3%2580%2581%25E5%25AF%25BE%25E6%2588%25A6%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%258C%25E5%2581%258F%25E3%2582%258B%25E7%2590%2586%25E7%2594%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E6%2580%25A5%25E9%25A0%2588%25E5%25B1%258B%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IxYWQ4MTZjYWUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[Godotでテストは通るのに、ボタンが押せない | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/kyusuya/articles/godot-button-signal-vs-click</link>
+            <guid>https://zenn.dev/kyusuya/articles/godot-button-signal-vs-click</guid>
+            <pubDate>Thu, 10 Dec 2026 00:19:36 GMT</pubDate>
+            <description><![CDATA[Godotでボタンの pressed を直接発火させるテストは通るのに、画面では押せない。透明なパネルを一枚置くだけで、この食い違いを再現できた。ボタンの処理を試すテストと、クリックがボタンまで届くかを試すテストを分けると、この手のバグを拾える。 Control の下に Button を置き、同じ位置・大きさの ColorRect をあとから追加する。色のアルファ値はゼロ。見た目にはボタンしかない]]></description>
+            <content:encoded><![CDATA[Godotでボタンの pressed を直接発火させるテストは通るのに、画面では押せない。透明なパネルを一枚置くだけで、この食い違いを再現できた。ボタンの処理を試すテストと、クリックがボタンまで届くかを試すテストを分けると、この手のバグを拾える。 Control の下に Button を置き、同じ位置・大きさの ColorRect をあとから追加する。色のアルファ値はゼロ。見た目にはボタンしかないが、ColorRect は表示中で、入力の扱いは mouse_filter が決める。透明になったのは見た目だけ。受付の仕事はちゃんと続けていた。 同じボタンに対して、次の二通りで presse...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--jUK9PmEV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Godot%25E3%2581%25A7%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25AF%25E9%2580%259A%25E3%2582%258B%25E3%2581%25AE%25E3%2581%25AB%25E3%2580%2581%25E3%2583%259C%25E3%2582%25BF%25E3%2583%25B3%25E3%2581%258C%25E6%258A%25BC%25E3%2581%259B%25E3%2581%25AA%25E3%2581%2584%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E6%2580%25A5%25E9%25A0%2588%25E5%25B1%258B%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2IxYWQ4MTZjYWUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[評価は失敗なのに、レポートの「実際の値」は正解だった | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/yusuke_shiki/articles/failed-case-matching-sample</link>
+            <guid>https://zenn.dev/yusuke_shiki/articles/failed-case-matching-sample</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:09 GMT</pubDate>
+            <description><![CDATA[期待値はX。実際の値もX。それなのに、レポートではこのケースが失敗に入っています。比較関数が壊れたように見えますが、実際に直したのは比較が済んだ後のコードでした。 私が開発している評価ツールacyclic-evalでは、同じケースを何度か試せます。試した回ごとの記録はobservations.jsonlに残し、後からまとめて採点します。採点そのものは合っていても、失敗例としてどの回を見せるかで、読]]></description>
+            <content:encoded><![CDATA[期待値はX。実際の値もX。それなのに、レポートではこのケースが失敗に入っています。比較関数が壊れたように見えますが、実際に直したのは比較が済んだ後のコードでした。 私が開発している評価ツールacyclic-evalでは、同じケースを何度か試せます。試した回ごとの記録はobservations.jsonlに残し、後からまとめて採点します。採点そのものは合っていても、失敗例としてどの回を見せるかで、読む側が疑う場所は変わります。 PR #11の回帰テストに合わせ、次の順で4件を並べました。すべて期待値がXの同じケースです。サンプル番号は0から始まり、記録を読む順番とは独立しています。 このデ...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--gcpAcrdE--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E8%25A9%2595%25E4%25BE%25A1%25E3%2581%25AF%25E5%25A4%25B1%25E6%2595%2597%25E3%2581%25AA%25E3%2581%25AE%25E3%2581%25AB%25E3%2580%2581%25E3%2583%25AC%25E3%2583%259D%25E3%2583%25BC%25E3%2583%2588%25E3%2581%25AE%25E3%2580%258C%25E5%25AE%259F%25E9%259A%259B%25E3%2581%25AE%25E5%2580%25A4%25E3%2580%258D%25E3%2581%25AF%25E6%25AD%25A3%25E8%25A7%25A3%25E3%2581%25A0%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E5%25BF%2597%25E5%25B2%2590%25E5%258B%2587%25E4%25BB%258B%2520%252F%2520Yusuke%2520Shiki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I3N2FkZjAzYjguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[AIのミスを5か月で55件記録してわかった「AIが間違える型」 | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/deepgroove_blog/articles/86d587e8fac074</link>
+            <guid>https://zenn.dev/deepgroove_blog/articles/86d587e8fac074</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:09 GMT</pubDate>
+            <description><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の10日目の記事です。 株式会社Deep GrooveでQAエンジニアをしている沖野です。 私は普段、複数の顧客製品の品質保証を担当しており、テスト戦略・計画の立案からテスト設計、不具合分析、テスト自動化など、日常的にAIと一緒に行っています。 このアドベントカレンダーでは、4日目にも AIがテストを]]></description>
+            <content:encoded><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の10日目の記事です。 株式会社Deep GrooveでQAエンジニアをしている沖野です。 私は普段、複数の顧客製品の品質保証を担当しており、テスト戦略・計画の立案からテスト設計、不具合分析、テスト自動化など、日常的にAIと一緒に行っています。 このアドベントカレンダーでは、4日目にも AIがテストを書いて実行する時代に、QAが決めるべき「不具合の深さ」と、品質保証部門としての役割 という記事を書いています。16日目と21日目にも投稿する予定ですので、併せてご覧ください。 私は普段からテスト...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--DR4TCwYx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AE%25E3%2583%259F%25E3%2582%25B9%25E3%2582%25925%25E3%2581%258B%25E6%259C%2588%25E3%2581%25A755%25E4%25BB%25B6%25E8%25A8%2598%25E9%258C%25B2%25E3%2581%2597%25E3%2581%25A6%25E3%2582%258F%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2580%258CAI%25E3%2581%258C%25E9%2596%2593%25E9%2581%2595%25E3%2581%2588%25E3%2582%258B%25E5%259E%258B%25E3%2580%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:oki%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY2NjJhOTMwYjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Deep%2520Groove%2520Product%2520%2526...%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA4NDg2OGZmMmIuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[GoogleのARTEMISをCompose UIテストと比べてみた | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/unite_techblog/articles/249ec1b57e3535</link>
+            <guid>https://zenn.dev/unite_techblog/articles/249ec1b57e3535</guid>
+            <pubDate>Thu, 10 Dec 2026 00:00:07 GMT</pubDate>
+            <description><![CDATA[この記事はマルイユナイト エンジニアアドベントカレンダー2026 の 10日目の記事です。 ほかの日の記事は、こちらの記事から一覧で見られます。 なお、noteでもアドベントカレンダーを開催しています。 技術以外のテーマに関する記事も公開していますので、ぜひこちらもご覧ください。 AIエージェントにUIテストを任せられるのか。GoogleのARTEMISを、わざとバグを入れたアプリで、Compos]]></description>
+            <content:encoded><![CDATA[この記事はマルイユナイト エンジニアアドベントカレンダー2026 の 10日目の記事です。 ほかの日の記事は、こちらの記事から一覧で見られます。 なお、noteでもアドベントカレンダーを開催しています。 技術以外のテーマに関する記事も公開していますので、ぜひこちらもご覧ください。 AIエージェントにUIテストを任せられるのか。GoogleのARTEMISを、わざとバグを入れたアプリで、Compose UIテストや別のAIエージェントツール（mobilerun）と比べて確かめました。 google/artemis は、Googleが公開しているOSSです。自然言語で指示すると、AIエージェ...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--j_7Q-Pc2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Google%25E3%2581%25AEARTEMIS%25E3%2582%2592Compose%2520UI%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2581%25A8%25E6%25AF%2594%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:Q%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhjYjU5ZmQxMWEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%25E3%2583%259E%25E3%2583%25AB%25E3%2582%25A4%25E3%2583%25A6%25E3%2583%258A%25E3%2582%25A4%25E3%2583%2588%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSkhQcG9wUlZCT3Y3UGItLWx3b3JzcVJVZG05bTZHVk5UNDFUZjRqVGlNNzZhZFFNUT1zMjUwLWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[ゲーム QA のテストケース作成、AI に任せたところと任せなかったところ | Zennの「Test」のフィード]]></title>
+            <link>https://zenn.dev/kai_yama/articles/4008156c79a3d4</link>
+            <guid>https://zenn.dev/kai_yama/articles/4008156c79a3d4</guid>
+            <pubDate>Wed, 09 Dec 2026 23:00:05 GMT</pubDate>
+            <description><![CDATA[本記事は、Applibot Advent Calendar 2026 の 10 日目の記事です。 前日の記事は @taroshun_v2 さんの「現場の困りごとを、継続的な改善につなげる ― 開発改善チームの取り組み」でした。 その改善の一環として実際に進めていることについて記載させていただきます。 「AI でテストケースを作る」と聞くと、仕様書を LLM に渡して TC を出力させる形を思い浮か]]></description>
+            <content:encoded><![CDATA[本記事は、Applibot Advent Calendar 2026 の 10 日目の記事です。 前日の記事は @taroshun_v2 さんの「現場の困りごとを、継続的な改善につなげる ― 開発改善チームの取り組み」でした。 その改善の一環として実際に進めていることについて記載させていただきます。 「AI でテストケースを作る」と聞くと、仕様書を LLM に渡して TC を出力させる形を思い浮かべるかもしれません。実際に作ってみると、AI に任せないと決めた部分 のほうが、結果を大きく左右しました。 この記事では、次の 3 つを中心に書きます。 LLM に任せた部分と、あえて任せなかっ...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--XdQAoDNy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%2520QA%2520%25E3%2581%25AE%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%25E4%25BD%259C%25E6%2588%2590%25E3%2580%2581AI%2520%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%259F%25E3%2581%25A8%25E3%2581%2593%25E3%2582%258D%25E3%2581%25A8%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25A8%25E3%2581%2593%25E3%2582%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yama_kai%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdlMTJiYTExMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[ゲーム QA のテストケース作成、AI に任せたところと任せなかったところ | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/kai_yama/articles/4008156c79a3d4</link>
+            <guid>https://zenn.dev/kai_yama/articles/4008156c79a3d4</guid>
+            <pubDate>Wed, 09 Dec 2026 23:00:05 GMT</pubDate>
+            <description><![CDATA[本記事は、Applibot Advent Calendar 2026 の 10 日目の記事です。 前日の記事は @taroshun_v2 さんの「現場の困りごとを、継続的な改善につなげる ― 開発改善チームの取り組み」でした。 その改善の一環として実際に進めていることについて記載させていただきます。 「AI でテストケースを作る」と聞くと、仕様書を LLM に渡して TC を出力させる形を思い浮か]]></description>
+            <content:encoded><![CDATA[本記事は、Applibot Advent Calendar 2026 の 10 日目の記事です。 前日の記事は @taroshun_v2 さんの「現場の困りごとを、継続的な改善につなげる ― 開発改善チームの取り組み」でした。 その改善の一環として実際に進めていることについて記載させていただきます。 「AI でテストケースを作る」と聞くと、仕様書を LLM に渡して TC を出力させる形を思い浮かべるかもしれません。実際に作ってみると、AI に任せないと決めた部分 のほうが、結果を大きく左右しました。 この記事では、次の 3 つを中心に書きます。 LLM に任せた部分と、あえて任せなかっ...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--XdQAoDNy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B2%25E3%2583%25BC%25E3%2583%25A0%2520QA%2520%25E3%2581%25AE%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%25B1%25E3%2583%25BC%25E3%2582%25B9%25E4%25BD%259C%25E6%2588%2590%25E3%2580%2581AI%2520%25E3%2581%25AB%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%259F%25E3%2581%25A8%25E3%2581%2593%25E3%2582%258D%25E3%2581%25A8%25E4%25BB%25BB%25E3%2581%259B%25E3%2581%25AA%25E3%2581%258B%25E3%2581%25A3%25E3%2581%259F%25E3%2581%25A8%25E3%2581%2593%25E3%2582%258D%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:yama_kai%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdlMTJiYTExMzQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[SESから自社開発に転職したQAエンジニアが感じた、役割の変化とAI時代に活きた経験 | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+            <link>https://qiita.com/skataoka/items/2a4bdd30486255fcf083</link>
+            <guid>https://qiita.com/skataoka/items/2a4bdd30486255fcf083</guid>
+            <pubDate>Wed, 09 Dec 2026 22:05:42 GMT</pubDate>
+            <description><![CDATA[はじめにこんにちは！ KIYOラーニング株式会社でQAエンジニアをしている @skataoka です。今回初めて記事を投稿しますSESで約4年QAエンジニアとして働いた後、2026年7月にKIYOラーニング株式会社へ転職しました。現在は主にAirCourseのQAを...]]></description>
+            <content:encoded><![CDATA[はじめにこんにちは！ KIYOラーニング株式会社でQAエンジニアをしている @skataoka です。今回初めて記事を投稿しますSESで約4年QAエンジニアとして働いた後、2026年7月にKIYOラーニング株式会社へ転職しました。現在は主にAirCourseのQAを...]]></content:encoded>
+            <enclosure length="0" type="image/1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM4MTU0JTJGNzEyMzE5NTdiODAwODczZTE2MWQxZjU4OTdhZjIzYzIxYjU2MGIxMSUyRmxhcmdlLnBuZyUzRjE3OTU2NzQ5MzQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTM3MjZkOGM1MTM2OGE4NzM4Nzk2Y2IxNDYxNGMxZjY5%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY3ZDBiOWY2YjFkYjU2MzI4NzZmOGQxNGU3MTdjM2ViNzczNDdmYTVjJTJGb3JpZ2luYWwuanBnJTNGMTczNDQyNjk2Mj9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz0zMDdmNGZkNjE3YmJiZmEyNmIyMDlkNzdlY2Q2YmVhZQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D15bbd11c3f66d5418c8de5c75ff834b4" url="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTM4MTU0JTJGNzEyMzE5NTdiODAwODczZTE2MWQxZjU4OTdhZjIzYzIxYjU2MGIxMSUyRmxhcmdlLnBuZyUzRjE3OTU2NzQ5MzQ_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTM3MjZkOGM1MTM2OGE4NzM4Nzk2Y2IxNDYxNGMxZjY5%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY3ZDBiOWY2YjFkYjU2MzI4NzZmOGQxNGU3MTdjM2ViNzczNDdmYTVjJTJGb3JpZ2luYWwuanBnJTNGMTczNDQyNjk2Mj9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz0zMDdmNGZkNjE3YmJiZmEyNmIyMDlkNzdlY2Q2YmVhZQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D15bbd11c3f66d5418c8de5c75ff834b4?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9U0VTJUUzJTgxJThCJUUzJTgyJTg5JUU4JTg3JUFBJUU3JUE0JUJFJUU5JTk2JThCJUU3JTk5JUJBJUUzJTgxJUFCJUU4JUJCJUEyJUU4JTgxJUI3JUUzJTgxJTk3JUUzJTgxJTlGUUElRTMlODIlQTglRTMlODMlQjMlRTMlODIlQjglRTMlODMlOEIlRTMlODIlQTIlRTMlODElOEMlRTYlODQlOUYlRTMlODElOTglRTMlODElOUYlRTMlODAlODElRTUlQkQlQjklRTUlODklQjIlRTMlODElQUUlRTUlQTQlODklRTUlOEMlOTYlRTMlODElQThBSSVFNiU5OSU4MiVFNCVCQiVBMyVFMyU4MSVBQiVFNiVCNCVCQiVFMyU4MSU4RCVFMyU4MSU5RiVFNyVCNSU4QyVFOSVBOCU5MyZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWViZDhlZDM1ZjRhYzFiZWVhM2Y5Njg2MDNjYTE0MTg5&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBza2F0YW9rYSZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTliZDhjMjg0NjU2NTk5N2VmYWQwN2QzOWYyYTFiYzdj&amp;blend-x=242&amp;blend-y=454&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;txt64=S0lZT-ODqeODvOODi-ODs-OCsOagquW8j-S8muekvg&amp;txt-x=242&amp;txt-y=539&amp;txt-width=838&amp;txt-clip=end%2Cellipsis&amp;txt-color=%233A3C3C&amp;txt-font=Hiragino%20Sans%20W6&amp;txt-size=28&amp;s=bcdd34ce5c17f3bb366d3a22ade32516"/>
+        </item>
+        <item>
+            <title><![CDATA[PlaywrightのPage ObjectはLocatorを隠すべきか？ | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/litalico/articles/47a7c972645bbe</link>
+            <guid>https://zenn.dev/litalico/articles/47a7c972645bbe</guid>
+            <pubDate>Wed, 09 Dec 2026 22:00:05 GMT</pubDate>
+            <description><![CDATA[この記事はLITALICO Advent Calendar 2026シリーズ4の10日目の記事です。 こんにちは。QAエンジニアのkmrzkです。 みなさま、Claude Codeなどのコーディングエージェントは活用されていますでしょうか。私はまだまだこれからですが、活用方法として真っ先に思い浮かぶのは、自動テストの実装です。 私の所属するQAチームには、開発経験者以外にも、障害福祉ドメインに詳し]]></description>
+            <content:encoded><![CDATA[この記事はLITALICO Advent Calendar 2026シリーズ4の10日目の記事です。 こんにちは。QAエンジニアのkmrzkです。 みなさま、Claude Codeなどのコーディングエージェントは活用されていますでしょうか。私はまだまだこれからですが、活用方法として真っ先に思い浮かぶのは、自動テストの実装です。 私の所属するQAチームには、開発経験者以外にも、障害福祉ドメインに詳しい方、ソフトウェアテストに詳しい方など、様々な経歴のメンバーがいます。そのため、全員が自動テストの実装に慣れているとは限りません。一方で、生成AIの活用により開発速度が向上する中で、リリース時に...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--4giTnmgN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Playwright%25E3%2581%25AEPage%2520Object%25E3%2581%25AFLocator%25E3%2582%2592%25E9%259A%25A0%25E3%2581%2599%25E3%2581%25B9%25E3%2581%258D%25E3%2581%258B%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kmrzk%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ViZDAyMzQ1MjcuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:LITALICO%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly96ZW5uLWRldi5naXRodWIuaW8vZGVmYXVsdC1hdmF0YXJzL2Rhcmsvay5wbmc=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[AIDDによるテスト自動化を通して感じた、生成AIとの向き合い方 | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+            <link>https://qiita.com/tech-journey/items/d8fc9dbd13a89cd2884b</link>
+            <guid>https://qiita.com/tech-journey/items/d8fc9dbd13a89cd2884b</guid>
+            <pubDate>Wed, 09 Dec 2026 15:53:49 GMT</pubDate>
+            <description><![CDATA[こんな方に向けた記事です生成AIの回答が正しいのか、自分では判断できず不安な方テスト自動化やAIDDの現場で、エラーの調査をAIに任せている方IT業界に入ったばかりで、AIとの付き合い方に迷っている方この記事で分かることAIの調査結果が外れていた、実際の例...]]></description>
+            <content:encoded><![CDATA[こんな方に向けた記事です生成AIの回答が正しいのか、自分では判断できず不安な方テスト自動化やAIDDの現場で、エラーの調査をAIに任せている方IT業界に入ったばかりで、AIとの付き合い方に迷っている方この記事で分かることAIの調査結果が外れていた、実際の例...]]></content:encoded>
+            <enclosure length="0" type="image/1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkZhYjdjYmFhMTUzNjU4ZWYyNjZjOTVjMTVjYWJiYTY3Yz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NmY2MmRiYjgzMDQyNGFmZWNkOGQ3M2UyNmQyZGY5NjM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D2132d0f6ab97e2e3b6f2f3f6c6c5026f" url="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkZhYjdjYmFhMTUzNjU4ZWYyNjZjOTVjMTVjYWJiYTY3Yz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9NmY2MmRiYjgzMDQyNGFmZWNkOGQ3M2UyNmQyZGY5NjM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D2132d0f6ab97e2e3b6f2f3f6c6c5026f?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QUlERCVFMyU4MSVBQiVFMyU4MiU4OCVFMyU4MiU4QiVFMyU4MyU4NiVFMyU4MiVCOSVFMyU4MyU4OCVFOCU4NyVBQSVFNSU4QiU5NSVFNSU4QyU5NiVFMyU4MiU5MiVFOSU4MCU5QSVFMyU4MSU5NyVFMyU4MSVBNiVFNiU4NCU5RiVFMyU4MSU5OCVFMyU4MSU5RiVFMyU4MCU4MSVFNyU5NCU5RiVFNiU4OCU5MEFJJUUzJTgxJUE4JUUzJTgxJUFFJUU1JTkwJTkxJUUzJTgxJThEJUU1JTkwJTg4JUUzJTgxJTg0JUU2JTk2JUI5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9OWY2NmY1NTBiOWVkZjBjM2M1OWM1NTg0OWQxNTJmM2U&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0ZWNoLWpvdXJuZXkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1kNGRkNmU3ZWM0ZDlmNzA4YTI4ZTA1MjQxZDU3MzUwNg&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=a08ec1acd0da65672b10508694f23d4a"/>
+        </item>
+        <item>
+            <title><![CDATA[判断は人に、実行はAIに。Agent SkillsとMagicPod MCPサーバーで実現するバッチ分析の自動化 | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/genda_jp/articles/9fc84b211ed00b</link>
+            <guid>https://zenn.dev/genda_jp/articles/9fc84b211ed00b</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:06 GMT</pubDate>
+            <description><![CDATA[こんにちは、Platform Engineering部 QAの池上です。GENDAではMagicPodを使ったE2Eテスト自動化を複数のプロダクトで運用しています。 前回の記事では、ClaudeのAgent SkillsとMagicPod MCPサーバーを組み合わせて、バッチ実行結果のレビューやアプリファイルの整理といったQAの定型業務を標準化した取り組みを紹介しました。 本記事ではその取り組みを]]></description>
+            <content:encoded><![CDATA[こんにちは、Platform Engineering部 QAの池上です。GENDAではMagicPodを使ったE2Eテスト自動化を複数のプロダクトで運用しています。 前回の記事では、ClaudeのAgent SkillsとMagicPod MCPサーバーを組み合わせて、バッチ実行結果のレビューやアプリファイルの整理といったQAの定型業務を標準化した取り組みを紹介しました。 本記事ではその取り組みを運用に発展させた事例をご紹介します。前回作成したバッチ実行結果のレビューSkillをアップデートし、Claudeのスケジュール済みタスクで定期実行するようにした取り組みと、AIの判定を人が検証し...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--EpX83tdM--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2588%25A4%25E6%2596%25AD%25E3%2581%25AF%25E4%25BA%25BA%25E3%2581%25AB%25E3%2580%2581%25E5%25AE%259F%25E8%25A1%258C%25E3%2581%25AFAI%25E3%2581%25AB%25E3%2580%2582Agent%2520Skills%25E3%2581%25A8MagicPod%2520MCP%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%25E3%2581%25A7%25E5%25AE%259F%25E7%258F%25BE%25E3%2581%2599%25E3%2582%258B%25E3%2583%2590%25E3%2583%2583%25E3%2583%2581%25E5%2588%2586%25E6%259E%2590%25E3%2581%25AE%25E8%2587%25AA%25E5%258B%2595%25E5%258C%2596%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:GENDA%2520%25E5%2585%25AC%25E5%25BC%258F%25E3%2582%25A2%25E3%2582%25AB%25E3%2582%25A6%25E3%2583%25B3%25E3%2583%2588%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzNiM2M1MjhkNjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:GENDA%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzlkMTNkMzU3OGYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[AI に任せた仕事の品質を誰が保証するのか | yuden]]></title>
+            <link>https://note.com/ydn_/n/n4cfb10a5f3b2</link>
+            <guid>https://note.com/ydn_/n/n4cfb10a5f3b2</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[adventar.org AI に任せた仕事の品質を保証するとは、あとで説明できる状態にしておくことです。続きをみる]]></description>
+            <content:encoded><![CDATA[adventar.org AI に任せた仕事の品質を保証するとは、あとで説明できる状態にしておくことです。続きをみる]]></content:encoded>
+            <enclosure length="0" type="png" url="https://d2l930y2yx77uc.cloudfront.net/production/social_images/164c94749c7a7c707b0184b52f6f906034de2b20.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI のためにレガシーな UIKit をなくす ― 食べログオーダー iOS で SwiftUI 移行に向けて整えた UI 検証の仕組み | QA - Tabelog Tech Blog]]></title>
+            <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261210</link>
+            <guid>https://tech-blog.tabelog.com/entry/advent-calendar-20261210</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[この記事は 食べログ Advent Calendar 2026 の10日目の記事です🎅🎄 こんにちは。食べログのアプリ基盤チームで iOS のリードをしている大澤です。 はじめに 食べログオーダーとは 本記事の TL;DR（要約） 背景と方針 体制 ゴールは AI が迷わず書ける環境 整えた順番 前提として整えたもの：ビルドで気づける仕組み 独自ルールもビルドで気づけるようにする スナップショット]]></description>
+            <content:encoded><![CDATA[この記事は 食べログ Advent Calendar 2026 の10日目の記事です🎅🎄 こんにちは。食べログのアプリ基盤チームで iOS のリードをしている大澤です。 はじめに 食べログオーダーとは 本記事の TL;DR（要約） 背景と方針 体制 ゴールは AI が迷わず書ける環境 整えた順番 前提として整えたもの：ビルドで気づける仕組み 独自ルールもビルドで気づけるようにする スナップショットと Preview で View の見た目を確かめる スナップショットテストと Preview の画像化 Preview を AI で量産する PR で自動実行する PR に Before/After…]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/bbab8396fea161a42c7ef4672c80efad592cd33d/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261127%2F20261127141348.png" alt="AI のためにレガシーな UIKit をなくす ― 食べログオーダー iOS で SwiftUI 移行に向けて整えた UI 検証の仕組み - Tabelog Tech Blog"/>
+        </item>
+        <item>
+            <title><![CDATA[「QAエンジニアってどんな仕事？」｜現役エンジニアが語るQAのリアル｜QAエンジニア・H執筆 | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/oursship/articles/ec338c9c2b71b9</link>
+            <guid>https://zenn.dev/oursship/articles/ec338c9c2b71b9</guid>
+            <pubDate>Wed, 09 Dec 2026 08:50:38 GMT</pubDate>
+            <description><![CDATA[QA（Quality Assurance）とは、日本語で「品質保証」という意味です。 システムやソフトウェアの品質を保証することを主な業務としています。 「ユーザーが安心して使える製品になっているか」 その品質を守ることが、QAエンジニアの役割です。 QAエンジニアとよく比較される職種に、テストエンジニアがあります。 私が考えるQAエンジニアとテストエンジニアの違いは、以下のとおりです。 「不具合]]></description>
+            <content:encoded><![CDATA[QA（Quality Assurance）とは、日本語で「品質保証」という意味です。 システムやソフトウェアの品質を保証することを主な業務としています。 「ユーザーが安心して使える製品になっているか」 その品質を守ることが、QAエンジニアの役割です。 QAエンジニアとよく比較される職種に、テストエンジニアがあります。 私が考えるQAエンジニアとテストエンジニアの違いは、以下のとおりです。 「不具合やバグを発見すること」を重視し、テストの実行に重点を置きます。 また、テストの段階（単体テスト・結合テストなど）によっては、開発エンジニアが兼任する場合もあります。 製品がユーザー目線で満足でき...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--1ZhabsYR--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258CQA%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25A9%25E3%2582%2593%25E3%2581%25AA%25E4%25BB%2595%25E4%25BA%258B%25EF%25BC%259F%25E3%2580%258D%25EF%25BD%259C%25E7%258F%25BE%25E5%25BD%25B9%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2581%258C%25E8%25AA%259E%25E3%2582%258BQA%25E3%2581%25AE%25E3%2583%25AA%25E3%2582%25A2%25E3%2583%25AB%25EF%25BD%259CQA%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2583%25BBH%25E5%259F%25B7%25E7%25AD%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25A2%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25BA%25E3%2582%25B7%25E3%2583%2583%25E3%2583%2597%25EF%25BD%259C%25E3%2582%25A8%25E3%2583%25B3%25E3%2582%25B8%25E3%2583%258B%25E3%2582%25A2%25E3%2583%25A1%25E3%2583%25B3%25E3%2583%2590%25E3%2583%25BC%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzAzYzhkYzIwOTQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[開発者がテストを回すチームで、QAフローにAIを入れてみた話 | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/canly/articles/1c9ea99da2ba6e</link>
+            <guid>https://zenn.dev/canly/articles/1c9ea99da2ba6e</guid>
+            <pubDate>Wed, 09 Dec 2026 02:30:05 GMT</pubDate>
+            <description><![CDATA[こんにちは！株式会社カンリーのQAエンジニア影山です。 いつの間にか前回のCursor2.0の記事からもうすぐ1年が経とうとしています。この1年でAIまわりの状況がガラッと変わって、QAの進め方もかなり変わってきました。その結果、私自身も1つのチーム専属から複数チームに対して活動を行うようになってきました。こちらの話はまた別途書きます。 今までの記事はこちらになりますので、気になる方はご覧ください]]></description>
+            <content:encoded><![CDATA[こんにちは！株式会社カンリーのQAエンジニア影山です。 いつの間にか前回のCursor2.0の記事からもうすぐ1年が経とうとしています。この1年でAIまわりの状況がガラッと変わって、QAの進め方もかなり変わってきました。その結果、私自身も1つのチーム専属から複数チームに対して活動を行うようになってきました。こちらの話はまた別途書きます。 今までの記事はこちらになりますので、気になる方はご覧ください🙇‍♂️ 今回は私が担当しているうちの一つである店舗検索チームのQA体制について、これまでのQAフローのどこにAIを入れたのか、やってみてどうだったのか、これから何に取り組むのかを書いてみようと...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--PA7A7EQ4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%2596%258B%25E7%2599%25BA%25E8%2580%2585%25E3%2581%258C%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2582%2592%25E5%259B%259E%25E3%2581%2599%25E3%2583%2581%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%25A7%25E3%2580%2581QA%25E3%2583%2595%25E3%2583%25AD%25E3%2583%25BC%25E3%2581%25ABAI%25E3%2582%2592%25E5%2585%25A5%25E3%2582%258C%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:kageP%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EwYjI3NWVjYTkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AB%25E3%2583%25B3%25E3%2583%25AA%25E3%2583%25BC%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzEzM2VhYWVkNmMuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[【第5回】AI時代に、「場」を通してつながる⑤～わがままと世界～│専門家2人による往復書簡 | 品質 | Sqripts]]></title>
+            <link>https://sqripts.com/2026/12/09/106691/</link>
+            <guid>https://sqripts.com/?p=106691</guid>
+            <pubDate>Wed, 09 Dec 2026 00:39:53 GMT</pubDate>
+            <description><![CDATA[自分のBigger Gameをプレイする 「自分のわがままを通しているだけなんです」という本音を引き出せてよかったです。天野さんが語る「わがまま」のあり方を読んでいると、ちょうど最近私が学んだ「Bigger Game(ビ...The post 【第5回】AI時代に、「場」を通してつながる⑤～わがままと世界～│専門家2人による往復書簡 first appeared on Sqripts.]]></description>
+            <content:encoded><![CDATA[自分のBigger Gameをプレイする 「自分のわがままを通しているだけなんです」という本音を引き出せてよかったです。天野さんが語る「わがまま」のあり方を読んでいると、ちょうど最近私が学んだ「Bigger Game(ビ...The post 【第5回】AI時代に、「場」を通してつながる⑤～わがままと世界～│専門家2人による往復書簡 first appeared on Sqripts.]]></content:encoded>
+            <category>特集</category>
+            <category>品質</category>
+            <category>ソフトウェアテスト</category>
+            <category>QAエンジニア</category>
+            <category>スクラム</category>
+            <enclosure length="0" type="png" height="630" url="https://sqripts.com/wp-content/uploads/2026/11/Connecting_the_dots_202611_thumb_05u.png" width="1200"/>
+        </item>
+        <item>
+            <title><![CDATA[QAの現場にAIのチームができるまで #2 AIたちの取りまとめ役を作ったら、Slackに住みついた | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/deepgroove_blog/articles/4df0cde432ae03</link>
+            <guid>https://zenn.dev/deepgroove_blog/articles/4df0cde432ae03</guid>
+            <pubDate>Wed, 09 Dec 2026 00:00:15 GMT</pubDate>
+            <description><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の9日目の記事です。 ある朝、AI の作業の記録を開いたら、夜中からずっと同じところで止まっていました。 犯人は「許可待ち」。だれもいない夜に、律儀に朝まで待っていました。 こんにちは、Deep Groove で QA をしている井上です。 連載「QAの現場にAIのチームができるまで」の2回目は、AI]]></description>
+            <content:encoded><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の9日目の記事です。 ある朝、AI の作業の記録を開いたら、夜中からずっと同じところで止まっていました。 犯人は「許可待ち」。だれもいない夜に、律儀に朝まで待っていました。 こんにちは、Deep Groove で QA をしている井上です。 連載「QAの現場にAIのチームができるまで」の2回目は、AI たちの取りまとめ役を AI にした話です。 この連載のしくみは、どれも「AI で気持ちよく働けるなら、自由に試していい」という Deep Groove の空気から生まれました（セキュリティなど...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--eHXwlMHl--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:QA%25E3%2581%25AE%25E7%258F%25BE%25E5%25A0%25B4%25E3%2581%25ABAI%25E3%2581%25AE%25E3%2583%2581%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%258C%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E3%2581%25BE%25E3%2581%25A7%2520%25232%2520AI%25E3%2581%259F%25E3%2581%25A1%25E3%2581%25AE%25E5%258F%2596%25E3%2582%258A%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E5%25BD%25B9%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581Slack%25E3%2581%25AB%25E4%25BD%258F%25E3%2581%25BF%25E3%2581%25A4%25E3%2581%2584%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25AE%25E3%2583%25B3%25E5%25A4%25A7%25E7%258E%258B%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY2NjJhOTMwYjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Deep%2520Groove%2520Product%2520%2526...%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVjYzZiMzRiMmEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[E2Eテストフレームワーク e2e のハンズオンサイトを作ってみた | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/rymetry/articles/5e457a91538a70</link>
+            <guid>https://zenn.dev/rymetry/articles/5e457a91538a70</guid>
+            <pubDate>Tue, 08 Dec 2026 22:00:05 GMT</pubDate>
+            <description><![CDATA[この記事は Qiita に投稿した記事 と同じ内容です。 最近、e2e inc. が開発しているエージェント型 E2E テストフレームワーク e2e の情報を見かける機会が増えてきたように感じています。公式のサンプルはテストコードだけでなくアプリのコードもセットで用意されていてイメージしやすいのですが、Playwright との違いやできることを自分の手で整理したくなり、まずは自分の学習用として、]]></description>
+            <content:encoded><![CDATA[この記事は Qiita に投稿した記事 と同じ内容です。 最近、e2e inc. が開発しているエージェント型 E2E テストフレームワーク e2e の情報を見かける機会が増えてきたように感じています。公式のサンプルはテストコードだけでなくアプリのコードもセットで用意されていてイメージしやすいのですが、Playwright との違いやできることを自分の手で整理したくなり、まずは自分の学習用として、ゼロから一通り試せる日本語のハンズオンサイト「e2e Zero to Hero」を作ってみました。 あくまで個人の勉強用にまとめたものですが、e2e が気になっている方や、公式サンプルを読む前に...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--YnVEzSLv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:E2E%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E3%2583%2595%25E3%2583%25AC%25E3%2583%25BC%25E3%2583%25A0%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%2520e2e%2520%25E3%2581%25AE%25E3%2583%258F%25E3%2583%25B3%25E3%2582%25BA%25E3%2582%25AA%25E3%2583%25B3%25E3%2582%25B5%25E3%2582%25A4%25E3%2583%2588%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Rym%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS1d0Mm12Ykk5MDdGa1dhYTF1QzY3djdMblQ4c2lKRjVRdkltcnNPQnVkdGdsdXhRPXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[MagicPodのクラウド実機で実機テストを自動化してみた。実行時間・機種差・運用を検証 | MagicPod Blog]]></title>
+            <link>https://magicpod.com/blog/try-cloud-real-device/</link>
+            <guid>https://magicpod.com/blog/try-cloud-real-device/</guid>
+            <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
+            <description><![CDATA[こんにちは。MagicPodエバンジェリストのYoshiki Ito / 伊藤由貴です。過去にテスト業務を担当したことがある現場では、テスト用のスマホの実機をExcelの台帳で管理していました。どの部署がどの端末を使っているかを台帳で確かめ、端末が空く日を探して予約します。ところが、予約した機種とOSのつもりで受け取ると、前の利用者がOSを上げていた、ということもありました。また、利用開始日になっ]]></description>
+            <content:encoded><![CDATA[こんにちは。MagicPodエバンジェリストのYoshiki Ito / 伊藤由貴です。過去にテスト業務を担当したことがある現場では、テスト用のスマホの実機をExcelの台帳で管理していました。どの部署がどの端末を使っているかを台帳で確かめ、端末が空く日を探して予約します。ところが、予約した機種とOSのつもりで受け取ると、前の利用者がOSを上げていた、ということもありました。また、利用開始日になったのに、前の利用者が端末を返していなかった、という事件も・・・。MagicPodでは2026年11月に、クラウド上の実機で一括実行できる「クラウド端末（実機）テスト機能」をリリースしました。クラウド実機については、「エミュレータで足りないのは何か」「実機で回すと遅くならないか」「チームで使うときに困ることはないか」などが、気になるポイントかと思います。本記事では同じテストケースをクラウド実機、クラウドエミュレータ、ローカル実機のそれぞれで実行した結果と、執筆時点でAndroid端末として選択できるPixel 10、Galaxy S26、Xperia 10 VIIの3機種で動かしたときの違いをご]]></content:encoded>
+            <enclosure length="0" type="png" height="670" url="https://magicpod.com/acms-media/005/202612/eyecatch_cloud-real-device.png" width="1280" alt="MagicPodのクラウド実機で実機テストを自動化してみた。実行時間・機種差・運用を検証"/>
+        </item>
+        <item>
+            <title><![CDATA[Is QA dead? | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/kauche/articles/c8f4b762ee60bf</link>
+            <guid>https://zenn.dev/kauche/articles/c8f4b762ee60bf</guid>
+            <pubDate>Tue, 08 Dec 2026 02:31:11 GMT</pubDate>
+            <description><![CDATA[この記事はカウシェ Advent Calendar 2026 2枚目の8日目の記事です。 カウシェで QA リードをしている亀井です！前回の記事では、QAの指摘が「ありがたい」と言われる組織について書きました。今回は少し視点を変えて、AI時代にQAというキャリアがどうなっていくのか、私の考えを書いてみます。 「SaaS is dead」という言葉が話題になって久しいですが、AIエージェントの時代に]]></description>
+            <content:encoded><![CDATA[この記事はカウシェ Advent Calendar 2026 2枚目の8日目の記事です。 カウシェで QA リードをしている亀井です！前回の記事では、QAの指摘が「ありがたい」と言われる組織について書きました。今回は少し視点を変えて、AI時代にQAというキャリアがどうなっていくのか、私の考えを書いてみます。 「SaaS is dead」という言葉が話題になって久しいですが、AIエージェントの時代になり、QAについても同じようなことが言われ始めています。 ある会社の部署のキャンプで、「AIによって不要になるロールは？」という問いに、8チーム中7チームが「QA」と答えたという話を聞きました。...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--eu_AbOCv--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_80:Is%2520QA%2520dead%253F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E4%25BA%2580%25E4%25BA%2595%25E4%25BA%25AE%25E4%25BB%258B%2540%25E3%2582%25AB%25E3%2582%25A6%25E3%2582%25B7%25E3%2582%25A7%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA0YzgwYTVkNzEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E3%2582%25AB%25E3%2582%25A6%25E3%2582%25B7%25E3%2582%25A7%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jS0lRSHcyTGhTUVIwd2tHMU5fdURSSnNGQjNkUFljMkFaRnJhd1UySFRkTU00TGxxSUE9czI1MC1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[AgenticなE2Eを書いていたらテスト管理ツールを自作していた話 | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/unite_techblog/articles/eb999991508584</link>
+            <guid>https://zenn.dev/unite_techblog/articles/eb999991508584</guid>
+            <pubDate>Tue, 08 Dec 2026 02:01:31 GMT</pubDate>
+            <description><![CDATA[この記事はマルイユナイト エンジニアアドベントカレンダー2026 の 8日目の記事です。 ほかの日の記事は、こちらの記事から一覧で見られます。 なお、noteでもアドベントカレンダーを開催しています。 技術以外のテーマに関する記事も公開していますので、ぜひこちらもご覧ください。 マルイユナイトでモバイルアプリエンジニアをしている taross です。 最近はちょっと急須を買ったので、温かいお茶を淹]]></description>
+            <content:encoded><![CDATA[この記事はマルイユナイト エンジニアアドベントカレンダー2026 の 8日目の記事です。 ほかの日の記事は、こちらの記事から一覧で見られます。 なお、noteでもアドベントカレンダーを開催しています。 技術以外のテーマに関する記事も公開していますので、ぜひこちらもご覧ください。 マルイユナイトでモバイルアプリエンジニアをしている taross です。 最近はちょっと急須を買ったので、温かいお茶を淹れることにハマっています。 この記事では、tester-armyのe2eの使い心地と、E2Eを書き進める中でチームに展開できるテスト管理ツールを作成したことを書きます。 冬なので温かみのある記事...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--rNJ8binw--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Agentic%25E3%2581%25AAE2E%25E3%2582%2592%25E6%259B%25B8%25E3%2581%2584%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E3%2582%2589%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E7%25AE%25A1%25E7%2590%2586%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%2597%25E3%2581%25A6%25E3%2581%2584%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:taross%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzhjYjU5ZmQxMWEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%25E3%2583%259E%25E3%2583%25AB%25E3%2582%25A4%25E3%2583%25A6%25E3%2583%258A%25E3%2582%25A4%25E3%2583%2588%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2hEZlVXZnhpSDlVQmxiWWpHR0dHYTBHeC1PMnFTb0MyQUxwLXMzWWc9czk2LWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[実装がタダの時代に、品質はどこでつくるか | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/counterworks/articles/quality-in-the-age-of-free-implementation</link>
+            <guid>https://zenn.dev/counterworks/articles/quality-in-the-age-of-free-implementation</guid>
+            <pubDate>Tue, 08 Dec 2026 02:00:07 GMT</pubDate>
+            <description><![CDATA[※この記事は「COUNTER WORKS Advent Calendar 2026」の8日目の記事です。 同じ8日目には、小野さんの「デモサイトを『動く仕様書』にした話」も公開されています。 株式会社カウンターワークスでエンジニアをしている亀山です。 普段は SHOPCOUNTER の開発をしています。SHOPCOUNTER は、ポップアップストアなどの短期出店ができるスペースを探して、そのまま予]]></description>
+            <content:encoded><![CDATA[※この記事は「COUNTER WORKS Advent Calendar 2026」の8日目の記事です。 同じ8日目には、小野さんの「デモサイトを『動く仕様書』にした話」も公開されています。 株式会社カウンターワークスでエンジニアをしている亀山です。 普段は SHOPCOUNTER の開発をしています。SHOPCOUNTER は、ポップアップストアなどの短期出店ができるスペースを探して、そのまま予約・契約までできるプラットフォームです。スペースを貸したいオーナーさんと、期間限定でお店を出したいブランドさんをつなぐサービスです。 この記事は、私が渡した題材と論点をもとに AI（Claude...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--JuXAKGIx--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%25AE%259F%25E8%25A3%2585%25E3%2581%258C%25E3%2582%25BF%25E3%2583%2580%25E3%2581%25AE%25E6%2599%2582%25E4%25BB%25A3%25E3%2581%25AB%25E3%2580%2581%25E5%2593%2581%25E8%25B3%25AA%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2593%25E3%2581%25A7%25E3%2581%25A4%25E3%2581%258F%25E3%2582%258B%25E3%2581%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:tkame123%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2E3YTAwMGU1MjUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:COUNTERWORKS%2520%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUVkRlRwNHRpYmVSNVRxamFoalREdjhkLUJhdnMxS1UzNHhyY1NyNk15eVNYdz1zOTYtYw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[朝7時の皇居ランに参加してきた！！ #club-running 皇居ランレポート🏃‍♀️🏃‍♀️ | AIテスト自動化プラットフォーム「MagicPod」公式note]]></title>
+            <link>https://note.com/magicpod/n/n9358e7df0fcb</link>
+            <guid>https://note.com/magicpod/n/n9358e7df0fcb</guid>
+            <pubDate>Tue, 08 Dec 2026 00:42:25 GMT</pubDate>
+            <description><![CDATA[こんにちは！MagicPodの広報 たがみです。MagicPodには「club-〇〇」という雑談チャンネルがあります。社員数が50人を超えて、全体チャンネルでは気軽な雑談を投稿しづらくなってきたことから生まれた、趣味ごとの小さな部活動のような場所です。続きをみる]]></description>
+            <content:encoded><![CDATA[こんにちは！MagicPodの広報 たがみです。MagicPodには「club-〇〇」という雑談チャンネルがあります。社員数が50人を超えて、全体チャンネルでは気軽な雑談を投稿しづらくなってきたことから生まれた、趣味ごとの小さな部活動のような場所です。続きをみる]]></content:encoded>
+            <enclosure length="0" type="jpeg" url="https://assets.st-note.com/production/uploads/images/344151724/rectangle_large_type_2_2c8e149e7eede8dab53083a8e6a54372.jpeg?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[Screaming Frogの英語UIがつらいWeb制作者向け：Python標準ライブラリで作る日本語納品前チェックレポート | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/orbits/articles/screaming-frog---ui----web------python</link>
+            <guid>https://zenn.dev/orbits/articles/screaming-frog---ui----web------python</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:13 GMT</pubDate>
+            <description><![CDATA[Web制作の公開・納品直前チェックで定番の Screaming Frog SEO Spider は強力ですが、UIが完全英語で日本語化できず、さらにクライアント提出用の日本語サマリーを作るにはエクスポート後のCSV加工が必要です。 本記事では、Python標準ライブラリ（urllib.request + html.parser + concurrent.futures）だけで、公開URLリストから]]></description>
+            <content:encoded><![CDATA[Web制作の公開・納品直前チェックで定番の Screaming Frog SEO Spider は強力ですが、UIが完全英語で日本語化できず、さらにクライアント提出用の日本語サマリーを作るにはエクスポート後のCSV加工が必要です。 本記事では、Python標準ライブラリ（urllib.request + html.parser + concurrent.futures）だけで、公開URLリストから 404・noindex（HTMLタグ＋HTTP X-Robots-Tag ヘッダー両方）・title 重複・OGP・alt 漏れ を並列検査し、Excelで文字化けしない UTF-8 BOM付...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--_VlQ5waw--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Screaming%2520Frog%25E3%2581%25AE%25E8%258B%25B1%25E8%25AA%259EUI%25E3%2581%258C%25E3%2581%25A4%25E3%2582%2589%25E3%2581%2584Web%25E5%2588%25B6%25E4%25BD%259C%25E8%2580%2585%25E5%2590%2591%25E3%2581%2591%25EF%25BC%259APython%25E6%25A8%2599%25E6%25BA%2596%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25A9%25E3%2583%25AA%25E3%2581%25A7%25E4%25BD%259C%25E3%2582%258B%25E6%2597%25A5%25E6%259C%25AC%25E8%25AA%259E%25E7%25B4%258D%25E5%2593%2581%25E5%2589%258D%25E3%2583%2581%25E3%2582%25A7%25E3%2583%2583...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:ORBIT%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSWl0ZDRjQm5uZXMtdXFKbGJjSFZ3VzgtY3lPZUhMRE55WXBtVk5hMGFnaTFUYlN3PXMyNTAtYw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[確かめる作業は区間の外に置くだけでは減らない | yuden]]></title>
+            <link>https://note.com/ydn_/n/ne00d0ee02339</link>
+            <guid>https://note.com/ydn_/n/ne00d0ee02339</guid>
+            <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[adventar.org 速く出すことと確かめることが両立するかは、確かめる作業をどう短くするかで決まります。ここでの区間は、速さを指標で測る範囲のことです。たとえばコミットから本番までの時間があります。確かめる作業を区間の外に置くと、区間の長さは縮みます。しかし同じ確かめ方のまま置き場所を変えるだけなら、作業は減りません。この記事ではまず「速い」と「確かめる」が指すものを分け、そのうえで私の考え]]></description>
+            <content:encoded><![CDATA[adventar.org 速く出すことと確かめることが両立するかは、確かめる作業をどう短くするかで決まります。ここでの区間は、速さを指標で測る範囲のことです。たとえばコミットから本番までの時間があります。確かめる作業を区間の外に置くと、区間の長さは縮みます。しかし同じ確かめ方のまま置き場所を変えるだけなら、作業は減りません。この記事ではまず「速い」と「確かめる」が指すものを分け、そのうえで私の考えを書きます。続きをみる]]></content:encoded>
+            <enclosure length="0" type="png" url="https://d2l930y2yx77uc.cloudfront.net/production/social_images/660ecb21249f4724344a0b4d9f97146e7a2cd3a6.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AIにコードを要約させるとバグが消える。直訳させるとバグが見える | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/horicchy/articles/1fb5d9b2b9bbfd</link>
+            <guid>https://zenn.dev/horicchy/articles/1fb5d9b2b9bbfd</guid>
+            <pubDate>Mon, 07 Dec 2026 12:54:34 GMT</pubDate>
+            <description><![CDATA[コードのレビューで、AI に「このコードが何をしているか要約して」と頼むことはよくあると思います。私もよくやっていました。 でも、あるときから 要約ではなく「直訳」 を頼むようにしたら、バグの見つかり方がまったく変わりました。 この記事では、 なぜ要約するとバグが消えてしまうのか 直訳するとなぜバグが見えるのか 悪いコードと良いコードは、直訳するとどう違うのか を、架空のネットショップのコードで紹]]></description>
+            <content:encoded><![CDATA[コードのレビューで、AI に「このコードが何をしているか要約して」と頼むことはよくあると思います。私もよくやっていました。 でも、あるときから 要約ではなく「直訳」 を頼むようにしたら、バグの見つかり方がまったく変わりました。 この記事では、 なぜ要約するとバグが消えてしまうのか 直訳するとなぜバグが見えるのか 悪いコードと良いコードは、直訳するとどう違うのか を、架空のネットショップのコードで紹介します。最後に、ChatGPT や Claude にそのまま貼れる 直訳プロンプト も載せています。 コードが読めない人でも読めるように書いたので、QA や PM の方にも読んでもらえたらうれ...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--5q8dM88F--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%25AB%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2582%2592%25E8%25A6%2581%25E7%25B4%2584%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E3%2583%2590%25E3%2582%25B0%25E3%2581%258C%25E6%25B6%2588%25E3%2581%2588%25E3%2582%258B%25E3%2580%2582%25E7%259B%25B4%25E8%25A8%25B3%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2581%25A8%25E3%2583%2590%25E3%2582%25B0%25E3%2581%258C%25E8%25A6%258B%25E3%2581%2588%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2582%25BB%25E3%2583%25AD%25E3%2583%25AA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzIzZTRkNjc5ODguanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[AIが来た。ソフトウェアQAはどこへ行く？6つの妄想 | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/bitkey_dev/articles/advent-2026-qa-future</link>
+            <guid>https://zenn.dev/bitkey_dev/articles/advent-2026-qa-future</guid>
+            <pubDate>Mon, 07 Dec 2026 10:15:49 GMT</pubDate>
+            <description><![CDATA[この記事は Bitkey Developers Advent Calendar 2026 の7日目の記事です。 今年、使っていたテスト管理SaaSを解約しました。代わりのツールは、QAの自分がAIと一緒に作りました。 ビットキーでソフトウェア品質戦略を担当している日下部です。 1年前の自分に話しても、たぶん信じません。それくらい、今年はQAの仕事の前提が動きました。年末なので、この先のQAがどうな]]></description>
+            <content:encoded><![CDATA[この記事は Bitkey Developers Advent Calendar 2026 の7日目の記事です。 今年、使っていたテスト管理SaaSを解約しました。代わりのツールは、QAの自分がAIと一緒に作りました。 ビットキーでソフトウェア品質戦略を担当している日下部です。 1年前の自分に話しても、たぶん信じません。それくらい、今年はQAの仕事の前提が動きました。年末なので、この先のQAがどうなるかを妄想してみます。 ただ、根拠のない未来予想は、読んでも何も残りません。なので、どの妄想も今年自分の現場で実際に見たことから出発させます。それから、1つの変化は次の変化を連れてくるので、単発...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s---dqQDBnV--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:AI%25E3%2581%258C%25E6%259D%25A5%25E3%2581%259F%25E3%2580%2582%25E3%2582%25BD%25E3%2583%2595%25E3%2583%2588%25E3%2582%25A6%25E3%2582%25A7%25E3%2582%25A2QA%25E3%2581%25AF%25E3%2581%25A9%25E3%2581%2593%25E3%2581%25B8%25E8%25A1%258C%25E3%2581%258F%25EF%25BC%259F6%25E3%2581%25A4%25E3%2581%25AE%25E5%25A6%2584%25E6%2583%25B3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E6%2597%25A5%25E4%25B8%258B%25E9%2583%25A8%2520%25E8%2581%25A1%25E4%25B9%2585%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NjNWE2NmE4ZGMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Bitkey%2520Developers%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2Y0M2VkMDYwNzYuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[時代とともに変わるナレッジ管理 | QA - freee Developers Hub]]></title>
+            <link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day7</link>
+            <guid>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day7</guid>
+            <pubDate>Mon, 07 Dec 2026 01:00:00 GMT</pubDate>
+            <description><![CDATA[こんにちは、支出管理プロダクトで QA エンジニアをしている sawa です。 freee QA Advent Calendar 2026 7日目です。 「この作業はAさんに聞かないとわからない」 「この機能はAさんしか仕様を知らない」 「この意思決定はAさんじゃないと判断できない」 仕事をしていると誰もが一度はこんな場面に出会いますよね。 今回は「属人化の解消」を目的とするナレッジ管理について書]]></description>
+            <content:encoded><![CDATA[こんにちは、支出管理プロダクトで QA エンジニアをしている sawa です。 freee QA Advent Calendar 2026 7日目です。 「この作業はAさんに聞かないとわからない」 「この機能はAさんしか仕様を知らない」 「この意思決定はAさんじゃないと判断できない」 仕事をしていると誰もが一度はこんな場面に出会いますよね。 今回は「属人化の解消」を目的とするナレッジ管理について書いていきます。 属人化のリスク 属人化が進むとQAの現場にどのような問題が出てくるかというと... 同じ質問・調査が繰り返される 仕様や手順の確認に毎回問い合わせが発生するなど 似たようなバグを見逃す…]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/7768d323df688b1be3b3765838315793507acde4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsawa_freee%2F20261130%2F20261130143758.png" alt="時代とともに変わるナレッジ管理 - freee Developers Hub"/>
+        </item>
+        <item>
+            <title><![CDATA[海外の友人に12:00PMに連絡するねって言われたら | まこっちゃん]]></title>
+            <link>https://note.com/mark_hillfield/n/n6d7c5352074e</link>
+            <guid>https://note.com/mark_hillfield/n/n6d7c5352074e</guid>
+            <pubDate>Sun, 06 Dec 2026 22:43:00 GMT</pubDate>
+            <description><![CDATA[この記事は「QAゼミ Advent Calendar 2026」7日目の記事です。https://qiita.com/advent-calendar/2026/qaseminar続きをみる]]></description>
+            <content:encoded><![CDATA[この記事は「QAゼミ Advent Calendar 2026」7日目の記事です。https://qiita.com/advent-calendar/2026/qaseminar続きをみる]]></content:encoded>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/345884479/rectangle_large_type_2_f1e5a1eacd54413f98fdb253a7ae9cfc.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[仕様のバグと実装のバグを何で比べるか | yuden]]></title>
+            <link>https://note.com/ydn_/n/nf5e8da22eca8</link>
+            <guid>https://note.com/ydn_/n/nf5e8da22eca8</guid>
+            <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[adventar.org 仕様のバグと実装のバグのどちらが高くつくかは、高さを何で測るかを決めないと答えが定まりません。この記事では測り方を 3 つに整理します。実際にどこまで分かっているかと、まだ分かっていないことも書きます。最後に、分かっていることから私がどう考えているかを書きます。続きをみる]]></description>
+            <content:encoded><![CDATA[adventar.org 仕様のバグと実装のバグのどちらが高くつくかは、高さを何で測るかを決めないと答えが定まりません。この記事では測り方を 3 つに整理します。実際にどこまで分かっているかと、まだ分かっていないことも書きます。最後に、分かっていることから私がどう考えているかを書きます。続きをみる]]></content:encoded>
+            <enclosure length="0" type="png" url="https://d2l930y2yx77uc.cloudfront.net/production/social_images/e523f6b2bff7e3ec9814309f433d506ace552a36.png"/>
+        </item>
+        <item>
+            <title><![CDATA[ソフトウェアファクトリーでAIが「問題なし」と報告した動作確認を、どこまで信用できるか | QA - Tabelog Tech Blog]]></title>
+            <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261207</link>
+            <guid>https://tech-blog.tabelog.com/entry/advent-calendar-20261207</guid>
+            <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[この記事は 食べログアドベントカレンダー2026 の7日目の記事です🎅🎄 はじめに React 移行と、その動作確認 動作確認までAIに任せる仕組み 全体の流れ 今回のPR マニュアルテストからE2Eテストを作る 確認の結果を証跡として残す 移行前と移行後の流し方 比較動画 画面の差分 通信の記録 移行前と移行後の違いをどう判断するか テストの誤りと実装の違いを分ける 残った差分をPRの担当者が確]]></description>
+            <content:encoded><![CDATA[この記事は 食べログアドベントカレンダー2026 の7日目の記事です🎅🎄 はじめに React 移行と、その動作確認 動作確認までAIに任せる仕組み 全体の流れ 今回のPR マニュアルテストからE2Eテストを作る 確認の結果を証跡として残す 移行前と移行後の流し方 比較動画 画面の差分 通信の記録 移行前と移行後の違いをどう判断するか テストの誤りと実装の違いを分ける 残った差分をPRの担当者が確かめる AIが「想定どおり」とした2種類の差分は、テストの作りが原因だった AIの報告と、私の指摘 2種類の差分の原因 移行前がおかしいという説明は疑う 証跡の確認にかかった時間 証跡に写らなかった振…]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/48de1693c9d9a24d8571715ffd244f1e24379620/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261203%2F20261203113711.png" alt="ソフトウェアファクトリーでAIが「問題なし」と報告した動作確認を、どこまで信用できるか - Tabelog Tech Blog"/>
+        </item>
+        <item>
+            <title><![CDATA[テストとはどの活動のことか | yuden]]></title>
+            <link>https://note.com/ydn_/n/n53f51f10d729</link>
+            <guid>https://note.com/ydn_/n/n53f51f10d729</guid>
+            <pubDate>Sun, 06 Dec 2026 07:44:22 GMT</pubDate>
+            <description><![CDATA[adventar.org テストを開発のどのフェーズで行うべきかという問いがあります。この問いはテストを 1 つの工程として扱っているので答えが定まりません。テストは複数の活動の集まりであり、活動どうしの境界は役割の違いにあって行う時点の違いにはありません。継続的にフィードバックを得る開発では、この点がさらに目立ちます。続きをみる]]></description>
+            <content:encoded><![CDATA[adventar.org テストを開発のどのフェーズで行うべきかという問いがあります。この問いはテストを 1 つの工程として扱っているので答えが定まりません。テストは複数の活動の集まりであり、活動どうしの境界は役割の違いにあって行う時点の違いにはありません。継続的にフィードバックを得る開発では、この点がさらに目立ちます。続きをみる]]></content:encoded>
+            <enclosure length="0" type="png" url="https://d2l930y2yx77uc.cloudfront.net/production/social_images/2a575d10201db8fcbaac9b3630f46e3d9e9c45b1.png"/>
+        </item>
+        <item>
+            <title><![CDATA[AIによる自律的なテスト実行の現在地 | Matsu]]></title>
+            <link>https://speakerdeck.com/mineo_matsuya/ai-niyoru-jiritsutekina-tesuto-jikkou-no-genzaichi-pptx</link>
+            <guid>https://speakerdeck.com/mineo_matsuya/ai-niyoru-jiritsutekina-tesuto-jikkou-no-genzaichi-pptx</guid>
+            <pubDate>Sun, 06 Dec 2026 05:00:00 GMT</pubDate>
+            <description><![CDATA[手動テスト用のテストケースをそのままAIが実行してくれたら嬉しいですよね。私が作った手動用テストケースを実行するAIエージェントの簡単なアーキテクチャと、実務で使った結果、問題点、考えられるテスト戦略の話をしています。]]></description>
+            <content:encoded><![CDATA[手動テスト用のテストケースをそのままAIが実行してくれたら嬉しいですよね。私が作った手動用テストケースを実行するAIエージェントの簡単なアーキテクチャと、実務で使った結果、問題点、考えられるテスト戦略の話をしています。]]></content:encoded>
+            <enclosure length="0" type="jpg" url="https://files.speakerdeck.com/presentations/153fdec07f9d4cfc8ad9a2aed7fedd2f/slide_0.jpg?41667771"/>
+        </item>
+        <item>
+            <title><![CDATA[QAの現場にAIのチームができるまで #1 テスト設計のAIを、毎日のダメ出しで育てた半年間 | Zennの「QA」のフィード]]></title>
+            <link>https://zenn.dev/deepgroove_blog/articles/023b2a29494f27</link>
+            <guid>https://zenn.dev/deepgroove_blog/articles/023b2a29494f27</guid>
+            <pubDate>Sun, 06 Dec 2026 00:00:09 GMT</pubDate>
+            <description><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の6日目の記事です。 ある日、テスト設計を任せている AI の報告が、関西弁になっていました。 教えた覚えはありません。 Deep Groove で QA をしている井上です。今年の4月から、AI の仲間を少しずつ増やしてきました。その話を4回の連載で書きます。今回は、最初に生まれたテスト設計の AI]]></description>
+            <content:encoded><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の6日目の記事です。 ある日、テスト設計を任せている AI の報告が、関西弁になっていました。 教えた覚えはありません。 Deep Groove で QA をしている井上です。今年の4月から、AI の仲間を少しずつ増やしてきました。その話を4回の連載で書きます。今回は、最初に生まれたテスト設計の AI の話です。 この記事でわかること テスト設計を AI と人で分担すると、なぜ漏れが見つかるのか AI エージェントを育てるのに効いた4つのコツ（教訓は約100本、確認は2時間→30秒） 名前と...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--zvv9qvK3--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:QA%25E3%2581%25AE%25E7%258F%25BE%25E5%25A0%25B4%25E3%2581%25ABAI%25E3%2581%25AE%25E3%2583%2581%25E3%2583%25BC%25E3%2583%25A0%25E3%2581%258C%25E3%2581%25A7%25E3%2581%258D%25E3%2582%258B%25E3%2581%25BE%25E3%2581%25A7%2520%25231%2520%25E3%2583%2586%25E3%2582%25B9%25E3%2583%2588%25E8%25A8%25AD%25E8%25A8%2588%25E3%2581%25AEAI%25E3%2582%2592%25E3%2580%2581%25E6%25AF%258E%25E6%2597%25A5%25E3%2581%25AE%25E3%2583%2580%25E3%2583%25A1%25E5%2587%25BA%25E3%2581%2597%25E3%2581%25A7%25E8%2582%25B2%25E3%2581%25A6%25E3%2581%259F%25E5%258D%258A%25E5%25B9%25B4%25E9%2596%2593%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2583%259A%25E3%2583%25B3%25E3%2582%25AE%25E3%2583%25B3%25E5%25A4%25A7%25E7%258E%258B%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY2NjJhOTMwYjguanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Deep%2520Groove%2520Product%2520%2526...%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzVjYzZiMzRiMmEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[第416回：　「ALTM」30　（テストツール: 選定プロセスの考慮事項とROI（投資効果）評価）  | Kouichi Akiyama]]></title>
+            <link>https://note.com/akiyama924/n/n4e419000e8a9</link>
+            <guid>https://note.com/akiyama924/n/n4e419000e8a9</guid>
+            <pubDate>Sat, 05 Dec 2026 22:20:52 GMT</pubDate>
+            <description><![CDATA[◀前の記事へ 次の記事へ▶︎続きをみる]]></description>
+            <content:encoded><![CDATA[◀前の記事へ 次の記事へ▶︎続きをみる]]></content:encoded>
+            <enclosure length="0" type="png" url="https://assets.st-note.com/production/uploads/images/342708427/rectangle_large_type_2_7040f8ee37e66740c3517c850f716544.png?fit=bounds&amp;quality=85&amp;width=1280"/>
+        </item>
+        <item>
+            <title><![CDATA[システムは口ほどにものをいう | TestonoBlog]]></title>
+            <link>https://tonono.hatenablog.com/entry/20261206_testAC</link>
+            <guid>https://tonono.hatenablog.com/entry/20261206_testAC</guid>
+            <pubDate>Sat, 05 Dec 2026 15:40:00 GMT</pubDate>
+            <description><![CDATA[ハンバーガーのモバイルオーダーアプリをきっかけに考えたことを書きました ソフトウェアテスト Advent Calendar 2026 6日目の記事です]]></description>
+            <content:encoded><![CDATA[ハンバーガーのモバイルオーダーアプリをきっかけに考えたことを書きました ソフトウェアテスト Advent Calendar 2026 6日目の記事です]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/b202fd2f349eec673efc646280624e51fe5e572b/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftonono%2F20261205%2F20261205232211.png" alt="システムは口ほどにものをいう - TestonoBlog"/>
+        </item>
+        <item>
+            <title><![CDATA[理想の働き方を実現するための、自分だけの快適なリモート・オフィス環境 〜freee QAエンジニア 2026年版〜  | QA - freee Developers Hub]]></title>
+            <link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day5</link>
+            <guid>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day5</guid>
+            <pubDate>Sat, 05 Dec 2026 01:30:00 GMT</pubDate>
+            <description><![CDATA[freee QAエンジニアの「自分らしい」働き方とは？最高のパフォーマンスを引き出す、快適なデスク環境を公開！]]></description>
+            <content:encoded><![CDATA[freee QAエンジニアの「自分らしい」働き方とは？最高のパフォーマンスを引き出す、快適なデスク環境を公開！]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/4b324dadb5fbab536f18aabb943496ca241115a1/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnori_freee%2F20261201%2F20261201195452.png" alt="自宅、オフィスでの仕事が楽しくなる！freee QAエンジニアのリモート・オフィス環境 2026年版 #リモートワーク - freee Developers Hub"/>
+        </item>
+        <item>
+            <title><![CDATA[UI/UXの違和感も「頻度×影響」でランク付けしよう | 飴ブロ(仮]]></title>
+            <link>https://pineapplecandy.hatenadiary.jp/entry/2026/12/05/032620</link>
+            <guid>https://pineapplecandy.hatenadiary.jp/entry/2026/12/05/032620</guid>
+            <pubDate>Fri, 04 Dec 2026 18:26:20 GMT</pubDate>
+            <description><![CDATA[この記事は、ソフトウェアテスト Advent Calendar 2026 の4日目の記事です。 昨日の記事は @nihonbuson さんの「ドメインテストにおけるONポイントとOFFポイントについて考える」でした。 こんな発表をしました 10月9日に開催された ソフトウェアテストに関わる人のはっぴょうかい #テストラジオ - connpass にて以下の発表をしました。来てくれた方ありがとうござ]]></description>
+            <content:encoded><![CDATA[この記事は、ソフトウェアテスト Advent Calendar 2026 の4日目の記事です。 昨日の記事は @nihonbuson さんの「ドメインテストにおけるONポイントとOFFポイントについて考える」でした。 こんな発表をしました 10月9日に開催された ソフトウェアテストに関わる人のはっぴょうかい #テストラジオ - connpass にて以下の発表をしました。来てくれた方ありがとうございました。 発表資料アップすると言いながら、上げるの遅くなりました。 QAエンジニアの「課題管理・優先度付け」をUI/UXに転用してみる 本記事では、この発表でも取り扱った課題管理の考え方をUI/UX…]]></content:encoded>
+            <enclosure length="0" type="png" url="https://cdn.image.st-hatena.com/image/scale/b395432e6079094a67e4f49315fb099704cd3723/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpinecandy%2F20261205%2F20261205034813.png" alt="UI/UXの違和感も「頻度×影響」でランク付けしよう - 飴ブロ(仮"/>
+        </item>
+        <item>
+            <title><![CDATA[「人が確かめる」はいつまで必要か | yuden]]></title>
+            <link>https://note.com/ydn_/n/n51d16effa342</link>
+            <guid>https://note.com/ydn_/n/n51d16effa342</guid>
+            <pubDate>Fri, 04 Dec 2026 15:00:00 GMT</pubDate>
+            <description><![CDATA[adventar.org 「人が確かめる」がいつまで必要かを期限で答えるのは難しいです。答えるなら条件になります。仕様と照らして判定できる確認は、その判定を信じられるようになったところで人の手を離れます。一方でそもそもその機能が必要だったのかを確かめる仕事は人に残り、むしろ比重が大きくなっていきます。同じ「確かめる」が 2 種類の仕事を指していて、その比重が変わってきているからです。続きをみる]]></description>
+            <content:encoded><![CDATA[adventar.org 「人が確かめる」がいつまで必要かを期限で答えるのは難しいです。答えるなら条件になります。仕様と照らして判定できる確認は、その判定を信じられるようになったところで人の手を離れます。一方でそもそもその機能が必要だったのかを確かめる仕事は人に残り、むしろ比重が大きくなっていきます。同じ「確かめる」が 2 種類の仕事を指していて、その比重が変わってきているからです。続きをみる]]></content:encoded>
+            <enclosure length="0" type="png" url="https://d2l930y2yx77uc.cloudfront.net/production/social_images/9a99822b0d0651ebb9c20a401bb4bd09edec28b2.png"/>
+        </item>
+        <item>
+            <title><![CDATA[ワンタイムパスワード(OTP)認証のテスト自動化① | Ranorex Blog - テスト自動化ツール 『Ranorex』]]></title>
+            <link>https://ranorex.techmatrix.jp/blog/2026/12/04/onetimepassword-testautomation1/</link>
+            <guid>https://ranorex.techmatrix.jp/?p=33202</guid>
+            <pubDate>Fri, 04 Dec 2026 05:35:34 GMT</pubDate>
+            <description><![CDATA[ワンタイムパスワード（OTP）認証は、ユーザーアカウントやシステムへの不正アクセスを防ぐための重要なセキュリティ対策です。 ワンタイムパスワード認証が多くのシステムに導入されているなか、その認証を含むシステムテストを自動 […]The post ワンタイムパスワード(OTP)認証のテスト自動化① first appeared on テスト自動化ツール 『Ranorex』.]]></description>
+            <content:encoded><![CDATA[ワンタイムパスワード（OTP）認証は、ユーザーアカウントやシステムへの不正アクセスを防ぐための重要なセキュリティ対策です。 ワンタイムパスワード認証が多くのシステムに導入されているなか、その認証を含むシステムテストを自動 […]The post ワンタイムパスワード(OTP)認証のテスト自動化① first appeared on テスト自動化ツール 『Ranorex』.]]></content:encoded>
+            <category>ノウハウ</category>
+            <category>事例・ソリューション</category>
+            <enclosure length="0" type="png" height="255" url="https://ranorex.techmatrix.jp/wp-content/uploads/rx-logo-desktop-dark.png" width="977"/>
+        </item>
+        <item>
+            <title><![CDATA[何がそれをできなくさせているか――プロセスワークから学ぶふりかえりファシリテーション | Go!Go!Gomaznさんのフィード]]></title>
+            <link>https://zenn.dev/55_ymzn/articles/processwork_in_retrospectives</link>
+            <guid>https://zenn.dev/55_ymzn/articles/processwork_in_retrospectives</guid>
+            <pubDate>Fri, 04 Dec 2026 05:04:00 GMT</pubDate>
+            <description><![CDATA[本記事は、ふりかえりアドベントカレンダー2026 4日目の記事です。 これまで、さまざまな記事を通じて、ふりかえりやファシリテーションに関する思いを述べてきました。 Dirty Testerの私がQAエンジニアとしてふりかえりにこだわる理由 ふりかえり手法の功罪 〜リアルを取り戻せ〜 気がついたらファシリテーションに「コーチング」を使っていた 最近、ふりかえりをしていくなかで、自分の中に妙な変化が]]></description>
+            <content:encoded><![CDATA[本記事は、ふりかえりアドベントカレンダー2026 4日目の記事です。 これまで、さまざまな記事を通じて、ふりかえりやファシリテーションに関する思いを述べてきました。 Dirty Testerの私がQAエンジニアとしてふりかえりにこだわる理由 ふりかえり手法の功罪 〜リアルを取り戻せ〜 気がついたらファシリテーションに「コーチング」を使っていた 最近、ふりかえりをしていくなかで、自分の中に妙な変化が起こっていることに気づきました。 本記事では、その変化について言葉にしてみたいと思います。 ふりかえりを行なうにあたって、今までさまざまな手法を試し、ファシリテートしてきました。 今でもそうです...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--WQTtoo6N--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BD%2595%25E3%2581%258C%25E3%2581%259D%25E3%2582%258C%25E3%2582%2592%25E3%2581%25A7%25E3%2581%258D%25E3%2581%25AA%25E3%2581%258F%25E3%2581%2595%25E3%2581%259B%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E3%2581%258B%25E2%2580%2595%25E2%2580%2595%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2582%25B9%25E3%2583%25AF%25E3%2583%25BC%25E3%2582%25AF%25E3%2581%258B%25E3%2582%2589%25E5%25AD%25A6%25E3%2581%25B6%25E3%2581%25B5%25E3%2582%258A%25E3%2581%258B%25E3%2581%2588%25E3%2582%258A%25E3%2583%2595%25E3%2582%25A1%25E3%2582%25B7%25E3%2583%25AA%25E3%2583%2586%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:Go%2521Go%2521Gomazn%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzk1NjI3OGU5NjUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+    </channel>
+</rss>

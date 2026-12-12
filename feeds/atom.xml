@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://yoshikiito.github.io/test-qa-rss-feed/</id>
+    <title>テスト・QA関連ブログRSS</title>
+    <updated>2026-12-12T00:16:19.592Z</updated>
+    <generator>yoshikiito/test-qa-rss-feed</generator>
+    <link rel="alternate" href="https://yoshikiito.github.io/test-qa-rss-feed/"/>
+    <link rel="self" href="https://yoshikiito.github.io/test-qa-rss-feed/feeds/atom.xml"/>
+    <subtitle>企テスト・QA関連ブログの更新をまとめたRSSフィード</subtitle>
+    <logo>https://yoshikiito.github.io/test-qa-rss-feed/images/icon.png</logo>
+    <icon>https://yoshikiito.github.io/test-qa-rss-feed/images/favicon.ico</icon>
+    <rights>yoshikiito/test-qa-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[e2eを使って、AIエージェントにテストさせることの楽しさ | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/KazuhiroYoshino/items/33307518c104d26df1be</id>
+        <link href="https://qiita.com/KazuhiroYoshino/items/33307518c104d26df1be"/>
+        <updated>2026-12-11T22:09:29.000Z</updated>
+        <summary type="html"><![CDATA[概要自然言語でチャットにテストを投げるとテスト実行してくれるという、なんか面白そうなツールを使ってみました。紹介する手動テストならば、公開ドキュメントのクイックスタートだけ読めば十分です。ツールに読み込ませるコードを書いて、自動テストをすることも可能なのですが、今回...]]></summary>
+        <content type="html"><![CDATA[概要自然言語でチャットにテストを投げるとテスト実行してくれるという、なんか面白そうなツールを使ってみました。紹介する手動テストならば、公開ドキュメントのクイックスタートだけ読めば十分です。ツールに読み込ませるコードを書いて、自動テストをすることも可能なのですが、今回...]]></content>
+        <published>2026-12-11T22:09:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DevOps の中で品質は誰が持つのか | yuden]]></title>
+        <id>https://note.com/ydn_/n/n050d8a3c5ae4</id>
+        <link href="https://note.com/ydn_/n/n050d8a3c5ae4"/>
+        <updated>2026-12-11T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[adventar.org 品質を持つのは QA などのロールに関係なく、開発に携わる人が中心です。続きをみる]]></summary>
+        <content type="html"><![CDATA[adventar.org 品質を持つのは QA などのロールに関係なく、開発に携わる人が中心です。続きをみる]]></content>
+        <published>2026-12-11T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[開発者のPRにPlaywrightのテスト結果と失敗スクリーンショットが自動で付く仕組みを、QAがGitHub Actionsで用意した | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/kantenworks/articles/070f371b2a45e3</id>
+        <link href="https://zenn.dev/kantenworks/articles/070f371b2a45e3"/>
+        <updated>2026-12-11T13:43:37.000Z</updated>
+        <summary type="html"><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 今回は、GitHub ActionsとPlaywrightを使って、「開発者がPRを作るたびに、テスト結果と失敗時の証跡がPRに自動で付く」仕組みを、架空の題材で実際に組み立てた記録です。費用は0円です。 QAの日常は、だいたいこういう形をしています。 不具合のissueがある 開発者が修正のPRを出す 開発者同士のレビ]]></summary>
+        <content type="html"><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 今回は、GitHub ActionsとPlaywrightを使って、「開発者がPRを作るたびに、テスト結果と失敗時の証跡がPRに自動で付く」仕組みを、架空の題材で実際に組み立てた記録です。費用は0円です。 QAの日常は、だいたいこういう形をしています。 不具合のissueがある 開発者が修正のPRを出す 開発者同士のレビューが通ったPRが、確認待ちで山積みになる QA／QCが1件ずつ受け取り、修正が効いているか、他の場所を壊していないかを確認する このとき手作業でやっているのは、テストの実行、結果の記録、失敗し...]]></content>
+        <author>
+            <name>Kanten Works</name>
+        </author>
+        <published>2026-12-11T13:43:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[開発者のPRにPlaywrightのテスト結果と失敗スクリーンショットが自動で付く仕組みを、QAがGitHub Actionsで用意した | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/kantenworks/articles/070f371b2a45e3</id>
+        <link href="https://zenn.dev/kantenworks/articles/070f371b2a45e3"/>
+        <updated>2026-12-11T13:43:37.000Z</updated>
+        <summary type="html"><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 今回は、GitHub ActionsとPlaywrightを使って、「開発者がPRを作るたびに、テスト結果と失敗時の証跡がPRに自動で付く」仕組みを、架空の題材で実際に組み立てた記録です。費用は0円です。 QAの日常は、だいたいこういう形をしています。 不具合のissueがある 開発者が修正のPRを出す 開発者同士のレビ]]></summary>
+        <content type="html"><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 今回は、GitHub ActionsとPlaywrightを使って、「開発者がPRを作るたびに、テスト結果と失敗時の証跡がPRに自動で付く」仕組みを、架空の題材で実際に組み立てた記録です。費用は0円です。 QAの日常は、だいたいこういう形をしています。 不具合のissueがある 開発者が修正のPRを出す 開発者同士のレビューが通ったPRが、確認待ちで山積みになる QA／QCが1件ずつ受け取り、修正が効いているか、他の場所を壊していないかを確認する このとき手作業でやっているのは、テストの実行、結果の記録、失敗し...]]></content>
+        <author>
+            <name>Kanten Works</name>
+        </author>
+        <published>2026-12-11T13:43:37.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIにテストを任せる前に、結合とE2Eの線を引いておく | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/headwaters/articles/ae60b6eb8dc1f3</id>
+        <link href="https://zenn.dev/headwaters/articles/ae60b6eb8dc1f3"/>
+        <updated>2026-12-11T11:27:51.000Z</updated>
+        <summary type="html"><![CDATA[最近、コードを自分では書いていません。 実装も修正もAIに頼んでいます。テストも一緒に書いてきてくれるので、「テストを書いて」と言うことすらないです。便利です。 ただ、ふと気づいたんですが、そのテストを単体・結合・E2Eのどこに書くかを、自分は一度も伝えてないんですよね。任せっぱなしです。自分も言ってないし、聞かれもしません。 なんで伝えてないかというと、自分でも決めてないからです。単体でいいのか]]></summary>
+        <content type="html"><![CDATA[最近、コードを自分では書いていません。 実装も修正もAIに頼んでいます。テストも一緒に書いてきてくれるので、「テストを書いて」と言うことすらないです。便利です。 ただ、ふと気づいたんですが、そのテストを単体・結合・E2Eのどこに書くかを、自分は一度も伝えてないんですよね。任せっぱなしです。自分も言ってないし、聞かれもしません。 なんで伝えてないかというと、自分でも決めてないからです。単体でいいのか、E2Eまで要るのか。AIが書いてくれるから、関心を寄せられていなかった部分です。 で、決めてないとどうなるか。どの層に書かれるかが成り行きで決まります。そこにある既存のテストや、すぐ使える道具...]]></content>
+        <author>
+            <name>shunsuke suzuki</name>
+        </author>
+        <published>2026-12-11T11:27:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Codexに渡したスクショに、「戻る」の仕様は写っていない | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/taskobo/articles/55cefe0950c455</id>
+        <link href="https://zenn.dev/taskobo/articles/55cefe0950c455"/>
+        <updated>2026-12-11T07:26:31.000Z</updated>
+        <summary type="html"><![CDATA[研修の申込フォームに「佐藤、2名」と入力した。確認画面には「2,000円」。一人増えたので「戻る」を押す。名前はまだ残っているだろうか。 Codexに確認画面のスクショを渡すとき、ここが抜けやすい。入力を残す実装も、画面を開くたびに初期値へ戻す実装も、戻る直前まで同じ写真が撮れるからだ。違いが見えるよう、二つの小さなフォームを用意した。 申込フォームの見本A・Bを開く。見本Aで「佐藤」「2名」を入]]></summary>
+        <content type="html"><![CDATA[研修の申込フォームに「佐藤、2名」と入力した。確認画面には「2,000円」。一人増えたので「戻る」を押す。名前はまだ残っているだろうか。 Codexに確認画面のスクショを渡すとき、ここが抜けやすい。入力を残す実装も、画面を開くたびに初期値へ戻す実装も、戻る直前まで同じ写真が撮れるからだ。違いが見えるよう、二つの小さなフォームを用意した。 申込フォームの見本A・Bを開く。見本Aで「佐藤」「2名」を入れ、「内容を確認する」→画面内の「戻る」と進む。次に見本Bへ切り替えて、同じことをする。入力は外部に送信されない。 TASKOBOで作ったローカルの見本を、Edgeで同じ順に操作した結果だ。次の...]]></content>
+        <author>
+            <name>TASKOBO</name>
+        </author>
+        <published>2026-12-11T07:26:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIで探索的テストができる e2e の bug bash を使ってみた | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/sonicmoov/articles/c8eb1e1f737df3</id>
+        <link href="https://zenn.dev/sonicmoov/articles/c8eb1e1f737df3"/>
+        <updated>2026-12-11T06:00:06.000Z</updated>
+        <summary type="html"><![CDATA[この記事は クラウドワークス グループ Advent Calendar 2026 シリーズ1の11日目の記事です。 こんにちは。株式会社ソニックムーブでフロントエンドを担当しているy.morimotoです。 本記事では、AIで探索的テストができるe2eのbug bash を紹介します。 e2eは、AIエージェントへの指示と、従来どおりの厳密な操作・検証を1つのテストの中に混ぜて書けるE2Eテストフ]]></summary>
+        <content type="html"><![CDATA[この記事は クラウドワークス グループ Advent Calendar 2026 シリーズ1の11日目の記事です。 こんにちは。株式会社ソニックムーブでフロントエンドを担当しているy.morimotoです。 本記事では、AIで探索的テストができるe2eのbug bash を紹介します。 e2eは、AIエージェントへの指示と、従来どおりの厳密な操作・検証を1つのテストの中に混ぜて書けるE2Eテストフレームワークです。 agent.act や agent.assert には自然言語でゴールを渡し、画面の操作や判定はエージェントに任せます。一方、screen や expect を使えば、ロケー...]]></content>
+        <author>
+            <name>y.morimoto</name>
+        </author>
+        <published>2026-12-11T06:00:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「またこのバグか……」を仕組みで減らしたい | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/bitkey_dev/articles/c10f771552d761</id>
+        <link href="https://zenn.dev/bitkey_dev/articles/c10f771552d761"/>
+        <updated>2026-12-11T02:59:52.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Bitkey Developers Advent Calendar 2026 の11日目の記事です。 こんにちは。ビットキーにて、workhub 領域の DevelopmentQA（後述）のユニットリーダー兼ソフトウェア品質戦略担当をしているさわのいです。 ソフトウェアには日々様々な不具合が見つかります。昔から眠っていたものもあれば、最近の機能改修でデグレしたものもあるでしょう。特に後]]></summary>
+        <content type="html"><![CDATA[この記事は Bitkey Developers Advent Calendar 2026 の11日目の記事です。 こんにちは。ビットキーにて、workhub 領域の DevelopmentQA（後述）のユニットリーダー兼ソフトウェア品質戦略担当をしているさわのいです。 ソフトウェアには日々様々な不具合が見つかります。昔から眠っていたものもあれば、最近の機能改修でデグレしたものもあるでしょう。特に後者に関して、「またこの手のバグか……テストもちゃんと設計して通したのにな……」と思うこともありました。 そう思いはしたものの再発防止の良い案がなく、なんとかテスト設計レビューのチェックリストを1...]]></content>
+        <author>
+            <name>のいさわ</name>
+        </author>
+        <published>2026-12-11T02:59:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/karamage/articles/b43b54961559ea</id>
+        <link href="https://zenn.dev/karamage/articles/b43b54961559ea"/>
+        <updated>2026-12-11T02:41:16.000Z</updated>
+        <summary type="html"><![CDATA[SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもり]]></summary>
+        <content type="html"><![CDATA[SDD（仕様駆動開発） 自然言語のマークダウン仕様書 自然言語メインのカスタムハーネス 実測に基づかない敵対的レビュー 人間による全行コードレビュー これらには、共通の1つの構造的欠陥を抱えています その欠陥とは 非決定論的なLLMの上に、非決定論的な仕様書と非決定論的なレビューを直列に積み上げる 「非決定論の掛け算」をしていることです。 みんな良かれと思って安全のために工程やルールを足したつもりが、実はAIの解釈の揺らぎやモデル差を掛け算で膨らませて過剰にトークンを消費し、全体のフローを不安定にしているのです。 AI駆動開発の本当の地獄は、 「AIをちゃんとやろう」と、非決定論の上に非...]]></content>
+        <author>
+            <name>karamage</name>
+        </author>
+        <published>2026-12-11T02:41:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[13 言語・約 4 万件の実音声で、音声入力アプリの回帰テストを組んだ話 | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/senortoru/articles/d467a86bfeb7b0</id>
+        <link href="https://zenn.dev/senortoru/articles/d467a86bfeb7b0"/>
+        <updated>2026-12-11T02:24:47.000Z</updated>
+        <summary type="html"><![CDATA[音声入力アプリ「八耳 Hachimi」は、1 つのアプリで中国語・日本語・英語・韓国語・広東語などを話し分けられます。ところが、プロンプトを 1 行変えるだけで、ある言語では良くなり、別の言語では悪くなることがあります。人が全部聞いて確かめることはできません。 そこで、約 4 万件の実音声で、変更のたびに全体を測り直す回帰テストの仕組みを作りました。この記事は、そのデータの作り方と測り方の話です。]]></summary>
+        <content type="html"><![CDATA[音声入力アプリ「八耳 Hachimi」は、1 つのアプリで中国語・日本語・英語・韓国語・広東語などを話し分けられます。ところが、プロンプトを 1 行変えるだけで、ある言語では良くなり、別の言語では悪くなることがあります。人が全部聞いて確かめることはできません。 そこで、約 4 万件の実音声で、変更のたびに全体を測り直す回帰テストの仕組みを作りました。この記事は、そのデータの作り方と測り方の話です。数字はすべて実測か、推定と明記したものです。 八耳には 3 つのモードがあります。 F9：認識した文字をそのまま貼り付ける。 F7：口癖だけを消す。プログラムが一字一句照合して、消してはいけない...]]></content>
+        <author>
+            <name>Senor Toru</name>
+        </author>
+        <published>2026-12-11T02:24:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[モバイルアプリ回帰試験をコード管理する話 | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/team_soda/articles/ab378f276d4049</id>
+        <link href="https://zenn.dev/team_soda/articles/ab378f276d4049"/>
+        <updated>2026-12-11T01:52:57.000Z</updated>
+        <summary type="html"><![CDATA[リリース頻度の高まりと機能が肥大するにつれて、回帰試験の管理と実行工数は膨れ上がり、開発スピードを阻害するボトルネックとなります。従来主流であった表計算ソフトによるテスト仕様書管理では、ファイルの散逸、過去ログの横断検索が困難、仕様変更に伴うテストケースの陳腐化が不可避的に発生します。 今年は、CocoaPodsからSPMへの移行やR8難読化対応といった回帰試験をしっかり行いたいタイミングが重なり]]></summary>
+        <content type="html"><![CDATA[リリース頻度の高まりと機能が肥大するにつれて、回帰試験の管理と実行工数は膨れ上がり、開発スピードを阻害するボトルネックとなります。従来主流であった表計算ソフトによるテスト仕様書管理では、ファイルの散逸、過去ログの横断検索が困難、仕様変更に伴うテストケースの陳腐化が不可避的に発生します。 今年は、CocoaPodsからSPMへの移行やR8難読化対応といった回帰試験をしっかり行いたいタイミングが重なり、こうした管理上の限界を打破するため、リグレッションテスト資産のCode化を実施しました。 テスト仕様書の管理をどのように行うかというのは、品質保証プロセスの透明性と変更容易性を左右する決定的な...]]></content>
+        <author>
+            <name>エビオン</name>
+        </author>
+        <published>2026-12-11T01:52:57.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIに"正しく動くか"を任せたら、QAは何をするのか | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/zaico/articles/ad1ddfdcac938b</id>
+        <link href="https://zenn.dev/zaico/articles/ad1ddfdcac938b"/>
+        <updated>2026-12-11T01:26:08.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、2026 ZAICO アドベントカレンダーの9日目の記事です。 ZAICOでQA（Quality Assurance）をしている津久井です。 QAの仕事というと、「仕様どおりに動くかを確かめる人」とか「バグを見つける人」を思い浮かべる方が多いかもしれません。 実際のところ、これまでのQAの時間の多くは、正しく動くかという 検証 に使われてきました。 いま、その検証の多くをAIに任せられ]]></summary>
+        <content type="html"><![CDATA[この記事は、2026 ZAICO アドベントカレンダーの9日目の記事です。 ZAICOでQA（Quality Assurance）をしている津久井です。 QAの仕事というと、「仕様どおりに動くかを確かめる人」とか「バグを見つける人」を思い浮かべる方が多いかもしれません。 実際のところ、これまでのQAの時間の多くは、正しく動くかという 検証 に使われてきました。 いま、その検証の多くをAIに任せられるようになってきています。 では、AIに「正しく動くか」を任せたら、QAは何をするのか。 この記事では、ZAICOのQAがいま考えていること、試していること、これから目指していることを書きます。...]]></content>
+        <author>
+            <name>つくとし</name>
+        </author>
+        <published>2026-12-11T01:26:08.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QAがClaude Codeで「困った」を1つずつコマンドにしていった話 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/luup_developers/articles/qa-kasumidori-20261211</id>
+        <link href="https://zenn.dev/luup_developers/articles/qa-kasumidori-20261211"/>
+        <updated>2026-12-11T01:00:11.000Z</updated>
+        <summary type="html"><![CDATA[本記事は、Luup Advent Calendar 2026の11日目の記事になります。 こんにちは、Luup Quality Team QAのかすみです。 去年は「QAがSREの業務を少し齧ってみた話」を書きましたが、今年はClaude Codeを使って、QA業務を回すための仕組み「QAパイプライン」を作った話を書こうと思います。 自分はシステムテストの設計・実行を中心にQAをやってきた人間で、]]></summary>
+        <content type="html"><![CDATA[本記事は、Luup Advent Calendar 2026の11日目の記事になります。 こんにちは、Luup Quality Team QAのかすみです。 去年は「QAがSREの業務を少し齧ってみた話」を書きましたが、今年はClaude Codeを使って、QA業務を回すための仕組み「QAパイプライン」を作った話を書こうと思います。 自分はシステムテストの設計・実行を中心にQAをやってきた人間で、コードをバリバリ書いたりするエンジニアではありません。 そんな自分がGitHubのリポジトリを作り、コマンドを書き、PythonスクリプトをClaudeと一緒に育てていった記録です。 「AIでテ...]]></content>
+        <author>
+            <name>Luup Developers</name>
+        </author>
+        <published>2026-12-11T01:00:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rust の統合テストを1本のバイナリに束ねたらうれしいことだらけだった | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/estie/articles/45f10970472d52</id>
+        <link href="https://zenn.dev/estie/articles/45f10970472d52"/>
+        <updated>2026-12-11T01:00:10.000Z</updated>
+        <summary type="html"><![CDATA[Rust のプロジェクトで cargo test を回すと、ソースを1行直しただけなのに1分以上待たされる。target/ を見ると数十 GB に膨らんでいて、Docker Desktop のディスクが埋まる。でも画面の Compiling はすぐ終わっていて、何にそんなに時間がかかっているのか分からない。そんな経験はないでしょうか。 こんにちは、株式会社estie（エスティ）でソフトウェアエンジ]]></summary>
+        <content type="html"><![CDATA[Rust のプロジェクトで cargo test を回すと、ソースを1行直しただけなのに1分以上待たされる。target/ を見ると数十 GB に膨らんでいて、Docker Desktop のディスクが埋まる。でも画面の Compiling はすぐ終わっていて、何にそんなに時間がかかっているのか分からない。そんな経験はないでしょうか。 こんにちは、株式会社estie（エスティ）でソフトウェアエンジニアをしている mosson です。Rust でウェブアプリケーションを開発しています。 社内の同僚が書いた Rust のテストを実行するとき裏側で何が起きているか という記事があります。car...]]></content>
+        <author>
+            <name>mosson</name>
+        </author>
+        <published>2026-12-11T01:00:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[年調とAIのひみつ　〜異動したQAエンジニアは気ままな年調ライフを謳歌する。〜 | QA - freee Developers Hub]]></title>
+        <id>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day11</id>
+        <link href="https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day11"/>
+        <updated>2026-12-11T01:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。freee人事労務でQAエンジニアをしているnunです。 freee QA Advent Calendar 2026 11日目です。 今年はちいかわのブームが絶大なものになりましたね。映画ちいかわによって裾野が広がったことで、元々の人気に拍車が掛かったと感じます。私も映画を7回見に行きました。あと1回だけ見に行く予定です。ハチワレ推しです。 ということで、タイトルの前半は「映画ふりかわ]]></summary>
+        <content type="html"><![CDATA[こんにちは。freee人事労務でQAエンジニアをしているnunです。 freee QA Advent Calendar 2026 11日目です。 今年はちいかわのブームが絶大なものになりましたね。映画ちいかわによって裾野が広がったことで、元々の人気に拍車が掛かったと感じます。私も映画を7回見に行きました。あと1回だけ見に行く予定です。ハチワレ推しです。 ということで、タイトルの前半は「映画ふりかわ 年調とAIのひみつ」というニュアンスで付けています。なんかfreeeという名前で川の側にある会社。ふりかわ。 タイトルの後半は同じ「ちい」つながりでチー付与から取りました。2026年10月からアニメ…]]></content>
+        <published>2026-12-11T01:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[iOS開発におけるSoftware Factory の実現に向けてIntegration Test を拡充させる | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/kauche/articles/1f9c1f993164ee</id>
+        <link href="https://zenn.dev/kauche/articles/1f9c1f993164ee"/>
+        <updated>2026-12-11T00:21:26.000Z</updated>
+        <summary type="html"><![CDATA[この記事は カウシェ (Part 2) Advent Calendar 2026 の 11 日目の記事です。 こんにちは、カウシェでモバイルチームのエンジニアをしている nade（@nade_kaz）です。カウシェは「野菜がもらえるお買い物アプリ」で、毎日変わるセールや、アプリの中で作物を育てると商品を受け取れるゲームがあります。 カウシェでは、Coding Agent が開発の多くを自律的に担う]]></summary>
+        <content type="html"><![CDATA[この記事は カウシェ (Part 2) Advent Calendar 2026 の 11 日目の記事です。 こんにちは、カウシェでモバイルチームのエンジニアをしている nade（@nade_kaz）です。カウシェは「野菜がもらえるお買い物アプリ」で、毎日変わるセールや、アプリの中で作物を育てると商品を受け取れるゲームがあります。 カウシェでは、Coding Agent が開発の多くを自律的に担う「Software Factory」の実現を目指しています。そのために、エージェントが自発的かつ継続的に改善活動を行える、より安全な開発環境を模索しています。モバイルのチームも、現在全力で取り組...]]></content>
+        <author>
+            <name>nade</name>
+        </author>
+        <published>2026-12-11T00:21:26.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pythonで作ったGUIアプリを組み合わせテスト（ペアワイズ法という時代遅れかもしれない手法でやってみる・前編） | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/metalaomishi/items/993a0c5ae1d597de4799</id>
+        <link href="https://qiita.com/metalaomishi/items/993a0c5ae1d597de4799"/>
+        <updated>2026-12-10T15:51:07.000Z</updated>
+        <summary type="html"><![CDATA[先日作った Python アプリ（StreamlitでWebアプリ化）ですが、こいつを題材にして、アプリ開発超初心者が、pytest や GitHub Actions といった今風の方法を取り入れたソフトウェアテストをやってみようという試みです。目標設定題材は...]]></summary>
+        <content type="html"><![CDATA[先日作った Python アプリ（StreamlitでWebアプリ化）ですが、こいつを題材にして、アプリ開発超初心者が、pytest や GitHub Actions といった今風の方法を取り入れたソフトウェアテストをやってみようという試みです。目標設定題材は...]]></content>
+        <published>2026-12-10T15:51:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI が書いたテストを人は信じられるか | yuden]]></title>
+        <id>https://note.com/ydn_/n/n62b6aa5d0168</id>
+        <link href="https://note.com/ydn_/n/n62b6aa5d0168"/>
+        <updated>2026-12-10T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[adventar.org 私が信じるのは AI が書いたテストそのものではなく、そのテストを確かめる方法です。続きをみる]]></summary>
+        <content type="html"><![CDATA[adventar.org 私が信じるのは AI が書いたテストそのものではなく、そのテストを確かめる方法です。続きをみる]]></content>
+        <published>2026-12-10T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI時代の開発プロセスを考えていたら、W字モデルに戻ってきた | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/neko3cs/articles/ai-era-w-model-and-documents</id>
+        <link href="https://zenn.dev/neko3cs/articles/ai-era-w-model-and-documents"/>
+        <updated>2026-12-10T14:43:00.000Z</updated>
+        <summary type="html"><![CDATA[最近、pstack、TanStack Oracles、BDDといった言葉が流行っているみたいです。私にはよくわからなかったので、AI（Gemini）に聞きながら調べてみました。 ざっくり言うと、こんな感じです。 どれも「AIがものすごい速さでコードを書く時代に、品質と仕様をどう担保するか」という話なんですよね。 そこから壁打ちを続けていったら、最終的にSIerでおなじみのW字モデルに戻ってきました]]></summary>
+        <content type="html"><![CDATA[最近、pstack、TanStack Oracles、BDDといった言葉が流行っているみたいです。私にはよくわからなかったので、AI（Gemini）に聞きながら調べてみました。 ざっくり言うと、こんな感じです。 どれも「AIがものすごい速さでコードを書く時代に、品質と仕様をどう担保するか」という話なんですよね。 そこから壁打ちを続けていったら、最終的にSIerでおなじみのW字モデルに戻ってきました。本稿では、そこにたどり着くまでに考えたことと、整理したドキュメント体系を書いてみます。 まず気になったのがpstackです。手順書をタスクごとに分けて、必要なものだけAIに読ませる作りは面白い...]]></content>
+        <author>
+            <name>neko3cs</name>
+        </author>
+        <published>2026-12-10T14:43:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[仕様だけ読ませたAIと、コードも読ませたAIで、テスト観点はどう変わるか | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/kantenworks/articles/0558f118c3b7a0</id>
+        <link href="https://zenn.dev/kantenworks/articles/0558f118c3b7a0"/>
+        <updated>2026-12-10T14:06:35.000Z</updated>
+        <summary type="html"><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 AIに仕様書を読ませてテスト観点を出させる、という使い方はだいぶ一般的になってきました。ただ、仕様だけを読ませると、出てくる観点は「仕様に書いてあることの言い換え」に寄りがちです。境界値や権限の観点は出てきますが、期待結果まで書けるかというと、仕様に書かれていない部分は質問止まりになります。 そこで、仕様に加えて実装コー]]></summary>
+        <content type="html"><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 AIに仕様書を読ませてテスト観点を出させる、という使い方はだいぶ一般的になってきました。ただ、仕様だけを読ませると、出てくる観点は「仕様に書いてあることの言い換え」に寄りがちです。境界値や権限の観点は出てきますが、期待結果まで書けるかというと、仕様に書かれていない部分は質問止まりになります。 そこで、仕様に加えて実装コードも読ませると何が変わるのかを、架空の題材で実験しました。費用は0円、使ったのは無料のAIチャット（Claude無料版）です。 架空の「施設予約アプリ」を用意しました。一般利用者と施設管理者のロ...]]></content>
+        <author>
+            <name>Kanten Works</name>
+        </author>
+        <published>2026-12-10T14:06:35.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[仕様だけ読ませたAIと、コードも読ませたAIで、テスト観点はどう変わるか | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/kantenworks/articles/0558f118c3b7a0</id>
+        <link href="https://zenn.dev/kantenworks/articles/0558f118c3b7a0"/>
+        <updated>2026-12-10T14:06:35.000Z</updated>
+        <summary type="html"><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 AIに仕様書を読ませてテスト観点を出させる、という使い方はだいぶ一般的になってきました。ただ、仕様だけを読ませると、出てくる観点は「仕様に書いてあることの言い換え」に寄りがちです。境界値や権限の観点は出てきますが、期待結果まで書けるかというと、仕様に書かれていない部分は質問止まりになります。 そこで、仕様に加えて実装コー]]></summary>
+        <content type="html"><![CDATA[実務でQAを担当し、生成AIを使ったテスト設計を日々の業務で実践しています。 AIに仕様書を読ませてテスト観点を出させる、という使い方はだいぶ一般的になってきました。ただ、仕様だけを読ませると、出てくる観点は「仕様に書いてあることの言い換え」に寄りがちです。境界値や権限の観点は出てきますが、期待結果まで書けるかというと、仕様に書かれていない部分は質問止まりになります。 そこで、仕様に加えて実装コードも読ませると何が変わるのかを、架空の題材で実験しました。費用は0円、使ったのは無料のAIチャット（Claude無料版）です。 架空の「施設予約アプリ」を用意しました。一般利用者と施設管理者のロ...]]></content>
+        <author>
+            <name>Kanten Works</name>
+        </author>
+        <published>2026-12-10T14:06:35.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CDCの挿入テスト。生成件数100行なのに開始CSVが99行なのはなぜ？ | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/halnex/articles/cdc-insert-row-count</id>
+        <link href="https://zenn.dev/halnex/articles/cdc-insert-row-count"/>
+        <updated>2026-12-10T09:48:15.000Z</updated>
+        <summary type="html"><![CDATA[注文データの生成件数を100行にして、CDCの操作を「挿入」1件に設定しました。期待する適用後の行数は101行でしょうか。 ブラウザーで検証用データを生成する「テストデータ工房」では、この設定だと、最後の1行を挿入用に取り置きます。公開版で作ったZIPは 開始99行 → 挿入1件 → 適用後100行。主キー100は開始CSVに存在せず、挿入イベントで初めて登場します。 このZIPで、挿入前にキーが]]></summary>
+        <content type="html"><![CDATA[注文データの生成件数を100行にして、CDCの操作を「挿入」1件に設定しました。期待する適用後の行数は101行でしょうか。 ブラウザーで検証用データを生成する「テストデータ工房」では、この設定だと、最後の1行を挿入用に取り置きます。公開版で作ったZIPは 開始99行 → 挿入1件 → 適用後100行。主キー100は開始CSVに存在せず、挿入イベントで初めて登場します。 このZIPで、挿入前にキーが存在しないことと、挿入後にその注文の全列が期待どおりであることを確かめます。最後に、わざと金額だけを変えて、行数チェックでは見つからない失敗も再現します。 テストデータ工房 を開き、初期状態の ...]]></content>
+        <author>
+            <name>Halnex</name>
+        </author>
+        <published>2026-12-10T09:48:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[新フレームワーク e2e で、AIに毎朝サイトを探索（explore）してもらうことにしました | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/freddiefujiwara/articles/e2e-ai-explore-every-morning</id>
+        <link href="https://zenn.dev/freddiefujiwara/articles/e2e-ai-explore-every-morning"/>
+        <updated>2026-12-10T03:00:00.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、個人ブログに掲載した記事の転載です。 この記事は、e2e Advent Calendar 2026 12月10日の記事です。 私のホームページとブログには、壊れていないか確かめる自動テストがあります。そこに、新しいフレームワーク e2e を少しだけ足しました。主役は今までどおり Playwright で、e2e は「スパイス」です。 e2e は、自然言語の指示でAIエージェントがブラウ]]></summary>
+        <content type="html"><![CDATA[この記事は、個人ブログに掲載した記事の転載です。 この記事は、e2e Advent Calendar 2026 12月10日の記事です。 私のホームページとブログには、壊れていないか確かめる自動テストがあります。そこに、新しいフレームワーク e2e を少しだけ足しました。主役は今までどおり Playwright で、e2e は「スパイス」です。 e2e は、自然言語の指示でAIエージェントがブラウザを操作するテストフレームワークです（2026年12月1日時点でバージョン0.26、まだ1.0前）。決定的な書き方もできますが、私が使っているのは探索（explore）だけです。探索的テストのチ...]]></content>
+        <author>
+            <name>藤原史和｜川口を歩くQAエンジニア</name>
+        </author>
+        <published>2026-12-10T03:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ドメイン知識起因の障害を減らす！QA主導で始めた税務勉強会とカリキュラム設計の工夫 | QA - freee Developers Hub]]></title>
+        <id>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day10</id>
+        <link href="https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day10"/>
+        <updated>2026-12-10T01:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。freee申告のQAを担当しているkanekoです。 freee QA Advent Calendar 2026 10日目です。 この記事ではQAに役立つ年末調整の勉強会の講師をしたことについてお話しします。 年末調整ドメインの難しさと法改正 「freee申告」は法人税や消費税、所得税などの税務申告をクラウド上で書類作成から電子申告までできるプロダクトです。 私はその中で年末調整のQA]]></summary>
+        <content type="html"><![CDATA[こんにちは。freee申告のQAを担当しているkanekoです。 freee QA Advent Calendar 2026 10日目です。 この記事ではQAに役立つ年末調整の勉強会の講師をしたことについてお話しします。 年末調整ドメインの難しさと法改正 「freee申告」は法人税や消費税、所得税などの税務申告をクラウド上で書類作成から電子申告までできるプロダクトです。 私はその中で年末調整のQAを担当しています。 会社員であれば誰でも一度は経験したことのある年末調整ですが、年に一度しか行わないので慣れるのは難しい面があります。 これはQAに関しても同じことです。 独特な名称が多く意識的に覚え…]]></content>
+        <published>2026-12-10T01:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIに実装を任せる前に、決めておきたい3つのこと | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/luizfigueiredo/articles/4e9fd27327df3a</id>
+        <link href="https://zenn.dev/luizfigueiredo/articles/4e9fd27327df3a"/>
+        <updated>2026-12-10T00:47:16.000Z</updated>
+        <summary type="html"><![CDATA[PRを開いてから、「そもそも、この挙動に変えてよいのか」を議論する。 AIがコードとテストを短時間で生成しても、その問いは残ります。実装前に仕様が曖昧なままだと、レビュー担当者が差分から読み解くことになるからです。 私は、差分の読み方とあわせて、何を決めてからAIに実装を任せるかも見直したいと考えています。 PRを出す人とレビューする人が着手前に共有したいのは、「解決する問題」「失敗した場合の影響]]></summary>
+        <content type="html"><![CDATA[PRを開いてから、「そもそも、この挙動に変えてよいのか」を議論する。 AIがコードとテストを短時間で生成しても、その問いは残ります。実装前に仕様が曖昧なままだと、レビュー担当者が差分から読み解くことになるからです。 私は、差分の読み方とあわせて、何を決めてからAIに実装を任せるかも見直したいと考えています。 PRを出す人とレビューする人が着手前に共有したいのは、「解決する問題」「失敗した場合の影響」「受け入れ条件」の3つです。PRを出すときは、何を確かめ、どんな結果だったかを追記します。Mem0とMetaの事例を手がかりに、小さな変更にも使えるIssue・PR用のテンプレートにまとめます...]]></content>
+        <author>
+            <name>Luiz Figueiredo</name>
+        </author>
+        <published>2026-12-10T00:47:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Snowflake AppRuntimeでE2Eテストを自動化するための構成を考える | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/finatext/articles/snowflake-app-runtime-e2etest</id>
+        <link href="https://zenn.dev/finatext/articles/snowflake-app-runtime-e2etest"/>
+        <updated>2026-12-10T00:25:16.000Z</updated>
+        <summary type="html"><![CDATA[Snowflake Partner Championアドベントカレンダー10日目の記事です。 下記よりSnowflake Partner Championが記事を執筆していますので是非ご確認ください。 こんにちは。ナウキャストでエンジニアをしているTakumiです。 AppRuntime（SPCS）がGA，ServerlessもPublic Previewとなり，SnowflakeでWebアプリを]]></summary>
+        <content type="html"><![CDATA[Snowflake Partner Championアドベントカレンダー10日目の記事です。 下記よりSnowflake Partner Championが記事を執筆していますので是非ご確認ください。 こんにちは。ナウキャストでエンジニアをしているTakumiです。 AppRuntime（SPCS）がGA，ServerlessもPublic Previewとなり，SnowflakeでWebアプリを構築するのが楽になったなぁと思う今日この頃です。 自分もAppRuntimeを活用していますが，Snowflake App RuntimeにおけるE2Eテスト，どうしていますか？ ユニットテスト...]]></content>
+        <author>
+            <name>Takumi</name>
+        </author>
+        <published>2026-12-10T00:25:16.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[陣営を半々にしても、対戦テストが偏る理由 | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/kyusuya/articles/side-swap-is-not-enough</id>
+        <link href="https://zenn.dev/kyusuya/articles/side-swap-is-not-enough"/>
+        <updated>2026-12-10T00:21:56.000Z</updated>
+        <summary type="html"><![CDATA[対戦ゲームの検証で、北と南を同じ回数ずつ試した。陣形も2種類、同じ回数ずつ使った。それでも、組み合わせしだいで「全勝」にも「全敗」にも見える。勝率を集計する前に、開始側と陣形を掛け合わせた4マスを埋めると、何を比べていないかが見えてくる。 同じ相手・同じマップ・同じ規則で、調べたい編成Aの開始側と陣形（初期配置）だけを変えるとする。まずは仕組みが見えるよう、勝敗を次のように仮定する。 「北・狭い」]]></summary>
+        <content type="html"><![CDATA[対戦ゲームの検証で、北と南を同じ回数ずつ試した。陣形も2種類、同じ回数ずつ使った。それでも、組み合わせしだいで「全勝」にも「全敗」にも見える。勝率を集計する前に、開始側と陣形を掛け合わせた4マスを埋めると、何を比べていないかが見えてくる。 同じ相手・同じマップ・同じ規則で、調べたい編成Aの開始側と陣形（初期配置）だけを変えるとする。まずは仕組みが見えるよう、勝敗を次のように仮定する。 「北・狭い」「南・広い」だけ回すと 2戦2勝。 「北・広い」「南・狭い」だけ回すと 2戦0勝。 どちらも北と南が1戦ずつ、狭い陣形と広い陣形も1戦ずつ。数だけ見れば同じだ。席替えはした。ついでに陣形まで替え...]]></content>
+        <author>
+            <name>急須屋</name>
+        </author>
+        <published>2026-12-10T00:21:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Godotでテストは通るのに、ボタンが押せない | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/kyusuya/articles/godot-button-signal-vs-click</id>
+        <link href="https://zenn.dev/kyusuya/articles/godot-button-signal-vs-click"/>
+        <updated>2026-12-10T00:19:36.000Z</updated>
+        <summary type="html"><![CDATA[Godotでボタンの pressed を直接発火させるテストは通るのに、画面では押せない。透明なパネルを一枚置くだけで、この食い違いを再現できた。ボタンの処理を試すテストと、クリックがボタンまで届くかを試すテストを分けると、この手のバグを拾える。 Control の下に Button を置き、同じ位置・大きさの ColorRect をあとから追加する。色のアルファ値はゼロ。見た目にはボタンしかない]]></summary>
+        <content type="html"><![CDATA[Godotでボタンの pressed を直接発火させるテストは通るのに、画面では押せない。透明なパネルを一枚置くだけで、この食い違いを再現できた。ボタンの処理を試すテストと、クリックがボタンまで届くかを試すテストを分けると、この手のバグを拾える。 Control の下に Button を置き、同じ位置・大きさの ColorRect をあとから追加する。色のアルファ値はゼロ。見た目にはボタンしかないが、ColorRect は表示中で、入力の扱いは mouse_filter が決める。透明になったのは見た目だけ。受付の仕事はちゃんと続けていた。 同じボタンに対して、次の二通りで presse...]]></content>
+        <author>
+            <name>急須屋</name>
+        </author>
+        <published>2026-12-10T00:19:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[評価は失敗なのに、レポートの「実際の値」は正解だった | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/yusuke_shiki/articles/failed-case-matching-sample</id>
+        <link href="https://zenn.dev/yusuke_shiki/articles/failed-case-matching-sample"/>
+        <updated>2026-12-10T00:00:09.000Z</updated>
+        <summary type="html"><![CDATA[期待値はX。実際の値もX。それなのに、レポートではこのケースが失敗に入っています。比較関数が壊れたように見えますが、実際に直したのは比較が済んだ後のコードでした。 私が開発している評価ツールacyclic-evalでは、同じケースを何度か試せます。試した回ごとの記録はobservations.jsonlに残し、後からまとめて採点します。採点そのものは合っていても、失敗例としてどの回を見せるかで、読]]></summary>
+        <content type="html"><![CDATA[期待値はX。実際の値もX。それなのに、レポートではこのケースが失敗に入っています。比較関数が壊れたように見えますが、実際に直したのは比較が済んだ後のコードでした。 私が開発している評価ツールacyclic-evalでは、同じケースを何度か試せます。試した回ごとの記録はobservations.jsonlに残し、後からまとめて採点します。採点そのものは合っていても、失敗例としてどの回を見せるかで、読む側が疑う場所は変わります。 PR #11の回帰テストに合わせ、次の順で4件を並べました。すべて期待値がXの同じケースです。サンプル番号は0から始まり、記録を読む順番とは独立しています。 このデ...]]></content>
+        <author>
+            <name>志岐勇介 / Yusuke Shiki</name>
+        </author>
+        <published>2026-12-10T00:00:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIのミスを5か月で55件記録してわかった「AIが間違える型」 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/deepgroove_blog/articles/86d587e8fac074</id>
+        <link href="https://zenn.dev/deepgroove_blog/articles/86d587e8fac074"/>
+        <updated>2026-12-10T00:00:09.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の10日目の記事です。 株式会社Deep GrooveでQAエンジニアをしている沖野です。 私は普段、複数の顧客製品の品質保証を担当しており、テスト戦略・計画の立案からテスト設計、不具合分析、テスト自動化など、日常的にAIと一緒に行っています。 このアドベントカレンダーでは、4日目にも AIがテストを]]></summary>
+        <content type="html"><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の10日目の記事です。 株式会社Deep GrooveでQAエンジニアをしている沖野です。 私は普段、複数の顧客製品の品質保証を担当しており、テスト戦略・計画の立案からテスト設計、不具合分析、テスト自動化など、日常的にAIと一緒に行っています。 このアドベントカレンダーでは、4日目にも AIがテストを書いて実行する時代に、QAが決めるべき「不具合の深さ」と、品質保証部門としての役割 という記事を書いています。16日目と21日目にも投稿する予定ですので、併せてご覧ください。 私は普段からテスト...]]></content>
+        <author>
+            <name>oki</name>
+        </author>
+        <published>2026-12-10T00:00:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GoogleのARTEMISをCompose UIテストと比べてみた | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/unite_techblog/articles/249ec1b57e3535</id>
+        <link href="https://zenn.dev/unite_techblog/articles/249ec1b57e3535"/>
+        <updated>2026-12-10T00:00:07.000Z</updated>
+        <summary type="html"><![CDATA[この記事はマルイユナイト エンジニアアドベントカレンダー2026 の 10日目の記事です。 ほかの日の記事は、こちらの記事から一覧で見られます。 なお、noteでもアドベントカレンダーを開催しています。 技術以外のテーマに関する記事も公開していますので、ぜひこちらもご覧ください。 AIエージェントにUIテストを任せられるのか。GoogleのARTEMISを、わざとバグを入れたアプリで、Compos]]></summary>
+        <content type="html"><![CDATA[この記事はマルイユナイト エンジニアアドベントカレンダー2026 の 10日目の記事です。 ほかの日の記事は、こちらの記事から一覧で見られます。 なお、noteでもアドベントカレンダーを開催しています。 技術以外のテーマに関する記事も公開していますので、ぜひこちらもご覧ください。 AIエージェントにUIテストを任せられるのか。GoogleのARTEMISを、わざとバグを入れたアプリで、Compose UIテストや別のAIエージェントツール（mobilerun）と比べて確かめました。 google/artemis は、Googleが公開しているOSSです。自然言語で指示すると、AIエージェ...]]></content>
+        <author>
+            <name>Q</name>
+        </author>
+        <published>2026-12-10T00:00:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ゲーム QA のテストケース作成、AI に任せたところと任せなかったところ | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/kai_yama/articles/4008156c79a3d4</id>
+        <link href="https://zenn.dev/kai_yama/articles/4008156c79a3d4"/>
+        <updated>2026-12-09T23:00:05.000Z</updated>
+        <summary type="html"><![CDATA[本記事は、Applibot Advent Calendar 2026 の 10 日目の記事です。 前日の記事は @taroshun_v2 さんの「現場の困りごとを、継続的な改善につなげる ― 開発改善チームの取り組み」でした。 その改善の一環として実際に進めていることについて記載させていただきます。 「AI でテストケースを作る」と聞くと、仕様書を LLM に渡して TC を出力させる形を思い浮か]]></summary>
+        <content type="html"><![CDATA[本記事は、Applibot Advent Calendar 2026 の 10 日目の記事です。 前日の記事は @taroshun_v2 さんの「現場の困りごとを、継続的な改善につなげる ― 開発改善チームの取り組み」でした。 その改善の一環として実際に進めていることについて記載させていただきます。 「AI でテストケースを作る」と聞くと、仕様書を LLM に渡して TC を出力させる形を思い浮かべるかもしれません。実際に作ってみると、AI に任せないと決めた部分 のほうが、結果を大きく左右しました。 この記事では、次の 3 つを中心に書きます。 LLM に任せた部分と、あえて任せなかっ...]]></content>
+        <author>
+            <name>yama_kai</name>
+        </author>
+        <published>2026-12-09T23:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ゲーム QA のテストケース作成、AI に任せたところと任せなかったところ | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/kai_yama/articles/4008156c79a3d4</id>
+        <link href="https://zenn.dev/kai_yama/articles/4008156c79a3d4"/>
+        <updated>2026-12-09T23:00:05.000Z</updated>
+        <summary type="html"><![CDATA[本記事は、Applibot Advent Calendar 2026 の 10 日目の記事です。 前日の記事は @taroshun_v2 さんの「現場の困りごとを、継続的な改善につなげる ― 開発改善チームの取り組み」でした。 その改善の一環として実際に進めていることについて記載させていただきます。 「AI でテストケースを作る」と聞くと、仕様書を LLM に渡して TC を出力させる形を思い浮か]]></summary>
+        <content type="html"><![CDATA[本記事は、Applibot Advent Calendar 2026 の 10 日目の記事です。 前日の記事は @taroshun_v2 さんの「現場の困りごとを、継続的な改善につなげる ― 開発改善チームの取り組み」でした。 その改善の一環として実際に進めていることについて記載させていただきます。 「AI でテストケースを作る」と聞くと、仕様書を LLM に渡して TC を出力させる形を思い浮かべるかもしれません。実際に作ってみると、AI に任せないと決めた部分 のほうが、結果を大きく左右しました。 この記事では、次の 3 つを中心に書きます。 LLM に任せた部分と、あえて任せなかっ...]]></content>
+        <author>
+            <name>yama_kai</name>
+        </author>
+        <published>2026-12-09T23:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SESから自社開発に転職したQAエンジニアが感じた、役割の変化とAI時代に活きた経験 | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/skataoka/items/2a4bdd30486255fcf083</id>
+        <link href="https://qiita.com/skataoka/items/2a4bdd30486255fcf083"/>
+        <updated>2026-12-09T22:05:42.000Z</updated>
+        <summary type="html"><![CDATA[はじめにこんにちは！ KIYOラーニング株式会社でQAエンジニアをしている @skataoka です。今回初めて記事を投稿しますSESで約4年QAエンジニアとして働いた後、2026年7月にKIYOラーニング株式会社へ転職しました。現在は主にAirCourseのQAを...]]></summary>
+        <content type="html"><![CDATA[はじめにこんにちは！ KIYOラーニング株式会社でQAエンジニアをしている @skataoka です。今回初めて記事を投稿しますSESで約4年QAエンジニアとして働いた後、2026年7月にKIYOラーニング株式会社へ転職しました。現在は主にAirCourseのQAを...]]></content>
+        <published>2026-12-09T22:05:42.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PlaywrightのPage ObjectはLocatorを隠すべきか？ | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/litalico/articles/47a7c972645bbe</id>
+        <link href="https://zenn.dev/litalico/articles/47a7c972645bbe"/>
+        <updated>2026-12-09T22:00:05.000Z</updated>
+        <summary type="html"><![CDATA[この記事はLITALICO Advent Calendar 2026シリーズ4の10日目の記事です。 こんにちは。QAエンジニアのkmrzkです。 みなさま、Claude Codeなどのコーディングエージェントは活用されていますでしょうか。私はまだまだこれからですが、活用方法として真っ先に思い浮かぶのは、自動テストの実装です。 私の所属するQAチームには、開発経験者以外にも、障害福祉ドメインに詳し]]></summary>
+        <content type="html"><![CDATA[この記事はLITALICO Advent Calendar 2026シリーズ4の10日目の記事です。 こんにちは。QAエンジニアのkmrzkです。 みなさま、Claude Codeなどのコーディングエージェントは活用されていますでしょうか。私はまだまだこれからですが、活用方法として真っ先に思い浮かぶのは、自動テストの実装です。 私の所属するQAチームには、開発経験者以外にも、障害福祉ドメインに詳しい方、ソフトウェアテストに詳しい方など、様々な経歴のメンバーがいます。そのため、全員が自動テストの実装に慣れているとは限りません。一方で、生成AIの活用により開発速度が向上する中で、リリース時に...]]></content>
+        <author>
+            <name>kmrzk</name>
+        </author>
+        <published>2026-12-09T22:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIDDによるテスト自動化を通して感じた、生成AIとの向き合い方 | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/tech-journey/items/d8fc9dbd13a89cd2884b</id>
+        <link href="https://qiita.com/tech-journey/items/d8fc9dbd13a89cd2884b"/>
+        <updated>2026-12-09T15:53:49.000Z</updated>
+        <summary type="html"><![CDATA[こんな方に向けた記事です生成AIの回答が正しいのか、自分では判断できず不安な方テスト自動化やAIDDの現場で、エラーの調査をAIに任せている方IT業界に入ったばかりで、AIとの付き合い方に迷っている方この記事で分かることAIの調査結果が外れていた、実際の例...]]></summary>
+        <content type="html"><![CDATA[こんな方に向けた記事です生成AIの回答が正しいのか、自分では判断できず不安な方テスト自動化やAIDDの現場で、エラーの調査をAIに任せている方IT業界に入ったばかりで、AIとの付き合い方に迷っている方この記事で分かることAIの調査結果が外れていた、実際の例...]]></content>
+        <published>2026-12-09T15:53:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[判断は人に、実行はAIに。Agent SkillsとMagicPod MCPサーバーで実現するバッチ分析の自動化 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/genda_jp/articles/9fc84b211ed00b</id>
+        <link href="https://zenn.dev/genda_jp/articles/9fc84b211ed00b"/>
+        <updated>2026-12-09T15:00:06.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、Platform Engineering部 QAの池上です。GENDAではMagicPodを使ったE2Eテスト自動化を複数のプロダクトで運用しています。 前回の記事では、ClaudeのAgent SkillsとMagicPod MCPサーバーを組み合わせて、バッチ実行結果のレビューやアプリファイルの整理といったQAの定型業務を標準化した取り組みを紹介しました。 本記事ではその取り組みを]]></summary>
+        <content type="html"><![CDATA[こんにちは、Platform Engineering部 QAの池上です。GENDAではMagicPodを使ったE2Eテスト自動化を複数のプロダクトで運用しています。 前回の記事では、ClaudeのAgent SkillsとMagicPod MCPサーバーを組み合わせて、バッチ実行結果のレビューやアプリファイルの整理といったQAの定型業務を標準化した取り組みを紹介しました。 本記事ではその取り組みを運用に発展させた事例をご紹介します。前回作成したバッチ実行結果のレビューSkillをアップデートし、Claudeのスケジュール済みタスクで定期実行するようにした取り組みと、AIの判定を人が検証し...]]></content>
+        <author>
+            <name>GENDA 公式アカウント</name>
+        </author>
+        <published>2026-12-09T15:00:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI に任せた仕事の品質を誰が保証するのか | yuden]]></title>
+        <id>https://note.com/ydn_/n/n4cfb10a5f3b2</id>
+        <link href="https://note.com/ydn_/n/n4cfb10a5f3b2"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[adventar.org AI に任せた仕事の品質を保証するとは、あとで説明できる状態にしておくことです。続きをみる]]></summary>
+        <content type="html"><![CDATA[adventar.org AI に任せた仕事の品質を保証するとは、あとで説明できる状態にしておくことです。続きをみる]]></content>
+        <published>2026-12-09T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI のためにレガシーな UIKit をなくす ― 食べログオーダー iOS で SwiftUI 移行に向けて整えた UI 検証の仕組み | QA - Tabelog Tech Blog]]></title>
+        <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261210</id>
+        <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261210"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[この記事は 食べログ Advent Calendar 2026 の10日目の記事です🎅🎄 こんにちは。食べログのアプリ基盤チームで iOS のリードをしている大澤です。 はじめに 食べログオーダーとは 本記事の TL;DR（要約） 背景と方針 体制 ゴールは AI が迷わず書ける環境 整えた順番 前提として整えたもの：ビルドで気づける仕組み 独自ルールもビルドで気づけるようにする スナップショット]]></summary>
+        <content type="html"><![CDATA[この記事は 食べログ Advent Calendar 2026 の10日目の記事です🎅🎄 こんにちは。食べログのアプリ基盤チームで iOS のリードをしている大澤です。 はじめに 食べログオーダーとは 本記事の TL;DR（要約） 背景と方針 体制 ゴールは AI が迷わず書ける環境 整えた順番 前提として整えたもの：ビルドで気づける仕組み 独自ルールもビルドで気づけるようにする スナップショットと Preview で View の見た目を確かめる スナップショットテストと Preview の画像化 Preview を AI で量産する PR で自動実行する PR に Before/After…]]></content>
+        <published>2026-12-09T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「QAエンジニアってどんな仕事？」｜現役エンジニアが語るQAのリアル｜QAエンジニア・H執筆 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/oursship/articles/ec338c9c2b71b9</id>
+        <link href="https://zenn.dev/oursship/articles/ec338c9c2b71b9"/>
+        <updated>2026-12-09T08:50:38.000Z</updated>
+        <summary type="html"><![CDATA[QA（Quality Assurance）とは、日本語で「品質保証」という意味です。 システムやソフトウェアの品質を保証することを主な業務としています。 「ユーザーが安心して使える製品になっているか」 その品質を守ることが、QAエンジニアの役割です。 QAエンジニアとよく比較される職種に、テストエンジニアがあります。 私が考えるQAエンジニアとテストエンジニアの違いは、以下のとおりです。 「不具合]]></summary>
+        <content type="html"><![CDATA[QA（Quality Assurance）とは、日本語で「品質保証」という意味です。 システムやソフトウェアの品質を保証することを主な業務としています。 「ユーザーが安心して使える製品になっているか」 その品質を守ることが、QAエンジニアの役割です。 QAエンジニアとよく比較される職種に、テストエンジニアがあります。 私が考えるQAエンジニアとテストエンジニアの違いは、以下のとおりです。 「不具合やバグを発見すること」を重視し、テストの実行に重点を置きます。 また、テストの段階（単体テスト・結合テストなど）によっては、開発エンジニアが兼任する場合もあります。 製品がユーザー目線で満足でき...]]></content>
+        <author>
+            <name>アワーズシップ｜エンジニアメンバー</name>
+        </author>
+        <published>2026-12-09T08:50:38.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[開発者がテストを回すチームで、QAフローにAIを入れてみた話 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/canly/articles/1c9ea99da2ba6e</id>
+        <link href="https://zenn.dev/canly/articles/1c9ea99da2ba6e"/>
+        <updated>2026-12-09T02:30:05.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは！株式会社カンリーのQAエンジニア影山です。 いつの間にか前回のCursor2.0の記事からもうすぐ1年が経とうとしています。この1年でAIまわりの状況がガラッと変わって、QAの進め方もかなり変わってきました。その結果、私自身も1つのチーム専属から複数チームに対して活動を行うようになってきました。こちらの話はまた別途書きます。 今までの記事はこちらになりますので、気になる方はご覧ください]]></summary>
+        <content type="html"><![CDATA[こんにちは！株式会社カンリーのQAエンジニア影山です。 いつの間にか前回のCursor2.0の記事からもうすぐ1年が経とうとしています。この1年でAIまわりの状況がガラッと変わって、QAの進め方もかなり変わってきました。その結果、私自身も1つのチーム専属から複数チームに対して活動を行うようになってきました。こちらの話はまた別途書きます。 今までの記事はこちらになりますので、気になる方はご覧ください🙇‍♂️ 今回は私が担当しているうちの一つである店舗検索チームのQA体制について、これまでのQAフローのどこにAIを入れたのか、やってみてどうだったのか、これから何に取り組むのかを書いてみようと...]]></content>
+        <author>
+            <name>kageP</name>
+        </author>
+        <published>2026-12-09T02:30:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【第5回】AI時代に、「場」を通してつながる⑤～わがままと世界～│専門家2人による往復書簡 | 品質 | Sqripts]]></title>
+        <id>https://sqripts.com/?p=106691</id>
+        <link href="https://sqripts.com/2026/12/09/106691/"/>
+        <updated>2026-12-09T00:39:53.000Z</updated>
+        <summary type="html"><![CDATA[自分のBigger Gameをプレイする 「自分のわがままを通しているだけなんです」という本音を引き出せてよかったです。天野さんが語る「わがまま」のあり方を読んでいると、ちょうど最近私が学んだ「Bigger Game(ビ...The post 【第5回】AI時代に、「場」を通してつながる⑤～わがままと世界～│専門家2人による往復書簡 first appeared on Sqripts.]]></summary>
+        <content type="html"><![CDATA[自分のBigger Gameをプレイする 「自分のわがままを通しているだけなんです」という本音を引き出せてよかったです。天野さんが語る「わがまま」のあり方を読んでいると、ちょうど最近私が学んだ「Bigger Game(ビ...The post 【第5回】AI時代に、「場」を通してつながる⑤～わがままと世界～│専門家2人による往復書簡 first appeared on Sqripts.]]></content>
+        <author>
+            <name>masashi.takamizawa_1785918787</name>
+        </author>
+        <category label="特集"/>
+        <category label="品質"/>
+        <category label="ソフトウェアテスト"/>
+        <category label="QAエンジニア"/>
+        <category label="スクラム"/>
+        <published>2026-12-09T00:39:53.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QAの現場にAIのチームができるまで #2 AIたちの取りまとめ役を作ったら、Slackに住みついた | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/deepgroove_blog/articles/4df0cde432ae03</id>
+        <link href="https://zenn.dev/deepgroove_blog/articles/4df0cde432ae03"/>
+        <updated>2026-12-09T00:00:15.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の9日目の記事です。 ある朝、AI の作業の記録を開いたら、夜中からずっと同じところで止まっていました。 犯人は「許可待ち」。だれもいない夜に、律儀に朝まで待っていました。 こんにちは、Deep Groove で QA をしている井上です。 連載「QAの現場にAIのチームができるまで」の2回目は、AI]]></summary>
+        <content type="html"><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の9日目の記事です。 ある朝、AI の作業の記録を開いたら、夜中からずっと同じところで止まっていました。 犯人は「許可待ち」。だれもいない夜に、律儀に朝まで待っていました。 こんにちは、Deep Groove で QA をしている井上です。 連載「QAの現場にAIのチームができるまで」の2回目は、AI たちの取りまとめ役を AI にした話です。 この連載のしくみは、どれも「AI で気持ちよく働けるなら、自由に試していい」という Deep Groove の空気から生まれました（セキュリティなど...]]></content>
+        <author>
+            <name>ペンギン大王</name>
+        </author>
+        <published>2026-12-09T00:00:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[E2Eテストフレームワーク e2e のハンズオンサイトを作ってみた | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/rymetry/articles/5e457a91538a70</id>
+        <link href="https://zenn.dev/rymetry/articles/5e457a91538a70"/>
+        <updated>2026-12-08T22:00:05.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Qiita に投稿した記事 と同じ内容です。 最近、e2e inc. が開発しているエージェント型 E2E テストフレームワーク e2e の情報を見かける機会が増えてきたように感じています。公式のサンプルはテストコードだけでなくアプリのコードもセットで用意されていてイメージしやすいのですが、Playwright との違いやできることを自分の手で整理したくなり、まずは自分の学習用として、]]></summary>
+        <content type="html"><![CDATA[この記事は Qiita に投稿した記事 と同じ内容です。 最近、e2e inc. が開発しているエージェント型 E2E テストフレームワーク e2e の情報を見かける機会が増えてきたように感じています。公式のサンプルはテストコードだけでなくアプリのコードもセットで用意されていてイメージしやすいのですが、Playwright との違いやできることを自分の手で整理したくなり、まずは自分の学習用として、ゼロから一通り試せる日本語のハンズオンサイト「e2e Zero to Hero」を作ってみました。 あくまで個人の勉強用にまとめたものですが、e2e が気になっている方や、公式サンプルを読む前に...]]></content>
+        <author>
+            <name>Rym</name>
+        </author>
+        <published>2026-12-08T22:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MagicPodのクラウド実機で実機テストを自動化してみた。実行時間・機種差・運用を検証 | MagicPod Blog]]></title>
+        <id>https://magicpod.com/blog/try-cloud-real-device/</id>
+        <link href="https://magicpod.com/blog/try-cloud-real-device/"/>
+        <updated>2026-12-08T06:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。MagicPodエバンジェリストのYoshiki Ito / 伊藤由貴です。過去にテスト業務を担当したことがある現場では、テスト用のスマホの実機をExcelの台帳で管理していました。どの部署がどの端末を使っているかを台帳で確かめ、端末が空く日を探して予約します。ところが、予約した機種とOSのつもりで受け取ると、前の利用者がOSを上げていた、ということもありました。また、利用開始日になっ]]></summary>
+        <content type="html"><![CDATA[こんにちは。MagicPodエバンジェリストのYoshiki Ito / 伊藤由貴です。過去にテスト業務を担当したことがある現場では、テスト用のスマホの実機をExcelの台帳で管理していました。どの部署がどの端末を使っているかを台帳で確かめ、端末が空く日を探して予約します。ところが、予約した機種とOSのつもりで受け取ると、前の利用者がOSを上げていた、ということもありました。また、利用開始日になったのに、前の利用者が端末を返していなかった、という事件も・・・。MagicPodでは2026年11月に、クラウド上の実機で一括実行できる「クラウド端末（実機）テスト機能」をリリースしました。クラウド実機については、「エミュレータで足りないのは何か」「実機で回すと遅くならないか」「チームで使うときに困ることはないか」などが、気になるポイントかと思います。本記事では同じテストケースをクラウド実機、クラウドエミュレータ、ローカル実機のそれぞれで実行した結果と、執筆時点でAndroid端末として選択できるPixel 10、Galaxy S26、Xperia 10 VIIの3機種で動かしたときの違いをご]]></content>
+        <author>
+            <name>Yoshiki Ito</name>
+        </author>
+        <published>2026-12-08T06:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is QA dead? | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/kauche/articles/c8f4b762ee60bf</id>
+        <link href="https://zenn.dev/kauche/articles/c8f4b762ee60bf"/>
+        <updated>2026-12-08T02:31:11.000Z</updated>
+        <summary type="html"><![CDATA[この記事はカウシェ Advent Calendar 2026 2枚目の8日目の記事です。 カウシェで QA リードをしている亀井です！前回の記事では、QAの指摘が「ありがたい」と言われる組織について書きました。今回は少し視点を変えて、AI時代にQAというキャリアがどうなっていくのか、私の考えを書いてみます。 「SaaS is dead」という言葉が話題になって久しいですが、AIエージェントの時代に]]></summary>
+        <content type="html"><![CDATA[この記事はカウシェ Advent Calendar 2026 2枚目の8日目の記事です。 カウシェで QA リードをしている亀井です！前回の記事では、QAの指摘が「ありがたい」と言われる組織について書きました。今回は少し視点を変えて、AI時代にQAというキャリアがどうなっていくのか、私の考えを書いてみます。 「SaaS is dead」という言葉が話題になって久しいですが、AIエージェントの時代になり、QAについても同じようなことが言われ始めています。 ある会社の部署のキャンプで、「AIによって不要になるロールは？」という問いに、8チーム中7チームが「QA」と答えたという話を聞きました。...]]></content>
+        <author>
+            <name>亀井亮介@カウシェ</name>
+        </author>
+        <published>2026-12-08T02:31:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AgenticなE2Eを書いていたらテスト管理ツールを自作していた話 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/unite_techblog/articles/eb999991508584</id>
+        <link href="https://zenn.dev/unite_techblog/articles/eb999991508584"/>
+        <updated>2026-12-08T02:01:31.000Z</updated>
+        <summary type="html"><![CDATA[この記事はマルイユナイト エンジニアアドベントカレンダー2026 の 8日目の記事です。 ほかの日の記事は、こちらの記事から一覧で見られます。 なお、noteでもアドベントカレンダーを開催しています。 技術以外のテーマに関する記事も公開していますので、ぜひこちらもご覧ください。 マルイユナイトでモバイルアプリエンジニアをしている taross です。 最近はちょっと急須を買ったので、温かいお茶を淹]]></summary>
+        <content type="html"><![CDATA[この記事はマルイユナイト エンジニアアドベントカレンダー2026 の 8日目の記事です。 ほかの日の記事は、こちらの記事から一覧で見られます。 なお、noteでもアドベントカレンダーを開催しています。 技術以外のテーマに関する記事も公開していますので、ぜひこちらもご覧ください。 マルイユナイトでモバイルアプリエンジニアをしている taross です。 最近はちょっと急須を買ったので、温かいお茶を淹れることにハマっています。 この記事では、tester-armyのe2eの使い心地と、E2Eを書き進める中でチームに展開できるテスト管理ツールを作成したことを書きます。 冬なので温かみのある記事...]]></content>
+        <author>
+            <name>taross</name>
+        </author>
+        <published>2026-12-08T02:01:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[実装がタダの時代に、品質はどこでつくるか | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/counterworks/articles/quality-in-the-age-of-free-implementation</id>
+        <link href="https://zenn.dev/counterworks/articles/quality-in-the-age-of-free-implementation"/>
+        <updated>2026-12-08T02:00:07.000Z</updated>
+        <summary type="html"><![CDATA[※この記事は「COUNTER WORKS Advent Calendar 2026」の8日目の記事です。 同じ8日目には、小野さんの「デモサイトを『動く仕様書』にした話」も公開されています。 株式会社カウンターワークスでエンジニアをしている亀山です。 普段は SHOPCOUNTER の開発をしています。SHOPCOUNTER は、ポップアップストアなどの短期出店ができるスペースを探して、そのまま予]]></summary>
+        <content type="html"><![CDATA[※この記事は「COUNTER WORKS Advent Calendar 2026」の8日目の記事です。 同じ8日目には、小野さんの「デモサイトを『動く仕様書』にした話」も公開されています。 株式会社カウンターワークスでエンジニアをしている亀山です。 普段は SHOPCOUNTER の開発をしています。SHOPCOUNTER は、ポップアップストアなどの短期出店ができるスペースを探して、そのまま予約・契約までできるプラットフォームです。スペースを貸したいオーナーさんと、期間限定でお店を出したいブランドさんをつなぐサービスです。 この記事は、私が渡した題材と論点をもとに AI（Claude...]]></content>
+        <author>
+            <name>tkame123</name>
+        </author>
+        <published>2026-12-08T02:00:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[朝7時の皇居ランに参加してきた！！ #club-running 皇居ランレポート🏃‍♀️🏃‍♀️ | AIテスト自動化プラットフォーム「MagicPod」公式note]]></title>
+        <id>https://note.com/magicpod/n/n9358e7df0fcb</id>
+        <link href="https://note.com/magicpod/n/n9358e7df0fcb"/>
+        <updated>2026-12-08T00:42:25.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは！MagicPodの広報 たがみです。MagicPodには「club-〇〇」という雑談チャンネルがあります。社員数が50人を超えて、全体チャンネルでは気軽な雑談を投稿しづらくなってきたことから生まれた、趣味ごとの小さな部活動のような場所です。続きをみる]]></summary>
+        <content type="html"><![CDATA[こんにちは！MagicPodの広報 たがみです。MagicPodには「club-〇〇」という雑談チャンネルがあります。社員数が50人を超えて、全体チャンネルでは気軽な雑談を投稿しづらくなってきたことから生まれた、趣味ごとの小さな部活動のような場所です。続きをみる]]></content>
+        <published>2026-12-08T00:42:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Screaming Frogの英語UIがつらいWeb制作者向け：Python標準ライブラリで作る日本語納品前チェックレポート | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/orbits/articles/screaming-frog---ui----web------python</id>
+        <link href="https://zenn.dev/orbits/articles/screaming-frog---ui----web------python"/>
+        <updated>2026-12-08T00:00:13.000Z</updated>
+        <summary type="html"><![CDATA[Web制作の公開・納品直前チェックで定番の Screaming Frog SEO Spider は強力ですが、UIが完全英語で日本語化できず、さらにクライアント提出用の日本語サマリーを作るにはエクスポート後のCSV加工が必要です。 本記事では、Python標準ライブラリ（urllib.request + html.parser + concurrent.futures）だけで、公開URLリストから]]></summary>
+        <content type="html"><![CDATA[Web制作の公開・納品直前チェックで定番の Screaming Frog SEO Spider は強力ですが、UIが完全英語で日本語化できず、さらにクライアント提出用の日本語サマリーを作るにはエクスポート後のCSV加工が必要です。 本記事では、Python標準ライブラリ（urllib.request + html.parser + concurrent.futures）だけで、公開URLリストから 404・noindex（HTMLタグ＋HTTP X-Robots-Tag ヘッダー両方）・title 重複・OGP・alt 漏れ を並列検査し、Excelで文字化けしない UTF-8 BOM付...]]></content>
+        <author>
+            <name>ORBIT</name>
+        </author>
+        <published>2026-12-08T00:00:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[確かめる作業は区間の外に置くだけでは減らない | yuden]]></title>
+        <id>https://note.com/ydn_/n/ne00d0ee02339</id>
+        <link href="https://note.com/ydn_/n/ne00d0ee02339"/>
+        <updated>2026-12-07T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[adventar.org 速く出すことと確かめることが両立するかは、確かめる作業をどう短くするかで決まります。ここでの区間は、速さを指標で測る範囲のことです。たとえばコミットから本番までの時間があります。確かめる作業を区間の外に置くと、区間の長さは縮みます。しかし同じ確かめ方のまま置き場所を変えるだけなら、作業は減りません。この記事ではまず「速い」と「確かめる」が指すものを分け、そのうえで私の考え]]></summary>
+        <content type="html"><![CDATA[adventar.org 速く出すことと確かめることが両立するかは、確かめる作業をどう短くするかで決まります。ここでの区間は、速さを指標で測る範囲のことです。たとえばコミットから本番までの時間があります。確かめる作業を区間の外に置くと、区間の長さは縮みます。しかし同じ確かめ方のまま置き場所を変えるだけなら、作業は減りません。この記事ではまず「速い」と「確かめる」が指すものを分け、そのうえで私の考えを書きます。続きをみる]]></content>
+        <published>2026-12-07T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIにコードを要約させるとバグが消える。直訳させるとバグが見える | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/horicchy/articles/1fb5d9b2b9bbfd</id>
+        <link href="https://zenn.dev/horicchy/articles/1fb5d9b2b9bbfd"/>
+        <updated>2026-12-07T12:54:34.000Z</updated>
+        <summary type="html"><![CDATA[コードのレビューで、AI に「このコードが何をしているか要約して」と頼むことはよくあると思います。私もよくやっていました。 でも、あるときから 要約ではなく「直訳」 を頼むようにしたら、バグの見つかり方がまったく変わりました。 この記事では、 なぜ要約するとバグが消えてしまうのか 直訳するとなぜバグが見えるのか 悪いコードと良いコードは、直訳するとどう違うのか を、架空のネットショップのコードで紹]]></summary>
+        <content type="html"><![CDATA[コードのレビューで、AI に「このコードが何をしているか要約して」と頼むことはよくあると思います。私もよくやっていました。 でも、あるときから 要約ではなく「直訳」 を頼むようにしたら、バグの見つかり方がまったく変わりました。 この記事では、 なぜ要約するとバグが消えてしまうのか 直訳するとなぜバグが見えるのか 悪いコードと良いコードは、直訳するとどう違うのか を、架空のネットショップのコードで紹介します。最後に、ChatGPT や Claude にそのまま貼れる 直訳プロンプト も載せています。 コードが読めない人でも読めるように書いたので、QA や PM の方にも読んでもらえたらうれ...]]></content>
+        <author>
+            <name>セロリ</name>
+        </author>
+        <published>2026-12-07T12:54:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIが来た。ソフトウェアQAはどこへ行く？6つの妄想 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/bitkey_dev/articles/advent-2026-qa-future</id>
+        <link href="https://zenn.dev/bitkey_dev/articles/advent-2026-qa-future"/>
+        <updated>2026-12-07T10:15:49.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Bitkey Developers Advent Calendar 2026 の7日目の記事です。 今年、使っていたテスト管理SaaSを解約しました。代わりのツールは、QAの自分がAIと一緒に作りました。 ビットキーでソフトウェア品質戦略を担当している日下部です。 1年前の自分に話しても、たぶん信じません。それくらい、今年はQAの仕事の前提が動きました。年末なので、この先のQAがどうな]]></summary>
+        <content type="html"><![CDATA[この記事は Bitkey Developers Advent Calendar 2026 の7日目の記事です。 今年、使っていたテスト管理SaaSを解約しました。代わりのツールは、QAの自分がAIと一緒に作りました。 ビットキーでソフトウェア品質戦略を担当している日下部です。 1年前の自分に話しても、たぶん信じません。それくらい、今年はQAの仕事の前提が動きました。年末なので、この先のQAがどうなるかを妄想してみます。 ただ、根拠のない未来予想は、読んでも何も残りません。なので、どの妄想も今年自分の現場で実際に見たことから出発させます。それから、1つの変化は次の変化を連れてくるので、単発...]]></content>
+        <author>
+            <name>日下部 聡久</name>
+        </author>
+        <published>2026-12-07T10:15:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[時代とともに変わるナレッジ管理 | QA - freee Developers Hub]]></title>
+        <id>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day7</id>
+        <link href="https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day7"/>
+        <updated>2026-12-07T01:00:00.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、支出管理プロダクトで QA エンジニアをしている sawa です。 freee QA Advent Calendar 2026 7日目です。 「この作業はAさんに聞かないとわからない」 「この機能はAさんしか仕様を知らない」 「この意思決定はAさんじゃないと判断できない」 仕事をしていると誰もが一度はこんな場面に出会いますよね。 今回は「属人化の解消」を目的とするナレッジ管理について書]]></summary>
+        <content type="html"><![CDATA[こんにちは、支出管理プロダクトで QA エンジニアをしている sawa です。 freee QA Advent Calendar 2026 7日目です。 「この作業はAさんに聞かないとわからない」 「この機能はAさんしか仕様を知らない」 「この意思決定はAさんじゃないと判断できない」 仕事をしていると誰もが一度はこんな場面に出会いますよね。 今回は「属人化の解消」を目的とするナレッジ管理について書いていきます。 属人化のリスク 属人化が進むとQAの現場にどのような問題が出てくるかというと... 同じ質問・調査が繰り返される 仕様や手順の確認に毎回問い合わせが発生するなど 似たようなバグを見逃す…]]></content>
+        <published>2026-12-07T01:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[海外の友人に12:00PMに連絡するねって言われたら | まこっちゃん]]></title>
+        <id>https://note.com/mark_hillfield/n/n6d7c5352074e</id>
+        <link href="https://note.com/mark_hillfield/n/n6d7c5352074e"/>
+        <updated>2026-12-06T22:43:00.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「QAゼミ Advent Calendar 2026」7日目の記事です。https://qiita.com/advent-calendar/2026/qaseminar続きをみる]]></summary>
+        <content type="html"><![CDATA[この記事は「QAゼミ Advent Calendar 2026」7日目の記事です。https://qiita.com/advent-calendar/2026/qaseminar続きをみる]]></content>
+        <published>2026-12-06T22:43:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[仕様のバグと実装のバグを何で比べるか | yuden]]></title>
+        <id>https://note.com/ydn_/n/nf5e8da22eca8</id>
+        <link href="https://note.com/ydn_/n/nf5e8da22eca8"/>
+        <updated>2026-12-06T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[adventar.org 仕様のバグと実装のバグのどちらが高くつくかは、高さを何で測るかを決めないと答えが定まりません。この記事では測り方を 3 つに整理します。実際にどこまで分かっているかと、まだ分かっていないことも書きます。最後に、分かっていることから私がどう考えているかを書きます。続きをみる]]></summary>
+        <content type="html"><![CDATA[adventar.org 仕様のバグと実装のバグのどちらが高くつくかは、高さを何で測るかを決めないと答えが定まりません。この記事では測り方を 3 つに整理します。実際にどこまで分かっているかと、まだ分かっていないことも書きます。最後に、分かっていることから私がどう考えているかを書きます。続きをみる]]></content>
+        <published>2026-12-06T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ソフトウェアファクトリーでAIが「問題なし」と報告した動作確認を、どこまで信用できるか | QA - Tabelog Tech Blog]]></title>
+        <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261207</id>
+        <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261207"/>
+        <updated>2026-12-06T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[この記事は 食べログアドベントカレンダー2026 の7日目の記事です🎅🎄 はじめに React 移行と、その動作確認 動作確認までAIに任せる仕組み 全体の流れ 今回のPR マニュアルテストからE2Eテストを作る 確認の結果を証跡として残す 移行前と移行後の流し方 比較動画 画面の差分 通信の記録 移行前と移行後の違いをどう判断するか テストの誤りと実装の違いを分ける 残った差分をPRの担当者が確]]></summary>
+        <content type="html"><![CDATA[この記事は 食べログアドベントカレンダー2026 の7日目の記事です🎅🎄 はじめに React 移行と、その動作確認 動作確認までAIに任せる仕組み 全体の流れ 今回のPR マニュアルテストからE2Eテストを作る 確認の結果を証跡として残す 移行前と移行後の流し方 比較動画 画面の差分 通信の記録 移行前と移行後の違いをどう判断するか テストの誤りと実装の違いを分ける 残った差分をPRの担当者が確かめる AIが「想定どおり」とした2種類の差分は、テストの作りが原因だった AIの報告と、私の指摘 2種類の差分の原因 移行前がおかしいという説明は疑う 証跡の確認にかかった時間 証跡に写らなかった振…]]></content>
+        <published>2026-12-06T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テストとはどの活動のことか | yuden]]></title>
+        <id>https://note.com/ydn_/n/n53f51f10d729</id>
+        <link href="https://note.com/ydn_/n/n53f51f10d729"/>
+        <updated>2026-12-06T07:44:22.000Z</updated>
+        <summary type="html"><![CDATA[adventar.org テストを開発のどのフェーズで行うべきかという問いがあります。この問いはテストを 1 つの工程として扱っているので答えが定まりません。テストは複数の活動の集まりであり、活動どうしの境界は役割の違いにあって行う時点の違いにはありません。継続的にフィードバックを得る開発では、この点がさらに目立ちます。続きをみる]]></summary>
+        <content type="html"><![CDATA[adventar.org テストを開発のどのフェーズで行うべきかという問いがあります。この問いはテストを 1 つの工程として扱っているので答えが定まりません。テストは複数の活動の集まりであり、活動どうしの境界は役割の違いにあって行う時点の違いにはありません。継続的にフィードバックを得る開発では、この点がさらに目立ちます。続きをみる]]></content>
+        <published>2026-12-06T07:44:22.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIによる自律的なテスト実行の現在地 | Matsu]]></title>
+        <id>https://speakerdeck.com/mineo_matsuya/ai-niyoru-jiritsutekina-tesuto-jikkou-no-genzaichi-pptx</id>
+        <link href="https://speakerdeck.com/mineo_matsuya/ai-niyoru-jiritsutekina-tesuto-jikkou-no-genzaichi-pptx"/>
+        <updated>2026-12-06T05:00:00.000Z</updated>
+        <summary type="html"><![CDATA[手動テスト用のテストケースをそのままAIが実行してくれたら嬉しいですよね。私が作った手動用テストケースを実行するAIエージェントの簡単なアーキテクチャと、実務で使った結果、問題点、考えられるテスト戦略の話をしています。]]></summary>
+        <content type="html"><![CDATA[手動テスト用のテストケースをそのままAIが実行してくれたら嬉しいですよね。私が作った手動用テストケースを実行するAIエージェントの簡単なアーキテクチャと、実務で使った結果、問題点、考えられるテスト戦略の話をしています。]]></content>
+        <published>2026-12-06T05:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QAの現場にAIのチームができるまで #1 テスト設計のAIを、毎日のダメ出しで育てた半年間 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/deepgroove_blog/articles/023b2a29494f27</id>
+        <link href="https://zenn.dev/deepgroove_blog/articles/023b2a29494f27"/>
+        <updated>2026-12-06T00:00:09.000Z</updated>
+        <summary type="html"><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の6日目の記事です。 ある日、テスト設計を任せている AI の報告が、関西弁になっていました。 教えた覚えはありません。 Deep Groove で QA をしている井上です。今年の4月から、AI の仲間を少しずつ増やしてきました。その話を4回の連載で書きます。今回は、最初に生まれたテスト設計の AI]]></summary>
+        <content type="html"><![CDATA[この記事は Deep Groove Product &amp;amp; Tech アドベントカレンダー 2026 の6日目の記事です。 ある日、テスト設計を任せている AI の報告が、関西弁になっていました。 教えた覚えはありません。 Deep Groove で QA をしている井上です。今年の4月から、AI の仲間を少しずつ増やしてきました。その話を4回の連載で書きます。今回は、最初に生まれたテスト設計の AI の話です。 この記事でわかること テスト設計を AI と人で分担すると、なぜ漏れが見つかるのか AI エージェントを育てるのに効いた4つのコツ（教訓は約100本、確認は2時間→30秒） 名前と...]]></content>
+        <author>
+            <name>ペンギン大王</name>
+        </author>
+        <published>2026-12-06T00:00:09.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[第416回：　「ALTM」30　（テストツール: 選定プロセスの考慮事項とROI（投資効果）評価）  | Kouichi Akiyama]]></title>
+        <id>https://note.com/akiyama924/n/n4e419000e8a9</id>
+        <link href="https://note.com/akiyama924/n/n4e419000e8a9"/>
+        <updated>2026-12-05T22:20:52.000Z</updated>
+        <summary type="html"><![CDATA[◀前の記事へ 次の記事へ▶︎続きをみる]]></summary>
+        <content type="html"><![CDATA[◀前の記事へ 次の記事へ▶︎続きをみる]]></content>
+        <published>2026-12-05T22:20:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[システムは口ほどにものをいう | TestonoBlog]]></title>
+        <id>https://tonono.hatenablog.com/entry/20261206_testAC</id>
+        <link href="https://tonono.hatenablog.com/entry/20261206_testAC"/>
+        <updated>2026-12-05T15:40:00.000Z</updated>
+        <summary type="html"><![CDATA[ハンバーガーのモバイルオーダーアプリをきっかけに考えたことを書きました ソフトウェアテスト Advent Calendar 2026 6日目の記事です]]></summary>
+        <content type="html"><![CDATA[ハンバーガーのモバイルオーダーアプリをきっかけに考えたことを書きました ソフトウェアテスト Advent Calendar 2026 6日目の記事です]]></content>
+        <published>2026-12-05T15:40:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[理想の働き方を実現するための、自分だけの快適なリモート・オフィス環境 〜freee QAエンジニア 2026年版〜  | QA - freee Developers Hub]]></title>
+        <id>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day5</id>
+        <link href="https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day5"/>
+        <updated>2026-12-05T01:30:00.000Z</updated>
+        <summary type="html"><![CDATA[freee QAエンジニアの「自分らしい」働き方とは？最高のパフォーマンスを引き出す、快適なデスク環境を公開！]]></summary>
+        <content type="html"><![CDATA[freee QAエンジニアの「自分らしい」働き方とは？最高のパフォーマンスを引き出す、快適なデスク環境を公開！]]></content>
+        <published>2026-12-05T01:30:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UI/UXの違和感も「頻度×影響」でランク付けしよう | 飴ブロ(仮]]></title>
+        <id>https://pineapplecandy.hatenadiary.jp/entry/2026/12/05/032620</id>
+        <link href="https://pineapplecandy.hatenadiary.jp/entry/2026/12/05/032620"/>
+        <updated>2026-12-04T18:26:20.000Z</updated>
+        <summary type="html"><![CDATA[この記事は、ソフトウェアテスト Advent Calendar 2026 の4日目の記事です。 昨日の記事は @nihonbuson さんの「ドメインテストにおけるONポイントとOFFポイントについて考える」でした。 こんな発表をしました 10月9日に開催された ソフトウェアテストに関わる人のはっぴょうかい #テストラジオ - connpass にて以下の発表をしました。来てくれた方ありがとうござ]]></summary>
+        <content type="html"><![CDATA[この記事は、ソフトウェアテスト Advent Calendar 2026 の4日目の記事です。 昨日の記事は @nihonbuson さんの「ドメインテストにおけるONポイントとOFFポイントについて考える」でした。 こんな発表をしました 10月9日に開催された ソフトウェアテストに関わる人のはっぴょうかい #テストラジオ - connpass にて以下の発表をしました。来てくれた方ありがとうございました。 発表資料アップすると言いながら、上げるの遅くなりました。 QAエンジニアの「課題管理・優先度付け」をUI/UXに転用してみる 本記事では、この発表でも取り扱った課題管理の考え方をUI/UX…]]></content>
+        <published>2026-12-04T18:26:20.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「人が確かめる」はいつまで必要か | yuden]]></title>
+        <id>https://note.com/ydn_/n/n51d16effa342</id>
+        <link href="https://note.com/ydn_/n/n51d16effa342"/>
+        <updated>2026-12-04T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[adventar.org 「人が確かめる」がいつまで必要かを期限で答えるのは難しいです。答えるなら条件になります。仕様と照らして判定できる確認は、その判定を信じられるようになったところで人の手を離れます。一方でそもそもその機能が必要だったのかを確かめる仕事は人に残り、むしろ比重が大きくなっていきます。同じ「確かめる」が 2 種類の仕事を指していて、その比重が変わってきているからです。続きをみる]]></summary>
+        <content type="html"><![CDATA[adventar.org 「人が確かめる」がいつまで必要かを期限で答えるのは難しいです。答えるなら条件になります。仕様と照らして判定できる確認は、その判定を信じられるようになったところで人の手を離れます。一方でそもそもその機能が必要だったのかを確かめる仕事は人に残り、むしろ比重が大きくなっていきます。同じ「確かめる」が 2 種類の仕事を指していて、その比重が変わってきているからです。続きをみる]]></content>
+        <published>2026-12-04T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ワンタイムパスワード(OTP)認証のテスト自動化① | Ranorex Blog - テスト自動化ツール 『Ranorex』]]></title>
+        <id>https://ranorex.techmatrix.jp/?p=33202</id>
+        <link href="https://ranorex.techmatrix.jp/blog/2026/12/04/onetimepassword-testautomation1/"/>
+        <updated>2026-12-04T05:35:34.000Z</updated>
+        <summary type="html"><![CDATA[ワンタイムパスワード（OTP）認証は、ユーザーアカウントやシステムへの不正アクセスを防ぐための重要なセキュリティ対策です。 ワンタイムパスワード認証が多くのシステムに導入されているなか、その認証を含むシステムテストを自動 […]The post ワンタイムパスワード(OTP)認証のテスト自動化① first appeared on テスト自動化ツール 『Ranorex』.]]></summary>
+        <content type="html"><![CDATA[ワンタイムパスワード（OTP）認証は、ユーザーアカウントやシステムへの不正アクセスを防ぐための重要なセキュリティ対策です。 ワンタイムパスワード認証が多くのシステムに導入されているなか、その認証を含むシステムテストを自動 […]The post ワンタイムパスワード(OTP)認証のテスト自動化① first appeared on テスト自動化ツール 『Ranorex』.]]></content>
+        <author>
+            <name>Ranorex編集部</name>
+        </author>
+        <category label="ノウハウ"/>
+        <category label="事例・ソリューション"/>
+        <published>2026-12-04T05:35:34.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[何がそれをできなくさせているか――プロセスワークから学ぶふりかえりファシリテーション | Go!Go!Gomaznさんのフィード]]></title>
+        <id>https://zenn.dev/55_ymzn/articles/processwork_in_retrospectives</id>
+        <link href="https://zenn.dev/55_ymzn/articles/processwork_in_retrospectives"/>
+        <updated>2026-12-04T05:04:00.000Z</updated>
+        <summary type="html"><![CDATA[本記事は、ふりかえりアドベントカレンダー2026 4日目の記事です。 これまで、さまざまな記事を通じて、ふりかえりやファシリテーションに関する思いを述べてきました。 Dirty Testerの私がQAエンジニアとしてふりかえりにこだわる理由 ふりかえり手法の功罪 〜リアルを取り戻せ〜 気がついたらファシリテーションに「コーチング」を使っていた 最近、ふりかえりをしていくなかで、自分の中に妙な変化が]]></summary>
+        <content type="html"><![CDATA[本記事は、ふりかえりアドベントカレンダー2026 4日目の記事です。 これまで、さまざまな記事を通じて、ふりかえりやファシリテーションに関する思いを述べてきました。 Dirty Testerの私がQAエンジニアとしてふりかえりにこだわる理由 ふりかえり手法の功罪 〜リアルを取り戻せ〜 気がついたらファシリテーションに「コーチング」を使っていた 最近、ふりかえりをしていくなかで、自分の中に妙な変化が起こっていることに気づきました。 本記事では、その変化について言葉にしてみたいと思います。 ふりかえりを行なうにあたって、今までさまざまな手法を試し、ファシリテートしてきました。 今でもそうです...]]></content>
+        <author>
+            <name>Go!Go!Gomazn</name>
+        </author>
+        <published>2026-12-04T05:04:00.000Z</published>
+    </entry>
+</feed>
