@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://yoshikiito.github.io/test-qa-rss-feed/</id>
+    <title>テスト・QA関連ブログRSS</title>
+    <updated>2027-01-02T07:37:24.575Z</updated>
+    <generator>yoshikiito/test-qa-rss-feed</generator>
+    <link rel="alternate" href="https://yoshikiito.github.io/test-qa-rss-feed/"/>
+    <link rel="self" href="https://yoshikiito.github.io/test-qa-rss-feed/feeds/atom.xml"/>
+    <subtitle>企テスト・QA関連ブログの更新をまとめたRSSフィード</subtitle>
+    <logo>https://yoshikiito.github.io/test-qa-rss-feed/images/icon.png</logo>
+    <icon>https://yoshikiito.github.io/test-qa-rss-feed/images/favicon.ico</icon>
+    <rights>yoshikiito/test-qa-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[Next.js 15 Route Handler で Google 検索 API を型安全に扱う | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/336/articles/3b15daa490f467</id>
+        <link href="https://zenn.dev/336/articles/3b15daa490f467"/>
+        <updated>2027-01-02T02:44:15.000Z</updated>
+        <summary type="html"><![CDATA[Next.js 15 の App Router で検索機能や AI 回答画面を作るとき、外部の Google 検索 API を Route Handler（app/api/search/route.ts）からそのままフロントエンドへ返してしまうと、運用開始後に次の 3 つの事故が起きやすくなります。 上流のフィールド揺れや欠損でクライアント側がクラッシュする：クエリや地域によって ai_overv]]></summary>
+        <content type="html"><![CDATA[Next.js 15 の App Router で検索機能や AI 回答画面を作るとき、外部の Google 検索 API を Route Handler（app/api/search/route.ts）からそのままフロントエンドへ返してしまうと、運用開始後に次の 3 つの事故が起きやすくなります。 上流のフィールド揺れや欠損でクライアント側がクラッシュする：クエリや地域によって ai_overview や people_also_ask が省略されるため、生 JSON を直読みするとランタイム例外になる HTTP 200 内の業務エラーを画面が「0 件」と誤表示する：レート制限や残高系...]]></content>
+        <author>
+            <name>Aiden</name>
+        </author>
+        <published>2027-01-02T02:44:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Jackson 3 への移行はコンパイルが通る。でも ID は黙って数値になる — 全部の型を二つの版で書き比べた | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/ruke79/articles/jackson-3-same-code-different-json</id>
+        <link href="https://zenn.dev/ruke79/articles/jackson-3-same-code-different-json"/>
+        <updated>2027-01-02T01:41:25.000Z</updated>
+        <summary type="html"><![CDATA[個人で運用している EC サイト（k3s・Spring Boot のマイクロサービス）の記録です。 JSON ライブラリの Jackson を 2 から 3 に移しました。移す前に、手元の型を全部、二つの版で書いて比べました。 そこで見つかったものの話です。 先に Spring Boot を 3.5 から 4.2 に上げました（そのときの記録）。Boot 4 の標準の JSON ライブラリは Ja]]></summary>
+        <content type="html"><![CDATA[個人で運用している EC サイト（k3s・Spring Boot のマイクロサービス）の記録です。 JSON ライブラリの Jackson を 2 から 3 に移しました。移す前に、手元の型を全部、二つの版で書いて比べました。 そこで見つかったものの話です。 先に Spring Boot を 3.5 から 4.2 に上げました（そのときの記録）。Boot 4 の標準の JSON ライブラリは Jackson 3 です。 ただ、そのときは変えるものを減らすため、Jackson は 2 のままにしていました。 この状態は長く続けたくありません。二つの版が同じアプリに同居していると、「どちらが...]]></content>
+        <author>
+            <name>AIDevAndUse</name>
+        </author>
+        <published>2027-01-02T01:41:25.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLMに「これが落ちると何が止まるか」を書かせて採点した — 列挙は4/4、判断は0/4 | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/handesen/articles/enumeration-vs-judgement</id>
+        <link href="https://zenn.dev/handesen/articles/enumeration-vs-judgement"/>
+        <updated>2027-01-02T01:35:57.000Z</updated>
+        <summary type="html"><![CDATA[自分のサーバ群の台帳に、「この系が落ちると何が止まるか」を人の手で書いた節があります。同じものを、観測した生データだけ渡した LLM に起草させて、手書きの現物と突き合わせて採点しました。結果は、サービスとポートの列挙は4本すべてで成功、そこから引くべき判断は0/4。所要5秒、無料枠。そして採点の途中で私は存在しない捏造を1件でっち上げ、それを捕まえたのは人間の読み直しではなく、同じ日に書いた文字]]></summary>
+        <content type="html"><![CDATA[自分のサーバ群の台帳に、「この系が落ちると何が止まるか」を人の手で書いた節があります。同じものを、観測した生データだけ渡した LLM に起草させて、手書きの現物と突き合わせて採点しました。結果は、サービスとポートの列挙は4本すべてで成功、そこから引くべき判断は0/4。所要5秒、無料枠。そして採点の途中で私は存在しない捏造を1件でっち上げ、それを捕まえたのは人間の読み直しではなく、同じ日に書いた文字列照合の検め器でした。機械が何を肩代わりして何を肩代わりしないかが、思っていたより綺麗に割れた話です。 前の記事で、自分の小さなサーバ群を機械可読な台帳と突き合わせる検出器の話を書いた。その台帳...]]></content>
+        <author>
+            <name>Aidea Handesen</name>
+        </author>
+        <published>2027-01-02T01:35:57.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[node:test のタイムアウト・未処理 rejection・残留子プロセスの終了コードを実行して確認する | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/tpdd_gm/articles/node-test-runner-vs-python-unittest-timeout</id>
+        <link href="https://zenn.dev/tpdd_gm/articles/node-test-runner-vs-python-unittest-timeout"/>
+        <updated>2027-01-02T01:07:14.000Z</updated>
+        <summary type="html"><![CDATA[対象読者は、Node.js 組み込みの node:test を CI で使う開発者です。前提は、node --test の基本的な使い方を知っていることです。 この記事の実験では、次の問いを実際に実行して調べました。 timeout を付けたテストが終わらないとき、終了コードとレポートはどうなるか。 実行中や完了後に未処理の rejection が起きたとき、どう報告されるか。 テストが子プロセス]]></summary>
+        <content type="html"><![CDATA[対象読者は、Node.js 組み込みの node:test を CI で使う開発者です。前提は、node --test の基本的な使い方を知っていることです。 この記事の実験では、次の問いを実際に実行して調べました。 timeout を付けたテストが終わらないとき、終了コードとレポートはどうなるか。 実行中や完了後に未処理の rejection が起きたとき、どう報告されるか。 テストが子プロセスを残したとき、ランナーは正常終了するか。 結論を先に書きます。この実験では、timeout 超過は失敗を示す終了コードになりました。ただし TAP の集計では fail ではなく cancell...]]></content>
+        <author>
+            <name>tpdd_gm</name>
+        </author>
+        <published>2027-01-02T01:07:14.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pythonの週次集計を日本時間に直しても2本のまま。抜けた記事が入れ替わった | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/student_blog/articles/python-iso-week-jst-posts</id>
+        <link href="https://zenn.dev/student_blog/articles/python-iso-week-jst-posts"/>
+        <updated>2027-01-01T23:10:11.000Z</updated>
+        <summary type="html"><![CDATA[12月30日に、AIにバグ修正を頼んだあと、テスト結果のどこを見るかという記事を書きました。月末の支出が翌月に入ってしまう例で、僕ならまず集計に使った明細を見たい、と書いています。 その記事の公開日時を使うと、ちょっと面白いことが起きます。 日本時間で月曜から日曜までを1週間として、年越しの週に公開した記事を3本選びました。Pythonでこの3本を集計すると、その週に入ったのは2本。時刻を日本時間]]></summary>
+        <content type="html"><![CDATA[12月30日に、AIにバグ修正を頼んだあと、テスト結果のどこを見るかという記事を書きました。月末の支出が翌月に入ってしまう例で、僕ならまず集計に使った明細を見たい、と書いています。 その記事の公開日時を使うと、ちょっと面白いことが起きます。 日本時間で月曜から日曜までを1週間として、年越しの週に公開した記事を3本選びました。Pythonでこの3本を集計すると、その週に入ったのは2本。時刻を日本時間に直しても、やっぱり2本です。 ところが、最初に抜けていた記事は、ちゃんと戻ってきていました。 選んだのは次の3本です。Zennの各記事ページで、公開日の time 要素にある datetime...]]></content>
+        <author>
+            <name>まる</name>
+        </author>
+        <published>2027-01-01T23:10:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Goの再送テストが、壊れた実装を1nsだけ待って通してしまう。testing/synctestと競合検査で追う | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/yuusuke9228/articles/80f9f5e2d07dd6</id>
+        <link href="https://zenn.dev/yuusuke9228/articles/80f9f5e2d07dd6"/>
+        <updated>2027-01-01T20:31:12.000Z</updated>
+        <summary type="html"><![CDATA[テストの出力は、期待どおりでした。 最初に1回、30秒後にもう1回。送信時刻には1ナノ秒のずれもない。そのすぐ下に、こう出ました。 再送の実装を読む前に、テストが時刻をどう記録したかを見てください。 競合したのは、最初の送信を記録する書き込みと読み取りだろう、と思った人は、私と同じところでつまずくかもしれません。レポートをたどると、書き込んだのは2回目の送信でした。 Go 1.25 の testi]]></summary>
+        <content type="html"><![CDATA[テストの出力は、期待どおりでした。 最初に1回、30秒後にもう1回。送信時刻には1ナノ秒のずれもない。そのすぐ下に、こう出ました。 再送の実装を読む前に、テストが時刻をどう記録したかを見てください。 競合したのは、最初の送信を記録する書き込みと読み取りだろう、と思った人は、私と同じところでつまずくかもしれません。レポートをたどると、書き込んだのは2回目の送信でした。 Go 1.25 の testing/synctest を使って、30秒の再送待ちを29.999999999秒で取り消すテストを作ります。途中で出会ったこの競合のおかげで、時計を進める操作と、メモリを安全に読むための操作を、別...]]></content>
+        <author>
+            <name>yuusuke9228</name>
+        </author>
+        <published>2027-01-01T20:31:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[フレーキーテストの奇妙な冒険〜E2Eテストは通っていたと思ったら、いつのまにか落ちていた〜 | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/murzim/articles/43de3f81ce43fb</id>
+        <link href="https://zenn.dev/murzim/articles/43de3f81ce43fb"/>
+        <updated>2027-01-01T15:47:30.000Z</updated>
+        <summary type="html"><![CDATA[ありのまま、2026年12月19日に起きたことを話します。 E2Eテストを全部流したら、2件だけ落ちました。 そのうちの1件は前からあって、それまでは通っていたテストです。 何をされたのか、分かりませんでした。 アプリのバグでも、パソコンの故障でもありません。 もっと恐ろしい、「待ち方」の問題でした。 調子の悪い洗濯機を、思い浮かべてください。 ときどき途中で止まるので、修理を呼びます。 ところが]]></summary>
+        <content type="html"><![CDATA[ありのまま、2026年12月19日に起きたことを話します。 E2Eテストを全部流したら、2件だけ落ちました。 そのうちの1件は前からあって、それまでは通っていたテストです。 何をされたのか、分かりませんでした。 アプリのバグでも、パソコンの故障でもありません。 もっと恐ろしい、「待ち方」の問題でした。 調子の悪い洗濯機を、思い浮かべてください。 ときどき途中で止まるので、修理を呼びます。 ところが、修理業者が見ている前では、何ごともなかったように回るのです。 「動いていますね」と言って、修理業者は帰りました。 その夜、洗濯機はまた止まります。 テストにも、これと同じことが起きます。 コー...]]></content>
+        <author>
+            <name>FUJISAKI</name>
+        </author>
+        <published>2027-01-01T15:47:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[#009 トレードオフをどう整理するか | Zennの「品質」のフィード]]></title>
+        <id>https://zenn.dev/kvl/articles/480743a964080b</id>
+        <link href="https://zenn.dev/kvl/articles/480743a964080b"/>
+        <updated>2027-01-01T14:41:45.000Z</updated>
+        <summary type="html"><![CDATA[前回の記事「比較観点とは何か」では、複数の設計候補について、どのような観点から、何を、どのような条件で比較するのかを整理しました。 システム設計では、性能、コスト、可用性、セキュリティ、運用性など、複数の観点を考慮する必要があります。 しかし、ある観点で優れている設計候補が、他の観点でも優れているとは限りません。 例えば、 性能を向上させるためにコストが増加する 可用性を向上させるために構成が複雑]]></summary>
+        <content type="html"><![CDATA[前回の記事「比較観点とは何か」では、複数の設計候補について、どのような観点から、何を、どのような条件で比較するのかを整理しました。 システム設計では、性能、コスト、可用性、セキュリティ、運用性など、複数の観点を考慮する必要があります。 しかし、ある観点で優れている設計候補が、他の観点でも優れているとは限りません。 例えば、 性能を向上させるためにコストが増加する 可用性を向上させるために構成が複雑になる セキュリティ対策を強化することで開発時の作業が増える 標準化を進めることで個別の要件への対応が難しくなる といった場合があります。 このような状況では、一つの観点だけで設計候補の優劣を判...]]></content>
+        <author>
+            <name>KnowledgeValidationLab&amp;amp;lt;KVL&amp;amp;gt;</name>
+        </author>
+        <published>2027-01-01T14:41:45.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PDFの作成者名を消した。プロパティも空。でもファイルの中には残っていた | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/okinawasoftware/articles/d84a6c83572893</id>
+        <link href="https://zenn.dev/okinawasoftware/articles/d84a6c83572893"/>
+        <updated>2027-01-01T11:28:35.000Z</updated>
+        <summary type="html"><![CDATA[PDFから作成者名を消して、保存したコピーを開き直す。プロパティの「作成者」欄は空です。 ところが、そのコピーの中をPythonで調べると、消したはずの名前が出てきました。 筆者が Microsoft Store で公開している「PDF隠し文字チェック君」の「消したコピー」を作る機能に、不具合がありました。手元のPDF 171件 でコピーを作って調べると、24件に、作成者名などを記録するメタデータ]]></summary>
+        <content type="html"><![CDATA[PDFから作成者名を消して、保存したコピーを開き直す。プロパティの「作成者」欄は空です。 ところが、そのコピーの中をPythonで調べると、消したはずの名前が出てきました。 筆者が Microsoft Store で公開している「PDF隠し文字チェック君」の「消したコピー」を作る機能に、不具合がありました。手元のPDF 171件 でコピーを作って調べると、24件に、作成者名などを記録するメタデータ（XMP）が残っていました。修正後に同じ171件で試すと、残っていたのは 0件 でした。 不思議だったのは、アプリには、作ったコピーをその場でもう一度検査する機能まであったことです。なぜ、その検...]]></content>
+        <author>
+            <name>Okinawa Software Lab</name>
+        </author>
+        <published>2027-01-01T11:28:35.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RubyでLean 4の内部構造を理解し、自分で拡張するためのカーネルを作った | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/isseimori/articles/e216178ac07751</id>
+        <link href="https://zenn.dev/isseimori/articles/e216178ac07751"/>
+        <updated>2027-01-01T08:19:11.000Z</updated>
+        <summary type="html"><![CDATA[「普段どおりRubyのメソッドを追いかけながら、Leanが数学の証明をどう確かめているのか学べたら面白そう。仕組みが分かったら、証明を探す処理も自分で書いてみたい」 そんな思いから、Rubyエンジニア向けの教材として lean-kernel-ruby を作りました。Lean 4.37.1を参考に、証明を検査する「カーネル」と、その動きを観察できる対話環境をRubyで実装しています。 今回は、たった]]></summary>
+        <content type="html"><![CDATA[「普段どおりRubyのメソッドを追いかけながら、Leanが数学の証明をどう確かめているのか学べたら面白そう。仕組みが分かったら、証明を探す処理も自分で書いてみたい」 そんな思いから、Rubyエンジニア向けの教材として lean-kernel-ruby を作りました。Lean 4.37.1を参考に、証明を検査する「カーネル」と、その動きを観察できる対話環境をRubyで実装しています。 今回は、たった1行の証明を入力してから画面に「受理」と表示されるまで、内部で何が起きているのかを順番に追ってみます。 Leanは、数学の命題とその証明を書き、正しさをコンピュータで確かめられる言語です。まずは...]]></content>
+        <author>
+            <name>icchan</name>
+        </author>
+        <published>2027-01-01T08:19:11.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[22時に終わる作業はセーフ？ パン作りの逆算スケジューラーで日付をまたぐ時間帯を扱う | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/yutafukuda0914/articles/bread-planner-midnight</id>
+        <link href="https://zenn.dev/yutafukuda0914/articles/bread-planner-midnight"/>
+        <updated>2027-01-01T07:06:29.000Z</updated>
+        <summary type="html"><![CDATA[朝にパンを焼きたいけれど、22時から翌朝6時までは作業できない。そんな条件で、21時50分から22時までの工程は予定に入れてもいいでしょうか。 焼きたて時刻表では、成形なら入れられます。焼成なら警告が出ます。焼き上がった瞬間には、オーブンからパンを取り出す作業が残っているからです。 工程は日付を含む開始・終了の日時で持ちます。一方、作業できない時間帯は毎日同じです。こちらはその日の0時からの経過分]]></summary>
+        <content type="html"><![CDATA[朝にパンを焼きたいけれど、22時から翌朝6時までは作業できない。そんな条件で、21時50分から22時までの工程は予定に入れてもいいでしょうか。 焼きたて時刻表では、成形なら入れられます。焼成なら警告が出ます。焼き上がった瞬間には、オーブンからパンを取り出す作業が残っているからです。 工程は日付を含む開始・終了の日時で持ちます。一方、作業できない時間帯は毎日同じです。こちらはその日の0時からの経過分として扱います。22時なら1320、6時なら360です。 22時から翌朝6時までの判定で「1320以上かつ360未満」と書くと、条件を満たす時刻はありません。日付をまたぐときだけ、22時以降と6...]]></content>
+        <author>
+            <name>福田優汰</name>
+        </author>
+        <published>2027-01-01T07:06:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FastAPI で外部検索 API を叩くときの Singleflight と TTL キャッシュ設計 | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/336/articles/776d320ac2ad62</id>
+        <link href="https://zenn.dev/336/articles/776d320ac2ad62"/>
+        <updated>2027-01-01T04:03:48.000Z</updated>
+        <summary type="html"><![CDATA[FastAPI で検索プロキシや RAG 用の内部検索エンドポイントを立てると、同じ話題のキーワードに複数ユーザーから同時アクセスが集中した瞬間、まったく同じクエリを上流の検索 API へ 10 本同時に投げてしまう（キャッシュスタンピード） 現象が起きます。 これに対して単純な TTL キャッシュだけを置いても、キャッシュが切れた直後の数秒間に到着したリクエストはすべてキャッシュミスになり、上流]]></summary>
+        <content type="html"><![CDATA[FastAPI で検索プロキシや RAG 用の内部検索エンドポイントを立てると、同じ話題のキーワードに複数ユーザーから同時アクセスが集中した瞬間、まったく同じクエリを上流の検索 API へ 10 本同時に投げてしまう（キャッシュスタンピード） 現象が起きます。 これに対して単純な TTL キャッシュだけを置いても、キャッシュが切れた直後の数秒間に到着したリクエストはすべてキャッシュミスになり、上流で 429 Too Many Requests や業務エラーを引き起こします。 解決策として有効なのが、Go 界隈でおなじみの Singleflight（進行中の同一キーの非同期リクエストを 1...]]></content>
+        <author>
+            <name>Aiden</name>
+        </author>
+        <published>2027-01-01T04:03:48.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[xUnitのテスト設計をAIに任せるSkillで、コメントだけをやめてSkipにした | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/kishimin/articles/ccb5ec391ae4e4</id>
+        <link href="https://zenn.dev/kishimin/articles/ccb5ec391ae4e4"/>
+        <updated>2027-01-01T02:44:41.000Z</updated>
+        <summary type="html"><![CDATA[ASP.NET CoreのxUnitテストを、実装する前に設計するためのSkillです。 テストコードを書かせる前に、どのようなテストが必要かをAIに洗い出させます。 「必要なテストを洗い出して」と頼んだだけなのに、AIがテストコードまで書いてしまうのを防ぐためです。 テストコードが混ざると、まだ洗い出しただけなのか、もう実装が終わっているのかが分かりにくくなります。 最初は、テストファイルに追加]]></summary>
+        <content type="html"><![CDATA[ASP.NET CoreのxUnitテストを、実装する前に設計するためのSkillです。 テストコードを書かせる前に、どのようなテストが必要かをAIに洗い出させます。 「必要なテストを洗い出して」と頼んだだけなのに、AIがテストコードまで書いてしまうのを防ぐためです。 テストコードが混ざると、まだ洗い出しただけなのか、もう実装が終わっているのかが分かりにくくなります。 最初は、テストファイルに追加できるものを // で始まるコメントだけにしました。 [Fact] やテストメソッド、クラス、アサーションは書かせません。 前提、操作、期待結果、テストの層、優先度を書かせることで、後から実装す...]]></content>
+        <author>
+            <name>kishimin</name>
+        </author>
+        <published>2027-01-01T02:44:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2027年、新言語Bloodで変わるAI駆動開発 | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/karamage/articles/49662933e2b0ae</id>
+        <link href="https://zenn.dev/karamage/articles/49662933e2b0ae"/>
+        <updated>2027-01-01T02:40:31.000Z</updated>
+        <summary type="html"><![CDATA[AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloodです。 BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがしています。 BloodはAI駆動開発の人間の目視と待ち時間を消します ・勝手なI]]></summary>
+        <content type="html"><![CDATA[AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloodです。 BloodがAI駆動開発のやり方をガラッと変えてしまいそうな感じがしています。 BloodはAI駆動開発の人間の目視と待ち時間を消します ・勝手なI/O呼び出し禁止 ・モック地獄消滅 ・AIの自作自演テストを内蔵PBTが瞬時に潰す ・変更検証0.2秒、40秒でAIが200回試せる 従来のAI駆動開発の問題点については、以下の記事で語っていま...]]></content>
+        <author>
+            <name>karamage</name>
+        </author>
+        <published>2027-01-01T02:40:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Spring Boot 3.5 → 4.2 — コンパイルが通ってから、テストが 137 件落ちた | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/ruke79/articles/spring-boot-4-compiled-but-broken</id>
+        <link href="https://zenn.dev/ruke79/articles/spring-boot-4-compiled-but-broken"/>
+        <updated>2027-01-01T01:31:00.000Z</updated>
+        <summary type="html"><![CDATA[個人で運用している EC サイト（k3s・Spring Boot のマイクロサービス 14 個）の記録です。 Spring Boot 3.5.16 から 4.2.1 へ上げました。コンパイルエラーは道しるべになりました。こわかったのは、コンパイルが通ったあとに残ったものでした。 このサイトは Spring Boot 3.5.16 で動いていました。3.5 系の無償サポートは 2026 年 6 月 ]]></summary>
+        <content type="html"><![CDATA[個人で運用している EC サイト（k3s・Spring Boot のマイクロサービス 14 個）の記録です。 Spring Boot 3.5.16 から 4.2.1 へ上げました。コンパイルエラーは道しるべになりました。こわかったのは、コンパイルが通ったあとに残ったものでした。 このサイトは Spring Boot 3.5.16 で動いていました。3.5 系の無償サポートは 2026 年 6 月 30 日に終わっていて、3.5.16 が公開版の最後です。 つまり、Spring に新しい脆弱性が見つかっても、公開版の更新では直せません。目的は、パッチが届く版に戻ることです。新しい機能がほし...]]></content>
+        <author>
+            <name>AIDevAndUse</name>
+        </author>
+        <published>2027-01-01T01:31:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mockeryでモックを使ったユニットテストを書くハンズオン | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/akinori901/articles/20261024-00mvllt0</id>
+        <link href="https://zenn.dev/akinori901/articles/20261024-00mvllt0"/>
+        <updated>2027-01-01T00:00:29.000Z</updated>
+        <summary type="html"><![CDATA[PHP のユニットテストでは、テスト対象のクラスが依存する外部コンポーネント（DB アクセス、外部 API クライアント、メール送信など）を「本物」のまま動かしたくない場面が頻繁にあります。こうした依存をニセモノ（モック）に差し替え、「どう呼ばれるべきか」「何を返すか」をテストコード側でコントロールするためのライブラリが Mockery です。 PHPUnit には標準のモック機能（createM]]></summary>
+        <content type="html"><![CDATA[PHP のユニットテストでは、テスト対象のクラスが依存する外部コンポーネント（DB アクセス、外部 API クライアント、メール送信など）を「本物」のまま動かしたくない場面が頻繁にあります。こうした依存をニセモノ（モック）に差し替え、「どう呼ばれるべきか」「何を返すか」をテストコード側でコントロールするためのライブラリが Mockery です。 PHPUnit には標準のモック機能（createMock() 等）もありますが、Mockery は流れるような（fluent な）記述、スパイ、部分モックなどが書きやすく、Laravel でも広く使われています。 この記事では、composer...]]></content>
+        <author>
+            <name>Akinori901</name>
+        </author>
+        <published>2027-01-01T00:00:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第4回 ― 説明できる品質。テストの正解は、人が決める | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-04</id>
+        <link href="https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-04"/>
+        <updated>2026-12-31T23:55:07.000Z</updated>
+        <summary type="html"><![CDATA[AI にコードとテストの両方を書いてもらい、全部通ったので公開した。それで大丈夫でしょうか。 この記事では、デジタル庁の「AI駆動開発実践ガイドブック」(DS-930、2026年12月17日公開)から、AI が作ったものを、どう確かめて、どう説明するかを読みます。全6回で読む動画シリーズの、第4回をまとめたものです。 デジタル庁の公式の記事ではありません。個人が資料を読んで、まとめたものです。 か]]></summary>
+        <content type="html"><![CDATA[AI にコードとテストの両方を書いてもらい、全部通ったので公開した。それで大丈夫でしょうか。 この記事では、デジタル庁の「AI駆動開発実践ガイドブック」(DS-930、2026年12月17日公開)から、AI が作ったものを、どう確かめて、どう説明するかを読みます。全6回で読む動画シリーズの、第4回をまとめたものです。 デジタル庁の公式の記事ではありません。個人が資料を読んで、まとめたものです。 かっこの中のページは、ガイドブックの下に印刷された番号です。「私の読み方」「私の整理」と書いた所は、資料に書かれている内容ではありません。正確な内容は、元の資料で確かめてください。 前回: 第3回...]]></content>
+        <author>
+            <name>ひらひらりんりん</name>
+        </author>
+        <published>2026-12-31T23:55:07.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI が見つけた "脆弱性” を直す前にテスト 2 本で確かめる | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/rbj_kobayashi/articles/a7f331d5e5c436</id>
+        <link href="https://zenn.dev/rbj_kobayashi/articles/a7f331d5e5c436"/>
+        <updated>2026-12-31T10:50:49.000Z</updated>
+        <summary type="html"><![CDATA[AI にコードを見せて「脆弱性を探して」と頼むと、もっともらしい指摘が返ってきます。困るのはその後です。本当に起きるのかが分からないまま直すと、起きない問題に時間を使ったり、直したつもりで別の操作を壊したりします。 この記事では、指摘 1 件につきテストを 2 本書いて、本当に起きるか、直ったかを確かめます。使うのは Node.js の標準のテスト機能だけです。 指摘が本当に起きるかを、テストで確]]></summary>
+        <content type="html"><![CDATA[AI にコードを見せて「脆弱性を探して」と頼むと、もっともらしい指摘が返ってきます。困るのはその後です。本当に起きるのかが分からないまま直すと、起きない問題に時間を使ったり、直したつもりで別の操作を壊したりします。 この記事では、指摘 1 件につきテストを 2 本書いて、本当に起きるか、直ったかを確かめます。使うのは Node.js の標準のテスト機能だけです。 指摘が本当に起きるかを、テストで確かめる方法 「直った」と「壊れて動かなくなった」を見分ける方法 テストを AI に書かせる時の頼み方 架空の備品予約アプリに、次の関数があります。 AI の指摘はこうです。「ログインしているかは...]]></content>
+        <author>
+            <name>小林</name>
+        </author>
+        <published>2026-12-31T10:50:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[同じパスへのリンクが12個。行き先の集計では拾えない入れ替えをテストする | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/ruiyazi/articles/ace129786074b3</id>
+        <link href="https://zenn.dev/ruiyazi/articles/ace129786074b3"/>
+        <updated>2026-12-31T10:15:05.000Z</updated>
+        <summary type="html"><![CDATA[母の日のメッセージを選んでから、花束を作る画面に移る。母へ一人で贈る人には花が入った状態を、きょうだいで贈る人には参加者を招待できる入口を出したい。どちらのリンクもパスは /ja です。 運営している 母の日のメッセージ例文120選 で、見出しごとの遷移先を調べました。12グループのリンクを pathname でまとめると1種類。フラグメントまで含めると3種類ありました。 「母へ」と「きょうだいで]]></summary>
+        <content type="html"><![CDATA[母の日のメッセージを選んでから、花束を作る画面に移る。母へ一人で贈る人には花が入った状態を、きょうだいで贈る人には参加者を招待できる入口を出したい。どちらのリンクもパスは /ja です。 運営している 母の日のメッセージ例文120選 で、見出しごとの遷移先を調べました。12グループのリンクを pathname でまとめると1種類。フラグメントまで含めると3種類ありました。 「母へ」と「きょうだいで」のリンクを入れ替えてみます。どのパスも変わりません。さらに、各フラグメントの件数まで同じです。集計を比較するだけのテストがどこで抜けるか、Node.js で試しました。 出力は haha, k...]]></content>
+        <author>
+            <name>ruiyazi</name>
+        </author>
+        <published>2026-12-31T10:15:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[年末のAI利用量を振り返る。Claude Codeの集計対象を広げた話 | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/yusuke_shiki/articles/2026-year-end-agent-accounting-scope</id>
+        <link href="https://zenn.dev/yusuke_shiki/articles/2026-year-end-agent-accounting-scope"/>
+        <updated>2026-12-31T10:14:28.000Z</updated>
+        <summary type="html"><![CDATA[今年8月に個人OSSの agent-cost を PyPI に公開しました。Claude Code や Codex CLI がローカルに残したログから、トークン数と概算費用を集計するツールです。 年の瀬に公開した 0.7.0 では、Claude Code のサブエージェントが使用したトークンもレポートに含めるようになりました。 今年と来年の利用量を比べるつもりなら、この変更には少し注意が必要です。]]></summary>
+        <content type="html"><![CDATA[今年8月に個人OSSの agent-cost を PyPI に公開しました。Claude Code や Codex CLI がローカルに残したログから、トークン数と概算費用を集計するツールです。 年の瀬に公開した 0.7.0 では、Claude Code のサブエージェントが使用したトークンもレポートに含めるようになりました。 今年と来年の利用量を比べるつもりなら、この変更には少し注意が必要です。同じログを集計しても、古いバージョンと新しいバージョンで数字が違うかもしれません。 ソフトウェアを直しただけなのに、過去の集計結果まで変わる。そんなとき、どこを揃えれば比較できるのでしょうか。 ...]]></content>
+        <author>
+            <name>志岐勇介 / Yusuke Shiki</name>
+        </author>
+        <published>2026-12-31T10:14:28.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rubyのメソッドをどの順に呼ぶと壊れる？ モデル検査ツール TLA-rb を作った | Zennの「Test」のフィード]]></title>
+        <id>https://zenn.dev/isseimori/articles/3b01bf52b511a4</id>
+        <link href="https://zenn.dev/isseimori/articles/3b01bf52b511a4"/>
+        <updated>2026-12-31T09:25:52.000Z</updated>
+        <summary type="html"><![CDATA[在庫が2個あるとき、1個注文しても、2個注文しても、在庫はマイナスになりません。では、1個注文したあとに2個注文したらどうなるでしょうか。 こうした「操作の順番」の組み合わせを機械に自動で探してもらいたくて、Rubyで書いたクラスをモデル検査するツール TLA-rb を作りました。 たとえば「注文数は1個か2個」「在庫は常に0以上」と指定しておくと、TLA-rb は条件を破るメソッドの呼び出し列を]]></summary>
+        <content type="html"><![CDATA[在庫が2個あるとき、1個注文しても、2個注文しても、在庫はマイナスになりません。では、1個注文したあとに2個注文したらどうなるでしょうか。 こうした「操作の順番」の組み合わせを機械に自動で探してもらいたくて、Rubyで書いたクラスをモデル検査するツール TLA-rb を作りました。 たとえば「注文数は1個か2個」「在庫は常に0以上」と指定しておくと、TLA-rb は条件を破るメソッドの呼び出し列を探し出します。今回の例では、次のような2ステップの呼び出しが見つかります。 このように、守ってほしい性質を破る具体例を反例と呼びます。バグを見つけたあと、そのまま回帰テストに持ち込めるのが大きな...]]></content>
+        <author>
+            <name>icchan</name>
+        </author>
+        <published>2026-12-31T09:25:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JaSST26Tohokuへ行ってきた | TestonoBlog]]></title>
+        <id>https://tonono.hatenablog.com/entry/2026/12/31/181036</id>
+        <link href="https://tonono.hatenablog.com/entry/2026/12/31/181036"/>
+        <updated>2026-12-31T09:10:36.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、とのの（@tonono2587）です。 時空を超えてJaSST26Tohokuのメモを残します MEMO Tohoku26memo テストの処方箋 公式情報 JaSST’26 Tohoku 開催概要 - JaSST ASTER-イベント報告-JaSST'26 Tohoku 処方箋のその後 自分が目指している使い方、取り組みをされている人がいた！お手本にしよう ここに書いた通りお手本にし]]></summary>
+        <content type="html"><![CDATA[こんにちは、とのの（@tonono2587）です。 時空を超えてJaSST26Tohokuのメモを残します MEMO Tohoku26memo テストの処方箋 公式情報 JaSST’26 Tohoku 開催概要 - JaSST ASTER-イベント報告-JaSST'26 Tohoku 処方箋のその後 自分が目指している使い方、取り組みをされている人がいた！お手本にしよう ここに書いた通りお手本にしていて、自分なりの「qa-knowledge」をつくっています。（名前は丸ごとp..真似させてもらいました） QA活動とは、とか、自分がやっている作業をドキュメント化したものを入れたり、テストケースや…]]></content>
+        <published>2026-12-31T09:10:36.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年のふりかえり（仕事編） | tarappo]]></title>
+        <id>https://note.com/tarappo/n/n3848ca6c76e9</id>
+        <link href="https://note.com/tarappo/n/n3848ca6c76e9"/>
+        <updated>2026-12-31T04:50:56.000Z</updated>
+        <summary type="html"><![CDATA[2025年のふりかえりは次のとおりです。続きをみる]]></summary>
+        <content type="html"><![CDATA[2025年のふりかえりは次のとおりです。続きをみる]]></content>
+        <published>2026-12-31T04:50:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WACATE2026 冬 - 若手と呼ばれなくなって久しい30代の初参加レポ | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/yuduru/articles/098361ebda113d</id>
+        <link href="https://zenn.dev/yuduru/articles/098361ebda113d"/>
+        <updated>2026-12-31T02:42:19.000Z</updated>
+        <summary type="html"><![CDATA[WACATE2026 冬に参加してきました！！！そもそもWACATEとは何かを知らない方向けに公式の説明を記載しておくと、以下の通りです。 名前のとおり「若手でテストに興味がある者」を主な対象とし、夏と冬、年に2回開催しています。1泊2日の泊りがけで、様々なセッションやワークショップに参加し、参加者との交流を深めることで成長していただくことを目指しております。 出典: WACATEとは 本記事は以]]></summary>
+        <content type="html"><![CDATA[WACATE2026 冬に参加してきました！！！そもそもWACATEとは何かを知らない方向けに公式の説明を記載しておくと、以下の通りです。 名前のとおり「若手でテストに興味がある者」を主な対象とし、夏と冬、年に2回開催しています。1泊2日の泊りがけで、様々なセッションやワークショップに参加し、参加者との交流を深めることで成長していただくことを目指しております。 出典: WACATEとは 本記事は以下のことを目的としています。 今後WACATEに参加される方のための参考資料とする WACATEで得られた知見を定着させるためのアウトプットに用いる WACATEで得られた知見を同じ組織の仲間に...]]></content>
+        <author>
+            <name>ゆづる</name>
+        </author>
+        <published>2026-12-31T02:42:19.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI活用が進む中でも「理解は手放してはいけない」を感じた2026年 | tarappo]]></title>
+        <id>https://note.com/tarappo/n/n0f50a71ea69c</id>
+        <link href="https://note.com/tarappo/n/n0f50a71ea69c"/>
+        <updated>2026-12-31T02:36:29.000Z</updated>
+        <summary type="html"><![CDATA[タイトルは、次の雑誌にある文言です。いろいろな方が、それぞれの視点で「これからのソフトウェアエンジニアリング」について書いており、非常に楽しかったです。 Software Design 2027年1月号 | 技術評論社第1特集 これからのソフトウェアエンジニアリングの話をしよう 生成AIで変わってしまったもの、変わらないもの 生成AI、gihyo.jp 続きをみる]]></summary>
+        <content type="html"><![CDATA[タイトルは、次の雑誌にある文言です。いろいろな方が、それぞれの視点で「これからのソフトウェアエンジニアリング」について書いており、非常に楽しかったです。 Software Design 2027年1月号 | 技術評論社第1特集 これからのソフトウェアエンジニアリングの話をしよう 生成AIで変わってしまったもの、変わらないもの 生成AI、gihyo.jp 続きをみる]]></content>
+        <published>2026-12-31T02:36:29.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026ふりかえり | テストする人。]]></title>
+        <id>https://underscore42rina.hatenablog.com/entry/2026/12/31/000000</id>
+        <link href="https://underscore42rina.hatenablog.com/entry/2026/12/31/000000"/>
+        <updated>2026-12-30T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[今年こそ何もしていないはずなのでふりかえり 1月 記憶がない 2月 記憶がない 3月 記憶がない。仕事は引き継ぎをしていたはず 👂イベント参加 * JaSST'26 Tokyo 憧れの東京ビッグサイトで開催してもらえたのがうれしかった。例年以上にお上りさん感で参加した気がする。 4月 仕事で２週間で根を上げてヘルプを出したことに自分もびっくり。（最終的になんとかなりました） 5月 4月か5月に社内]]></summary>
+        <content type="html"><![CDATA[今年こそ何もしていないはずなのでふりかえり 1月 記憶がない 2月 記憶がない 3月 記憶がない。仕事は引き継ぎをしていたはず 👂イベント参加 * JaSST'26 Tokyo 憧れの東京ビッグサイトで開催してもらえたのがうれしかった。例年以上にお上りさん感で参加した気がする。 4月 仕事で２週間で根を上げてヘルプを出したことに自分もびっくり。（最終的になんとかなりました） 5月 4月か5月に社内のエンジニアカンファレンスに参加してたのしかった 例年通りNPOの総会のための準備とか参加とかした 6月 そういえばTDDでやればええやんって熱海の温泉で思いついて、夜Claudeに色々作ってもらって…]]></content>
+        <published>2026-12-30T15:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SheetJSゼロ依存で画像埋め込み済み.xlsx手順書をブラウザ生成するChrome拡張 GuideClean の設計 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/takeappproject/articles/785c84c0e3d3c9</id>
+        <link href="https://zenn.dev/takeappproject/articles/785c84c0e3d3c9"/>
+        <updated>2026-12-30T07:24:49.000Z</updated>
+        <summary type="html"><![CDATA[システム開発のテストエビデンス作成や、社内業務マニュアルの作成で一番消耗するのは、次のルーチン作業です。 ブラウザを操作するたびにスクリーンショットを撮る 赤枠と番号を手作業で描き込む メール・電話番号・顧客名・金額・インボイス番号を手動でモザイク処理する Excel シートに1枚ずつ貼り付け、画像がセルからはみ出したり重なったりするのを延々と直す 海外には Scribe や Tango のような]]></summary>
+        <content type="html"><![CDATA[システム開発のテストエビデンス作成や、社内業務マニュアルの作成で一番消耗するのは、次のルーチン作業です。 ブラウザを操作するたびにスクリーンショットを撮る 赤枠と番号を手作業で描き込む メール・電話番号・顧客名・金額・インボイス番号を手動でモザイク処理する Excel シートに1枚ずつ貼り付け、画像がセルからはみ出したり重なったりするのを延々と直す 海外には Scribe や Tango のような優れたクラウド型手順書ツールもありますが、「撮影した社内管理画面のスクショをクラウドへ保存する設計」「Excel（.xlsx）のテストエビデンス出力に弱い」「有料チームプランでのシート課金（月額...]]></content>
+        <author>
+            <name>Take</name>
+        </author>
+        <published>2026-12-30T07:24:49.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ドメインモデル記述言語Southerでテスト技法の知見を活用して仕様品質を改善する | 千里霧中]]></title>
+        <id>https://goyoki.hatenablog.com/entry/2026/12/30/154610</id>
+        <link href="https://goyoki.hatenablog.com/entry/2026/12/30/154610"/>
+        <updated>2026-12-30T06:46:10.000Z</updated>
+        <summary type="html"><![CDATA[今年公開された開発言語にSoutherがあります。https://github.com/souther-lang/souther Souther - ドメインモデルをスラスラ書けることを追い求めた最果てのJVM言語 Southerはドメインモデルの記述を主用途とした言語です。業務モデルや要件の仕様化において、DDD、実例による仕様（Specification by Example, SbE）、契約]]></summary>
+        <content type="html"><![CDATA[今年公開された開発言語にSoutherがあります。https://github.com/souther-lang/souther Souther - ドメインモデルをスラスラ書けることを追い求めた最果てのJVM言語 Southerはドメインモデルの記述を主用途とした言語です。業務モデルや要件の仕様化において、DDD、実例による仕様（Specification by Example, SbE）、契約による設計のメリットを享受できます。 テスト視点でのSoutherの強み 自分がこのSoutherに触れていて感じたのが、ドメインモデルの品質改善のサポート効果です。次のようなサポートを得られます。 …]]></content>
+        <published>2026-12-30T06:46:10.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[#008 比較観点とは何か | Zennの「品質」のフィード]]></title>
+        <id>https://zenn.dev/kvl/articles/ed89372ad895a1</id>
+        <link href="https://zenn.dev/kvl/articles/ed89372ad895a1"/>
+        <updated>2026-12-29T22:31:51.000Z</updated>
+        <summary type="html"><![CDATA[前回の記事「設計課題をどのように要件へつなげるか」では、設計課題から要件を整理し、製品・サービス・機能・コンポーネントの仕様や制約を調査した上で、設計候補を導くまでの考え方を整理しました。 しかし、要件を満たす設計候補が複数存在する場合、それだけではどの設計を採用するべきか判断できません。 例えば、APIの実行基盤として、 EC2 ECS Lambda などが設計候補になったとします。 いずれの候]]></summary>
+        <content type="html"><![CDATA[前回の記事「設計課題をどのように要件へつなげるか」では、設計課題から要件を整理し、製品・サービス・機能・コンポーネントの仕様や制約を調査した上で、設計候補を導くまでの考え方を整理しました。 しかし、要件を満たす設計候補が複数存在する場合、それだけではどの設計を採用するべきか判断できません。 例えば、APIの実行基盤として、 EC2 ECS Lambda などが設計候補になったとします。 いずれの候補でも必要な機能を実現でき、必須となる非機能要件や制約条件を満たせる場合、次に考える必要があるのは、 何を基準に、それぞれの設計候補を比較するのか ということです。 今回は、この「比較観点」につ...]]></content>
+        <author>
+            <name>KnowledgeValidationLab&amp;amp;lt;KVL&amp;amp;gt;</name>
+        </author>
+        <published>2026-12-29T22:31:51.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Language-Based Partition Testing | arXiv Query: search_query=all:"software testing"&amp;amp;id_list=&amp;amp;start=0&amp;amp;max_results=10]]></title>
+        <id>https://arxiv.org/abs/2612.46945v1</id>
+        <link href="https://arxiv.org/abs/2612.46945v1"/>
+        <updated>2026-12-29T16:59:52.000Z</updated>
+        <summary type="html"><![CDATA[Fuzzing programs that take complex inputs, such as images, archives or documents, is often inefficient: their input spaces are large and heavily constrained, and most inputs are invalid or uninteresti]]></summary>
+        <content type="html"><![CDATA[Fuzzing programs that take complex inputs, such as images, archives or documents, is often inefficient: their input spaces are large and heavily constrained, and most inputs are invalid or uninteresting. Recent language-based generators use a grammar with constraints to describe a format's valid inputs, allowing them to reach deeper parser code. Just valid, however, is not enough. Valid inputs can be grouped into equivalence classes according to format choices that may affect parser behavior. Wi]]></content>
+        <published>2026-12-29T16:59:52.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テストが通っているのに、壊しても気づけないコードがあった | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/3su3/items/8b2a819abea95afb5ded</id>
+        <link href="https://qiita.com/3su3/items/8b2a819abea95afb5ded"/>
+        <updated>2026-12-29T13:38:24.000Z</updated>
+        <summary type="html"><![CDATA[AIを使って個人開発をしていると、実装だけでなく、テストの作成もAIに任せることが増えてきました。実装が終わり、テストがすべて通り、レビューも完了する。開発を進めるうえで、テストが通っていることは安心材料の1つです。ただ、そのテストは、本当に実装が壊れたときに失敗して...]]></summary>
+        <content type="html"><![CDATA[AIを使って個人開発をしていると、実装だけでなく、テストの作成もAIに任せることが増えてきました。実装が終わり、テストがすべて通り、レビューも完了する。開発を進めるうえで、テストが通っていることは安心材料の1つです。ただ、そのテストは、本当に実装が壊れたときに失敗して...]]></content>
+        <published>2026-12-29T13:38:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テスト工程の全体像：単体・結合・総合・受入テストの役割、やること、成果物を整理する | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/itstar_lab/items/e89dc7a10b44dd466a8a</id>
+        <link href="https://qiita.com/itstar_lab/items/e89dc7a10b44dd466a8a"/>
+        <updated>2026-12-29T08:15:13.000Z</updated>
+        <summary type="html"><![CDATA[はじめにシステム開発の現場に入ると、「UTが終わったらITに入ります」「STの残課題は？」「受入はお客様側でやってもらいます」といった会話がふつうに飛び交います。ところが、同じ「結合テスト」でも現場によって指している範囲が違ったり、資格試験(JSTQB)の教科書と現場の...]]></summary>
+        <content type="html"><![CDATA[はじめにシステム開発の現場に入ると、「UTが終わったらITに入ります」「STの残課題は？」「受入はお客様側でやってもらいます」といった会話がふつうに飛び交います。ところが、同じ「結合テスト」でも現場によって指している範囲が違ったり、資格試験(JSTQB)の教科書と現場の...]]></content>
+        <published>2026-12-29T08:15:13.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年をふりかえる（プライベート編） | tarappo]]></title>
+        <id>https://note.com/tarappo/n/n27c52d21367e</id>
+        <link href="https://note.com/tarappo/n/n27c52d21367e"/>
+        <updated>2026-12-29T02:40:50.000Z</updated>
+        <summary type="html"><![CDATA[昨年は次のような感じでした。今年も仕事とプライベートを分けて書いています。続きをみる]]></summary>
+        <content type="html"><![CDATA[昨年は次のような感じでした。今年も仕事とプライベートを分けて書いています。続きをみる]]></content>
+        <published>2026-12-29T02:40:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026年の活動をふりかえる | ブロッコリーのブログ]]></title>
+        <id>https://nihonbuson.hatenadiary.jp/entry/retrospective-2026</id>
+        <link href="https://nihonbuson.hatenadiary.jp/entry/retrospective-2026"/>
+        <updated>2026-12-28T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[はじめに 年の瀬です。 今年で4回目となる年末のふりかえり記事です。 前回までの記事はこちら 2023年の活動をふりかえる - ブロッコリーのブログ 2024年の活動をふりかえる - ブロッコリーのブログ 2025年の活動をふりかえる - ブロッコリーのブログ 目次 はじめに 目次 本業 副業 ASTER標準テキストを用いた自治体主体のセミナーの講師 執筆 コミュニティ活動 WACATE Deve]]></summary>
+        <content type="html"><![CDATA[はじめに 年の瀬です。 今年で4回目となる年末のふりかえり記事です。 前回までの記事はこちら 2023年の活動をふりかえる - ブロッコリーのブログ 2024年の活動をふりかえる - ブロッコリーのブログ 2025年の活動をふりかえる - ブロッコリーのブログ 目次 はじめに 目次 本業 副業 ASTER標準テキストを用いた自治体主体のセミナーの講師 執筆 コミュニティ活動 WACATE Developers Summit コンテンツ委員 レビュー研究会改め、SReEE（ソフトウェアレビューをエンジニアリングっぽく捉える会） 登壇 依頼を受けて登壇したもの 運営側として登壇したもの 公募して登…]]></content>
+        <published>2026-12-28T23:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「教えたのに変わらない」を考える | toshimana's diary]]></title>
+        <id>https://toshimana.hatenablog.com/entry/2026/12/28/203440</id>
+        <link href="https://toshimana.hatenablog.com/entry/2026/12/28/203440"/>
+        <updated>2026-12-28T11:34:40.000Z</updated>
+        <summary type="html"><![CDATA[はじめに 教えた内容で人が変わるとは限らない 変わらないとき、教える側に起きること 変われる人は、変わる準備ができている人 教える側は、準備が整う機会をつくる JaSST東北の場合 結果は相手に委ねる おわりに はじめに 人にものごとを教えるとき、教える側は、教えたことによって相手が成長することを望んでいます。知識として知ってもらうだけでなく、教えたことを使い、これまでとは違う振る舞いができるよう]]></summary>
+        <content type="html"><![CDATA[はじめに 教えた内容で人が変わるとは限らない 変わらないとき、教える側に起きること 変われる人は、変わる準備ができている人 教える側は、準備が整う機会をつくる JaSST東北の場合 結果は相手に委ねる おわりに はじめに 人にものごとを教えるとき、教える側は、教えたことによって相手が成長することを望んでいます。知識として知ってもらうだけでなく、教えたことを使い、これまでとは違う振る舞いができるようになってほしい、と期待しています。 しかし、相手は思うようには変わりません。教える立場の人は、「これだけ教えているのに、変わってくれない」という徒労感や、感謝されないことへの不満を感じることがあるかも…]]></content>
+        <published>2026-12-28T11:34:40.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[変化を起こすリーダーに必要な7つのこと——プロマネの「正解」と、1年間の現場で見えた「感覚」 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/globis/articles/c0200159a1e170</id>
+        <link href="https://zenn.dev/globis/articles/c0200159a1e170"/>
+        <updated>2026-12-28T08:49:04.000Z</updated>
+        <summary type="html"><![CDATA[ツール移管によるコストカットのPJを進めている真っ最中に、ある1on1で、チームのメンバーから突きつけられた質問です。 一通り1on1の話題を話した後、メンバーは少し言い淀んだ後、慎重に言葉を選びながら、不安を覚悟に変えるように、聞いてくれました。 変化が多く起きているチームでは、この種の不安は表にも裏にも渦巻いていると思います。それに誠実に向き合えるかが、変化を起こすリーダーとしてとても大事なの]]></summary>
+        <content type="html"><![CDATA[ツール移管によるコストカットのPJを進めている真っ最中に、ある1on1で、チームのメンバーから突きつけられた質問です。 一通り1on1の話題を話した後、メンバーは少し言い淀んだ後、慎重に言葉を選びながら、不安を覚悟に変えるように、聞いてくれました。 変化が多く起きているチームでは、この種の不安は表にも裏にも渦巻いていると思います。それに誠実に向き合えるかが、変化を起こすリーダーとしてとても大事なのではないでしょうか。 グロービスの QE チームは、4月に名称を「QA チーム」から「Quality Engineering（QE）チーム」へ変えました。「品質をテストで守るチーム」から、「品質...]]></content>
+        <author>
+            <name>Keisuke Ikebe</name>
+        </author>
+        <published>2026-12-28T08:49:04.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[今年1年どうでしたか？ AIと3Dプリンターとリスキリング #テストラジオ #311 | テストラジオ]]></title>
+        <id>https://testradio.fm/?p=1837</id>
+        <link href="https://testradio.fm/testradio-no/1837/"/>
+        <updated>2026-12-27T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[今回はまず、終わったばかりのクリスマスの話から。よしたけは、12月23 …]]></summary>
+        <content type="html"><![CDATA[今回はまず、終わったばかりのクリスマスの話から。よしたけは、12月23 …]]></content>
+        <author>
+            <name>なそ＠さとうひろゆき</name>
+        </author>
+        <category label="テストラジオ"/>
+        <published>2026-12-27T23:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[#59 推論レベル「低」で12日間、AIと漫画を連載してみた。物語は続いたのに、前足が増えた | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/corone/articles/astra-shisa-12days</id>
+        <link href="https://zenn.dev/corone/articles/astra-shisa-12days"/>
+        <updated>2026-12-27T09:07:32.000Z</updated>
+        <summary type="html"><![CDATA[「いま気づいた 口2個になってる」 全12話の漫画を作っていて、最初に私が入れたレビューコメントです。しかも第1話。驚いた顔をよく見ると、いつもの「ω」の下に、もうひとつ口がありました。 発端は、沖縄のシーサーをXのアイコンにすることでした。そこから『ちいさなシーサーと、島の願い』という漫画を作りました。実は、日をまたいで「第○話をお願いします」とだけ伝えたとき、どこまで前の仕事を引き継げるかを試]]></summary>
+        <content type="html"><![CDATA[「いま気づいた 口2個になってる」 全12話の漫画を作っていて、最初に私が入れたレビューコメントです。しかも第1話。驚いた顔をよく見ると、いつもの「ω」の下に、もうひとつ口がありました。 発端は、沖縄のシーサーをXのアイコンにすることでした。そこから『ちいさなシーサーと、島の願い』という漫画を作りました。実は、日をまたいで「第○話をお願いします」とだけ伝えたとき、どこまで前の仕事を引き継げるかを試していました。 一気に12話作ると、翌日また仕事を頼む場面を試せません。そこで、日をまたぐこと自体をテスト条件にしました。 モデルの内部設定は独立に確認できていません。以下は、画像生成を含む制作...]]></content>
+        <author>
+            <name>コロネ</name>
+        </author>
+        <published>2026-12-27T09:07:32.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AWSに助けられたQAの1年をJAWS-UG茨城の超・大年末LT大会で話しました #jawsug | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/bun913/articles/4cfa337ad81343</id>
+        <link href="https://zenn.dev/bun913/articles/4cfa337ad81343"/>
+        <updated>2026-12-27T04:37:17.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。特撮熱が爆上がり中のbun913と申します。 先日 2026/12/27 にオンラインで開催された「JAWS-UG 茨城 #20 超・大年末LT大会！」にて、10分のLT枠で登壇させていただきました。 このイベントは、今年の振り返りと来年のAWSに関する抱負についてお話しできるテーマのLT大会です。本記事では登壇資料の内容を振り返りつつ、10分ではお話ししきれなかったところを少しだけ補]]></summary>
+        <content type="html"><![CDATA[こんにちは。特撮熱が爆上がり中のbun913と申します。 先日 2026/12/27 にオンラインで開催された「JAWS-UG 茨城 #20 超・大年末LT大会！」にて、10分のLT枠で登壇させていただきました。 このイベントは、今年の振り返りと来年のAWSに関する抱負についてお話しできるテーマのLT大会です。本記事では登壇資料の内容を振り返りつつ、10分ではお話ししきれなかったところを少しだけ補足したいと思います。 資料にも記載していますが、私は現在QAエンジニアとして働いているため、自分でAWSの基盤を設計したり運用したりといったことをがっつりやる機会は少なめです。それでもAWSの知...]]></content>
+        <author>
+            <name>bun913（ぶんさんとお呼びください）</name>
+        </author>
+        <published>2026-12-27T04:37:17.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[第420回：　「ALTM」33　（テストツール: ツールメトリクス）  | Kouichi Akiyama]]></title>
+        <id>https://note.com/akiyama924/n/n351904f724de</id>
+        <link href="https://note.com/akiyama924/n/n351904f724de"/>
+        <updated>2026-12-26T21:59:44.000Z</updated>
+        <summary type="html"><![CDATA[◀前の記事へ 次の記事へ▶︎続きをみる]]></summary>
+        <content type="html"><![CDATA[◀前の記事へ 次の記事へ▶︎続きをみる]]></content>
+        <published>2026-12-26T21:59:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QAのAIエージェントエンジニアリングの理想と現実 ～制約ごとのプラクティスについて～ | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/barus_qa/articles/8a10b397cb1789</id>
+        <link href="https://zenn.dev/barus_qa/articles/8a10b397cb1789"/>
+        <updated>2026-12-26T09:00:05.000Z</updated>
+        <summary type="html"><![CDATA[この記事は「Agile and DevOps Transformation Stories in Wingarc1st Advent Calendar 2026」の20日目(の予定だった)の記事です。 コンチュワ、ウイングアーク１ｓｔ株式会社、ソフトウェアプロセス＆品質改善部（SPQI部）のbarus(バルス)です。 今回は試験的にZennから投稿しています。 皆さんは今年1年どんな年だったでしょ]]></summary>
+        <content type="html"><![CDATA[この記事は「Agile and DevOps Transformation Stories in Wingarc1st Advent Calendar 2026」の20日目(の予定だった)の記事です。 コンチュワ、ウイングアーク１ｓｔ株式会社、ソフトウェアプロセス＆品質改善部（SPQI部）のbarus(バルス)です。 今回は試験的にZennから投稿しています。 皆さんは今年1年どんな年だったでしょうか？ 私はQAのAI活用の試行錯誤でめちゃくちゃ苦しんだ1年でした😭 昨今は多くの企業でAI駆動のQAプロセスを模索しているかと思います。 一方、AIの活用の方向性については企業の状況によって...]]></content>
+        <author>
+            <name>barus_qa</name>
+        </author>
+        <published>2026-12-26T09:00:05.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/bun913/articles/8445f7db219f2f</id>
+        <link href="https://zenn.dev/bun913/articles/8445f7db219f2f"/>
+        <updated>2026-12-26T08:05:24.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 私は以前より、ISTQB という国際的なテスト資格の取得をしておりまして、以前はこのよう]]></summary>
+        <content type="html"><![CDATA[こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 私は以前より、ISTQB という国際的なテスト資格の取得をしておりまして、以前はこのような試験を受けていました。 この記事にも書いていますが、自分の衝動に従って、なんか面白そうなので ISTQB の試験を15〜20種類ほど取ってみようと考えています（この試験で9種類目になります）。...]]></content>
+        <author>
+            <name>bun913（ぶんさんとお呼びください）</name>
+        </author>
+        <published>2026-12-26T08:05:24.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIが次のAIを改善するとき、人間は何を正解にするのか | ソフトウェアテストタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/mhamadajp/items/203f1cc944df231444e2</id>
+        <link href="https://qiita.com/mhamadajp/items/203f1cc944df231444e2"/>
+        <updated>2026-12-25T20:42:03.000Z</updated>
+        <summary type="html"><![CDATA[テストが全部通っても、直ったとは限らないたとえば、失敗しているテストを通すよう、開発用のAIエージェントに頼んだとします。翌朝、成功率は100%です。差分を開くと、落ちていたテストが削除されています。仕様に沿った修正は入っていません。この翌朝は、説明のために置いた場面...]]></summary>
+        <content type="html"><![CDATA[テストが全部通っても、直ったとは限らないたとえば、失敗しているテストを通すよう、開発用のAIエージェントに頼んだとします。翌朝、成功率は100%です。差分を開くと、落ちていたテストが削除されています。仕様に沿った修正は入っていません。この翌朝は、説明のために置いた場面...]]></content>
+        <published>2026-12-25T20:42:03.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GlitchGuard: Physics-Grounded Visual Property Testing for Video Games | arXiv Query: search_query=all:"software testing"&amp;amp;id_list=&amp;amp;start=0&amp;amp;max_results=10]]></title>
+        <id>https://arxiv.org/abs/2612.42033v2</id>
+        <link href="https://arxiv.org/abs/2612.42033v2"/>
+        <updated>2026-12-25T10:53:53.000Z</updated>
+        <summary type="html"><![CDATA[Testing video games relies on labor-intensive manual inspection to catch visual bugs such as clipping, physics violations, and animation glitches. Vision-Language Models (VLMs) could automate it, yet ]]></summary>
+        <content type="html"><![CDATA[Testing video games relies on labor-intensive manual inspection to catch visual bugs such as clipping, physics violations, and animation glitches. Vision-Language Models (VLMs) could automate it, yet without property guidance they lack a specification of correct behavior, causing them to miss bugs that deviate from expected physics but remain visually plausible. Our key insight is that visually distinct bugs across games and engines can violate the same physical property, which can then be encod]]></content>
+        <published>2026-12-25T10:53:53.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[形式手法ことはじめ | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/gzer0/articles/formal-methods-first-step-for-qa</id>
+        <link href="https://zenn.dev/gzer0/articles/formal-methods-first-step-for-qa"/>
+        <updated>2026-12-25T08:58:30.000Z</updated>
+        <summary type="html"><![CDATA[この記事はソフトウェアテスト Advent Calendar 2026の23日目の記事です。 テスト設計の経験はあるけれど、形式手法は名前しか知らない、あるいは初めて聞いたというみなさん 形式手法はシステムの仕様や設計を意味があいまいにならない言語で書き、性質が成り立つかを数学的に確かめる方法の総称です。 「アプリでのクーポン利用は1人1回まで」という仕様があったとき以下のような質問が出てくるかと]]></summary>
+        <content type="html"><![CDATA[この記事はソフトウェアテスト Advent Calendar 2026の23日目の記事です。 テスト設計の経験はあるけれど、形式手法は名前しか知らない、あるいは初めて聞いたというみなさん 形式手法はシステムの仕様や設計を意味があいまいにならない言語で書き、性質が成り立つかを数学的に確かめる方法の総称です。 「アプリでのクーポン利用は1人1回まで」という仕様があったとき以下のような質問が出てくるかと思います。 「1人」はアカウントごとに数えるのか、同じ人が複数のアカウントを持っていたらどうするのか 注文をキャンセルしたらクーポンはもう一度使えるのか 2つの端末から同時に使ったらどちらを通す...]]></content>
+        <author>
+            <name>じーぜろ</name>
+        </author>
+        <published>2026-12-25T08:58:30.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[[イベントレポート]AI時代のQA組織論 | Zennの「QA」のフィード]]></title>
+        <id>https://zenn.dev/omiai_techblog/articles/a41d6ced9295b1</id>
+        <link href="https://zenn.dev/omiai_techblog/articles/a41d6ced9295b1"/>
+        <updated>2026-12-25T08:11:05.000Z</updated>
+        <summary type="html"><![CDATA[2026年12月2日に、株式会社タイミー、株式会社スタディスト、株式会社Omiaiの3社で、共催イベント「AI時代のQA組織論 〜3社が語る体制づくりと人材育成のリアル〜」を開催しました！ AIを前提とした開発が当たり前になり、開発のスピードやリソースが大きく変わるなかで、QA組織や人材はどう変わっていくのか。3社のQAエンジニアが、うまくいったことだけでなく、うまくいかなかったことや今まさに悩ん]]></summary>
+        <content type="html"><![CDATA[2026年12月2日に、株式会社タイミー、株式会社スタディスト、株式会社Omiaiの3社で、共催イベント「AI時代のQA組織論 〜3社が語る体制づくりと人材育成のリアル〜」を開催しました！ AIを前提とした開発が当たり前になり、開発のスピードやリソースが大きく変わるなかで、QA組織や人材はどう変わっていくのか。3社のQAエンジニアが、うまくいったことだけでなく、うまくいかなかったことや今まさに悩んでいることも含めて、それぞれの現在地をお話ししました。 今回のレポート記事では、トークセッションでのOmiai 山本くにおの回答をご紹介します。 各社のショートセッションの後は、「AI駆動QAで...]]></content>
+        <author>
+            <name>平賀香奈子</name>
+        </author>
+        <published>2026-12-25T08:11:05.000Z</published>
+    </entry>
+</feed>
